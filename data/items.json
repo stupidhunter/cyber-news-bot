@@ -1,5 +1,1601 @@
 [
  {
+  "source": "VietnamPlus Kinh tế số",
+  "title": "Căng thẳng gia tăng tại các cảng ven Biển Đỏ và eo biển Hormuz",
+  "link": "https://www.vietnamplus.vn/cang-thang-gia-tang-tai-cac-cang-ven-bien-do-va-eo-bien-hormuz-post1151289.vnp",
+  "published": "2026-11-29T13:36:02+00:00",
+  "summary": "Lực lượng Houthi đe dọa tấn công cảng Jeddah và các cảng khác của Saudi Arabia ven Biển Đỏ sau khi&nbsp;liên quân quân sự do Saudi Arabia dẫn đầu kêu gọi dân thường sơ tán khỏi cảng Ras Isa của Yemen. Syria trở thành mắt xích quan trọng trong tuyến vận tải tránh eo biển Hormuz 10 quốc gia khu vực nhất trí đề xuất của Iran mở lại eo biển Hormuz UAE nghiên cứu các tuyến xuất khẩu khí đốt mới tránh eo biển Hormuz",
+  "categories": [
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "728c6764cc1262c0257fb3de5a26db865ad1511d"
+ },
+ {
+  "source": "VnExpress Số hóa",
+  "title": "Sinh viên phát triển kính phiên dịch cho người khiếm thính",
+  "link": "https://vnexpress.net/sinh-vien-phat-trien-kinh-phien-dich-cho-nguoi-khiem-thinh-5147760.html",
+  "published": "2026-11-29T17:00:00+00:00",
+  "summary": "Nhóm sinh viên tại Đà Nẵng ứng dụng trí tuệ nhân tạo phát triển kính thực tế tăng cường phiên dịch lời nói thành ký hiệu cho người khiếm thính.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "ad8513bb6e669a37c210602ac14c20b4466c2713"
+ },
+ {
+  "source": "VnExpress Số hóa",
+  "title": "Đội robot hình người phân loại 1.500 bưu kiện mỗi giờ",
+  "link": "https://vnexpress.net/doi-robot-hinh-nguoi-phan-loai-1-500-buu-kien-moi-gio-5150240.html",
+  "published": "2026-11-29T11:28:51+00:00",
+  "summary": "45 robot hình người M7 tích hợp AI của công ty Trung Quốc Robotera làm việc tại trung tâm logistics của China Post ở Hàng Châu, giúp phân loại bưu kiện tăng 25%.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "585c36a76d67c70449e4caef838d3fc5c61d77a4"
+ },
+ {
+  "source": "VnExpress Số hóa",
+  "title": "Startup bỏ kiểm tra tuyển dụng tại nhà vì ứng viên lạm dụng AI",
+  "link": "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html",
+  "published": "2026-11-29T06:15:27+00:00",
+  "summary": "Startup Mỹ Warp hiện tuyển dụng thông qua phỏng vấn trực tiếp và bỏ bài kiểm tra tại nhà vì ứng viên phụ thuộc vào AI, tạo ra các sản phẩm \"y hệt nhau\".",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "5ff1cb6c33b0c27f4115162d9163d645757eb0ea"
+ },
+ {
+  "source": "VnExpress Số hóa",
+  "title": "Vinh danh 114 sáng kiến khoa học công nghệ trong giáo dục",
+  "link": "https://vnexpress.net/vinh-danh-114-sang-kien-khoa-hoc-cong-nghe-trong-giao-duc-5150230.html",
+  "published": "2026-11-29T08:52:26+00:00",
+  "summary": "SEI Awards 2026 biểu dương 114 sáng kiến và 72 đơn vị ứng dụng công nghệ, trí tuệ nhân tạo vào giảng dạy, học tập, quản lý cơ sở giáo dục.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "23baa89d6e8946362185e79fdb310af81fb5ab8e"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2010-3904 — Linux Kernel Improper Input Validation Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2010-3904",
+  "published": "2023-05-12",
+  "summary": "Linux Kernel contains an improper input validation vulnerability in the Reliable Datagram Sockets (RDS) protocol implementation that allows local users to gain privileges via crafted use of the sendmsg and recvmsg system calls.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2010-3904",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "due_date": "2023-06-02",
+   "required_action": "The impacted product is end-of-life and should be disconnected if still in use."
+  },
+  "title_vi": "",
+  "key": "219492ffb8221329c4e282da0c3354c0d2b8f9d4"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2015-5317 — Jenkins User Interface (UI) Information Disclosure Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2015-5317",
+  "published": "2023-05-12",
+  "summary": "Jenkins User Interface (UI) contains an information disclosure vulnerability that allows users to see the names of jobs and builds otherwise inaccessible to them on the \"Fingerprints\" pages.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2015-5317",
+   "vendor": "Jenkins",
+   "product": "Jenkins User Interface (UI)",
+   "due_date": "2023-06-02",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "033e14c9466df90e605a8f4788f5437c4a83f827"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2016-3427 — Oracle Java SE and JRockit Unspecified Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2016-3427",
+  "published": "2023-05-12",
+  "summary": "Oracle Java SE and JRockit contains an unspecified vulnerability that allows remote attackers to affect confidentiality, integrity, and availability via vectors related to Java Management Extensions (JMX). This vulnerability can be exploited through sandboxed Java Web Start applications and sandboxed Java applets. It can also be exploited by supplying data to APIs in the specified component without using sandboxed Java Web Start applications or sandboxed Java applets, such as through a web service.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2016-3427",
+   "vendor": "Oracle",
+   "product": "Java SE and JRockit",
+   "due_date": "2023-06-02",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "828b6422558f83c13b8cc9e7571e268472893410"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2016-8735 — Apache Tomcat Remote Code Execution Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2016-8735",
+  "published": "2023-05-12",
+  "summary": "Apache Tomcat contains an unspecified vulnerability that allows for remote code execution if JmxRemoteLifecycleListener is used and an attacker can reach Java Management Extension (JMX) ports. This CVE exists because this listener wasn't updated for consistency with the Oracle patched issues for CVE-2016-3427 which affected credential types.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2016-8735",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "due_date": "2023-06-02",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "41eaeae377030b4aa280a3be0f49587b86026527"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2023-29336 — Microsoft Win32K Privilege Escalation Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-29336",
+  "published": "2023-05-09",
+  "summary": "Microsoft Win32k contains an unspecified vulnerability that allows for privilege escalation up to SYSTEM privileges.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2023-29336",
+   "vendor": "Microsoft",
+   "product": "Win32k",
+   "due_date": "2023-05-30",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "09da7398bcdd00847f2aa10e7bb5826367a91335"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2023-1389 — TP-Link Archer AX-21 Command Injection Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-1389",
+  "published": "2023-05-01",
+  "summary": "TP-Link Archer AX-21 contains a command injection vulnerability that allows for remote code execution.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2023-1389",
+   "vendor": "TP-Link",
+   "product": "Archer AX21",
+   "due_date": "2023-05-22",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "596f60092f27e24ad8463a7e204d897009c9ae61"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2021-45046 — Apache Log4j2 Deserialization of Untrusted Data Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-45046",
+  "published": "2023-05-01",
+  "summary": "Apache Log4j2 contains a deserialization of untrusted data vulnerability due to the incomplete fix of CVE-2021-44228, where the Thread Context Lookup Pattern is vulnerable to remote code execution in certain non-default configurations.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2021-45046",
+   "vendor": "Apache",
+   "product": "Log4j2",
+   "due_date": "2023-05-22",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "b17e0a274ae63cba2f07a626647d6dee3cd7f133"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2023-21839 — Oracle WebLogic Server Unspecified Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-21839",
+  "published": "2023-05-01",
+  "summary": "Oracle WebLogic Server contains an unspecified vulnerability that allows an unauthenticated attacker with network access via T3, IIOP, to compromise Oracle WebLogic Server.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2023-21839",
+   "vendor": "Oracle",
+   "product": "WebLogic Server",
+   "due_date": "2023-05-22",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "39cb2d69e58ca6cc684ef7ba6d522bf42800ef67"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2023-28432 — MinIO Information Disclosure Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-28432",
+  "published": "2023-04-21",
+  "summary": "MinIO contains a vulnerability in a cluster deployment where MinIO returns all environment variables, which allows for information disclosure.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2023-28432",
+   "vendor": "MinIO",
+   "product": "MinIO",
+   "due_date": "2023-05-12",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "b8e9d55a054ad1dd530f920308813df8603d7255"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2023-27350 — PaperCut MF/NG Improper Access Control Vulnerability",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-27350",
+  "published": "2023-04-21",
+  "summary": "PaperCut MF/NG contains an improper access control vulnerability within the SetupCompleted class that allows authentication bypass and code execution in the context of system.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2023-27350",
+   "vendor": "PaperCut",
+   "product": "MF/NG",
+   "due_date": "2023-05-12",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "",
+  "key": "5816ab6d226cc503cb03e66336e81f3ba8f9b253"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138223 — A security vulnerability has been detected in David-Crty Databasement up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
+  "published": "2026-11-29T13:17:04.543",
+  "summary": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine. The attack can be initiated remotely. Upgrading to version 1.7.13 will fix this issue. The identifier of the patch is 713f71f5336663493e8c4dc07e7f3e96a291775b. The affected component should be upgraded.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138223",
+   "cvss": 10.0,
+   "ref": "https://github.com/David-Crty/databasement/"
+  },
+  "title_vi": "CVE-2026-138223 — Một lỗ hổng bảo mật đã được phát hiện trong Cơ sở dữ liệu David-Crty lên tới 1",
+  "key": "ff07e053d9898f7c5a67e97336efa6fea2114406"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138224 — A vulnerability was detected in David-Crty Databasement up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138224",
+  "published": "2026-11-29T13:17:05.667",
+  "summary": "A vulnerability was detected in David-Crty Databasement up to 1.8.1. Affected is the function violation of the file app/Rules/SafeDumpFlags.php. The manipulation of the argument dump_flags results in argument injection. The attack can be launched remotely. The exploit is now public and may be used. Upgrading to version 1.8.2 is able to address this issue. The patch is identified as 22258e3eac594e653f9d04a69d93e83923d61499. It is suggested to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138224",
+   "cvss": 4.7,
+   "ref": "https://github.com/David-Crty/databasement/"
+  },
+  "title_vi": "CVE-2026-138224 — Một lỗ hổng được phát hiện trong Cơ sở dữ liệu David-Crty lên tới 1",
+  "key": "849b1867d4f6de7aa381ce625027fa64f84c58e3"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138225 — A flaw has been found in D-Link R95 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225",
+  "published": "2026-11-29T13:17:05.857",
+  "summary": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely. The exploit has been published and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138225",
+   "cvss": 10.0,
+   "ref": "https://github.com/jiangnandiyishenqin/D-link-R95A1"
+  },
+  "title_vi": "CVE-2026-138225 — Đã tìm thấy lỗ hổng trong D-Link R95 1",
+  "key": "794aeb6972a651952635e2f8e13745b647908e46"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138226 — A vulnerability has been found in D-Link R95 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226",
+  "published": "2026-11-29T13:17:06.057",
+  "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138226",
+   "cvss": 10.0,
+   "ref": "https://github.com/jiangnandiyishenqin/D-link-R95A1"
+  },
+  "title_vi": "CVE-2026-138226 — Đã tìm thấy lỗ hổng trong D-Link R95 1",
+  "key": "fa8f01fd7010dcbd4136d2f1d1f3d7c3fe74fcc5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2025-71475 — FFmpeg 7",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-71475",
+  "published": "2026-11-29T14:16:58.277",
+  "summary": "FFmpeg 7.1 before 7.1.2 contains a NULL pointer dereference vulnerability in the AAC decoder in libavcodec/aac/aacdec.c when initializing USAC configurations. Attackers can supply a crafted MP4 file with a malformed USAC audio configuration that causes frame_configure_elements() to write to a NULL ac->frame, crashing applications using libavcodec.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2025-71475",
+   "cvss": 5.5,
+   "ref": "https://github.com/FFmpeg/FFmpeg/blob/n7.1.1/libavcodec/aac/aacdec.c#L195"
+  },
+  "title_vi": "",
+  "key": "cbb8c4ce860bf9195e2b9ca57699271f6244b0b3"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2025-71476 — FFmpeg 7",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-71476",
+  "published": "2026-11-29T14:16:59.453",
+  "summary": "FFmpeg 7.1 before 8.1 contains a NULL pointer dereference vulnerability in decode_slice() in libavcodec/hevc/hevcdec.c that leaves a stale slice_initialized flag after early returns. Attackers can supply a crafted HEVC stream whose dependent slice segment decodes against inconsistent state, crashing hls_prediction_unit() and causing denial of service.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2025-71476",
+   "cvss": 5.5,
+   "ref": "https://github.com/FFmpeg/FFmpeg/blob/n8.0.3/libavcodec/hevc/hevcdec.c#L3546-L3551"
+  },
+  "title_vi": "",
+  "key": "8bc25e6a0f451464143a161798f4e92021c72bc1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138227 — A vulnerability was found in D-Link R95 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
+  "published": "2026-11-29T14:17:01.897",
+  "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138227",
+   "cvss": 10.0,
+   "ref": "https://github.com/jiangnandiyishenqin/D-link-R95A1"
+  },
+  "title_vi": "CVE-2026-138227 — Đã tìm thấy lỗ hổng trong D-Link R95 1",
+  "key": "9f09e02bce877e26fe61a916bdfe63c53e89e442"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138274 — A weakness has been identified in Tenda W12 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
+  "published": "2026-11-29T14:17:02.080",
+  "summary": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138274",
+   "cvss": 10.0,
+   "ref": "https://github.com/buobo/bo-s-CVE/tree/main/tenda/w12"
+  },
+  "title_vi": "CVE-2026-138274 — Một điểm yếu đã được xác định trong Tenda W12 3",
+  "key": "b78b99cfeb130c6321f4f1312496a66928a441be"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138275 — A security vulnerability has been detected in itsourcecode Sales and Inventory Management System Project In PHP 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138275",
+  "published": "2026-11-29T14:17:02.270",
+  "summary": "A security vulnerability has been detected in itsourcecode Sales and Inventory Management System Project In PHP 1.0. The impacted element is an unknown function of the file /pages/emp_searchfrm.php. Such manipulation of the argument ID leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138275",
+   "cvss": 6.3,
+   "ref": "https://github.com/DefaultFuction/Sales-and-Inventory-System/issues/4"
+  },
+  "title_vi": "CVE-2026-138275 — Một lỗ hổng bảo mật đã được phát hiện trong dự án Hệ thống quản lý hàng tồn kho và bán hàng itsourcecode trong PHP 1",
+  "key": "5a37c338502d467d8a185c425f16006c9ed5f132"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138276 — A vulnerability was detected in ThingsBoard up to 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138276",
+  "published": "2026-11-29T14:17:02.460",
+  "summary": "A vulnerability was detected in ThingsBoard up to 4.4.0. This affects the function getAdminSettings of the file application/src/main/java/org/thingsboard/server/controller/AdminController.java of the component Admin Settings Handler. Performing a manipulation of the argument systemByDefault results in improper authorization. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 mitigates this issue. It is recommended to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138276",
+   "cvss": 4.7,
+   "ref": "https://github.com/thingsboard/thingsboard/releases/tag/v4.4.1"
+  },
+  "title_vi": "CVE-2026-138276 — Một lỗ hổng được phát hiện trong ThingsBoard lên tới 4",
+  "key": "a1a64729e6df75f054348b818ff5b675d94ff63b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138368 — lwext4 through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138368",
+  "published": "2026-11-29T14:17:02.660",
+  "summary": "lwext4 through 1.0.0 contains an out-of-bounds read vulnerability in ext4_dir_dx_checksum() in src/ext4_dir_idx.c because the dx root count field is never validated against limit. Attackers can supply a crafted ext4 image with metadata_csum and a large HTree count, making crc32c read about 512 KiB past the heap buffer and crash the application.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138368",
+   "cvss": 5.5,
+   "ref": "https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7"
+  },
+  "title_vi": "CVE-2026-138368 — lwext4 đến 1",
+  "key": "89fe662c914aa12e02c205858a3c750c16127e60"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138369 — lwext4 through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138369",
+  "published": "2026-11-29T14:17:02.817",
+  "summary": "lwext4 through 1.0.0 contains an out-of-bounds write vulnerability in ext4_fs_init_block_bitmap() in src/ext4_fs.c that fails to validate on-disk group descriptor block locations. Attackers can supply a crafted ext4 image with out-of-range block bitmap, inode bitmap, or inode table addresses to write past the heap bitmap buffer, corrupting memory and crashing the mounting application.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138369",
+   "cvss": 6.1,
+   "ref": "https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7"
+  },
+  "title_vi": "CVE-2026-138369 — lwext4 đến 1",
+  "key": "fa3f3b0742d010e7d77162275cc9aab5cf3d0a67"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138370 — lwext4 through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138370",
+  "published": "2026-11-29T14:17:02.963",
+  "summary": "lwext4 through 1.0.0 contains an out-of-bounds write vulnerability in ext4_fs_mark_bitmap_end() in src/ext4_fs.c that allows attackers to corrupt heap memory via a crafted ext4 image. Attackers can supply superblock fields yielding group_blocks above INT_MAX, making start_bit negative and writing hundreds of MiB past the bitmap buffer, crashing the mounting application.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138370",
+   "cvss": 6.1,
+   "ref": "https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7"
+  },
+  "title_vi": "CVE-2026-138370 — lwext4 đến 1",
+  "key": "2b5b97fda06b17a4b04a718ebbced398c2a7668c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138371 — lwext4 through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138371",
+  "published": "2026-11-29T14:17:03.103",
+  "summary": "lwext4 through 1.0.0 contains a divide-by-zero vulnerability in ext4_fs_init_inode_table() in src/ext4_fs.c because ext4_sb_check() does not reject inode sizes larger than the block size. Attackers can supply a crafted ext4 image with an oversized inode_size and uninitialized inode table flags, raising SIGFPE and crashing the mounting application.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138371",
+   "cvss": 5.5,
+   "ref": "https://github.com/Aladdin-R-D/lwext4/commit/b32c54983898bd8bb97abacf0e8f9473d6cd48c1"
+  },
+  "title_vi": "CVE-2026-138371 — lwext4 đến 1",
+  "key": "62cc1ab1b49133ae54bf2f616f70750874f332d6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138372 — Embed Lottie Player before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138372",
+  "published": "2026-11-29T14:17:03.250",
+  "summary": "Embed Lottie Player before 1.4.0 contains a stored cross-site scripting vulnerability that allows Contributor-level attackers to inject scripts via the lpb/lottie-player block link attribute. Attackers can set the link to a javascript: URL that build/view.js renders as an anchor href, executing script when victims click the player.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138372",
+   "cvss": 5.4,
+   "ref": "https://plugins.svn.wordpress.org/embed-lottie-player/tags/1.3.0/build/render.php"
+  },
+  "title_vi": "CVE-2026-138372 — Nhúng Lottie Player trước 1",
+  "key": "c0d4c1ebd645d26242b21fa0ac09cf16b0ba9970"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138373 — Starlink AST before 9",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138373",
+  "published": "2026-11-29T14:17:03.400",
+  "summary": "Starlink AST before 9.6.0 contains a heap buffer overflow vulnerability in src/frame.c that allows attackers to write out of bounds by supplying unchecked Prm axis permutation values. Attackers can provide a crafted serialised Frame read with astRead() and written with astWrite(), causing Dump() to perform a 4-byte heap write that crashes the application.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138373",
+   "cvss": 6.1,
+   "ref": "https://github.com/Starlink/ast/blob/v9.5.0/src/frame.c#L14397"
+  },
+  "title_vi": "CVE-2026-138373 — Starlink AST trước 9",
+  "key": "2d56ed4a0db5ce99ee4a9c64e2bb541fec5af073"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138374 — AsyncSSH 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138374",
+  "published": "2026-11-29T14:17:03.563",
+  "summary": "AsyncSSH 2.7.0 before 2.24.2 contains an argument injection vulnerability that allows attackers supplying host or user names to add arguments to the local proxy program by embedding whitespace or quote characters substituted into %h, %n or %r ProxyCommand tokens before splitting. Attackers can inject an -o option into the common ssh -W %h:%p bastion ProxyCommand to make the local ssh client run attacker-chosen commands as the application user.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138374",
+   "cvss": 7.5,
+   "ref": "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/config.py#L148-L152"
+  },
+  "title_vi": "",
+  "key": "5c0f0c0d949e6ccd0f2d9de3d7f90fdc5ef73176"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138375 — AsyncSSH 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138375",
+  "published": "2026-11-29T14:17:03.787",
+  "summary": "AsyncSSH 2.20.0 before 2.24.2 contains an information disclosure vulnerability in SSHConfig._expand_val that expands ${NAME} references inside substituted host or user names. Attackers supplying unvalidated host or user names to connect() can leak process environment variables like credentials into options such as ProxyCommand arguments using %h, %n or %r.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138375",
+   "cvss": 3.1,
+   "ref": "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/config.py#L148-L152"
+  },
+  "title_vi": "",
+  "key": "8a872b62eca83949ecd7fe02dadb3b5b6f9894fd"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138376 — AsyncSSH 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138376",
+  "published": "2026-11-29T14:17:03.960",
+  "summary": "AsyncSSH 1.13.1 before 2.24.2 contains an improper authentication vulnerability in SSHConnection._match_known_hosts that accumulates trusted client host keys across host-based authentication attempts on one connection. With trust_client_host enabled, attackers holding one known client host's private key can retry naming another known host and log in as users authorized only from that host.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138376",
+   "cvss": 5.9,
+   "ref": "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/connection.py#L1274-L1298"
+  },
+  "title_vi": "",
+  "key": "6c804c6a36b3574faadaa4f67edec8b54f661224"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138377 — AsyncSSH 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138377",
+  "published": "2026-11-29T14:17:04.123",
+  "summary": "AsyncSSH 1.13.1 before 2.24.2 contains an improper certificate validation vulnerability that allows remote clients to authenticate as users by abusing X.509 certificates matched in known_client_hosts. Attackers can make a failed host-based authentication attempt with any host key, adding host-only CA certificates to the trust anchors, then authenticate using user certificates issued under those CAs.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138377",
+   "cvss": 6.8,
+   "ref": "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/connection.py#L1274-L1298"
+  },
+  "title_vi": "",
+  "key": "8762245bab5d107cfee6d3102023cf6af8abc9a5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138378 — react-native-pure-jwt before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138378",
+  "published": "2026-11-29T14:17:04.280",
+  "summary": "react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that allows unauthenticated attackers to forge tokens because RNPureJwtModule decode() calls JJWT parse() without algorithm pinning. Attackers can craft a token with header alg none and an empty signature to have arbitrary claims accepted as verified, forging identities or roles.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138378",
+   "cvss": 7.4,
+   "ref": "https://github.com/zaguiini/react-native-pure-jwt/blob/v3.1.0/android/src/main/java/com/zaguiini/RNPureJwt/RNPureJwtModule.java#L129-L133"
+  },
+  "title_vi": "CVE-2026-138378 — Reac-bản địa-tinh khiết-jwt trước 3",
+  "key": "6bb1fbf956ef536135feadbea288eda1babac6f6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138379 — flare-redact before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138379",
+  "published": "2026-11-29T14:17:04.430",
+  "summary": "flare-redact before 1.13.1 contains a redaction bypass vulnerability that leaks secrets because the redact() object walker masks sensitive keys only when values are strings. Numbers, objects, arrays and binary data under keys such as password, cvv, pin, cookie or authorization pass through unchanged, exposing secrets in clear text to logger, Sentry, gateway and Fluent Bit sinks.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138379",
+   "cvss": 5.3,
+   "ref": "https://github.com/flare-collection/flare-redact/blob/v1.13.0/src/core.ts#L195-L203"
+  },
+  "title_vi": "CVE-2026-138379 — hiệu chỉnh lại ngọn lửa trước 1",
+  "key": "2e5d3a3e76c2be5539e5e17aa5f9128e05b5c69f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138380 — MediaInfoLib before 26",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138380",
+  "published": "2026-11-29T14:17:04.577",
+  "summary": "MediaInfoLib before 26.10 contains a heap-based buffer over-read vulnerability in File_Ogg::Data_Parse() that allows attackers to read beyond heap buffers via crafted Ogg segment sizes. Attackers can supply an Ogg file whose segment sizes exceed the page payload, wrapping the unsigned offset check and causing memcpy over-reads that crash the process or leak heap memory.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138380",
+   "cvss": 6.1,
+   "ref": "https://github.com/MediaArea/MediaInfoLib/blob/v26.05/Source/MediaInfo/Multiple/File_Ogg.cpp#L346-L352"
+  },
+  "title_vi": "CVE-2026-138380 — MediaInfoLib trước 26",
+  "key": "6c10ed6949a930b1c35464071e93ce87ac22bc19"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138381 — GNU LibreDWG 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138381",
+  "published": "2026-11-29T14:17:04.730",
+  "summary": "GNU LibreDWG 0.14 before 0.15 contains a heap use-after-free vulnerability in in_dxf.c new_object() where the OLE2FRAME oleclient pointer references freed memory after DXF import. Attackers can supply a DXF file with an OLE2FRAME entity to crash dxfwrite or similar applications and leak freed heap contents into exported output.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138381",
+   "cvss": 6.1,
+   "ref": "https://github.com/LibreDWG/libredwg/blob/4f2aef33865e0d5bf3774acc439953fba15dea3e/src/out_dxf.c#L1405-L1417"
+  },
+  "title_vi": "",
+  "key": "fb5787d9c2b5d2ffd4da71ba58ebef9ba39a85e7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138278 — A flaw has been found in D-Link DIR-X1860Z 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278",
+  "published": "2026-11-29T15:16:56.913",
+  "summary": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138278",
+   "cvss": 10.0,
+   "ref": "https://github.com/jiangnandiyishenqin/D-link-DIR-X1860Z"
+  },
+  "title_vi": "CVE-2026-138278 — Đã tìm thấy lỗ hổng trong D-Link DIR-X1860Z 1",
+  "key": "f65242947439097a7e8be1142de1ae9b4967a6bc"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138279 — A vulnerability has been found in D-Link DIR-X1860Z 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
+  "published": "2026-11-29T15:16:58.010",
+  "summary": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138279",
+   "cvss": 10.0,
+   "ref": "https://github.com/jiangnandiyishenqin/D-link-DIR-X1860Z"
+  },
+  "title_vi": "CVE-2026-138279 — Đã tìm thấy lỗ hổng trong D-Link DIR-X1860Z 1",
+  "key": "1251739ec8d2d31349f21e44c1af4eeb659884de"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138280 — A vulnerability was found in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280",
+  "published": "2026-11-29T15:16:58.200",
+  "summary": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138280",
+   "cvss": 10.0,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/01-auth-bypass-login-asp"
+  },
+  "title_vi": "CVE-2026-138280 — Đã tìm thấy lỗ hổng trong Tenda FH1201 1",
+  "key": "a0b3c1f7b1e421859d667f47ea754a379e2886fa"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138281 — A vulnerability was determined in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138281",
+  "published": "2026-11-29T15:16:58.390",
+  "summary": "A vulnerability was determined in Tenda FH1201 1.2.0.19. Affected by this issue is the function authSecurityHandler of the file /goform/ate of the component Web UI. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138281",
+   "cvss": 6.5,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/02-ate-manufacturing-service"
+  },
+  "title_vi": "CVE-2026-138281 — Một lỗ hổng được xác định trong Tenda FH1201 1",
+  "key": "38472201eee100c39e31e39760b62f8bfa4a18e3"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2015-20131 — D-Link DIR-820L rev A before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2015-20131",
+  "published": "2026-11-29T16:17:50.200",
+  "summary": "D-Link DIR-820L rev A before 1.06B02 and rev B before 2.03B01 contain a missing authentication vulnerability in the ncc2 tftpd_ready hook that lets unauthenticated attackers start a TFTP server. Attackers can request tftpd_ready.txt over HTTP, then download /var/tmp/cfg.txt via TFTP to obtain plaintext admin credentials and gain router control.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2015-20131",
+   "cvss": 7.1,
+   "ref": "https://github.com/darkarnium/secpub/tree/master/Vulnerabilities/Multivendor/ncc2"
+  },
+  "title_vi": "CVE-2015-20131 — D-Link DIR-820L phiên bản A trước 1",
+  "key": "d39e3f054f849d40a04bfcc1b3149603e1766235"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2017-20292 — Cerio DT-300N CenOS 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292",
+  "published": "2026-11-29T16:17:51.280",
+  "summary": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions including Save.cgi to gain control of the device.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2017-20292",
+   "cvss": 9.8,
+   "ref": "https://download.cerio.cc/user_download/fw/indoor/DT-300N/3.0/Cerio_DT-300N_OS30_firmware_v1.1.12.zip"
+  },
+  "title_vi": "",
+  "key": "9951fb335c46d6934547d35fbab97deae3a8240b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138282 — A vulnerability was identified in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138282",
+  "published": "2026-11-29T16:17:51.550",
+  "summary": "A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/ate. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely. The exploit is publicly available and might be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138282",
+   "cvss": 7.5,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/03-zero-auth-stack-overflow"
+  },
+  "title_vi": "CVE-2026-138282 — Một lỗ hổng được xác định trong Tenda FH1201 1",
+  "key": "676d8024c80ce8ce6bc9019231f96ce7b243d655"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138283 — A security flaw has been discovered in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138283",
+  "published": "2026-11-29T16:17:53.963",
+  "summary": "A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of the file /bin/httpd. Performing a manipulation results in insufficient verification of data authenticity. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138283",
+   "cvss": 5.3,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/04-config-import-no-integrity"
+  },
+  "title_vi": "CVE-2026-138283 — Một lỗ hổng bảo mật đã được phát hiện trong Tenda FH1201 1",
+  "key": "14095105922cc6f34b618b82a8edb23c8f40db85"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138284 — A weakness has been identified in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138284",
+  "published": "2026-11-29T16:17:54.677",
+  "summary": "A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of the file /bin/httpd of the component Login Authentication Handler. Executing a manipulation of the argument mitUSERNAME can lead to stack-based buffer overflow. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138284",
+   "cvss": 7.5,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/05-login-username-strcpy"
+  },
+  "title_vi": "CVE-2026-138284 — Một điểm yếu đã được xác định trong Tenda FH1201 1",
+  "key": "7ab0a67cd971e35d06e616e170e58ff1b05b4b6d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138285 — A security vulnerability has been detected in Tenda FH1201 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138285",
+  "published": "2026-11-29T16:17:55.013",
+  "summary": "A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile of the file /cgi-bin/UploadCfg of the component Httpd Service. The manipulation of the argument boundary leads to stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138285",
+   "cvss": 7.5,
+   "ref": "https://github.com/dujiaode/FH1201_CVE/tree/main/06-boundary-overflow-uploadcfg"
+  },
+  "title_vi": "CVE-2026-138285 — Một lỗ hổng bảo mật đã được phát hiện trong Tenda FH1201 1",
+  "key": "8f5fac69c3f05a92010536ddd5de04255575db0d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138382 — Open Asset Import Library (assimp) 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138382",
+  "published": "2026-11-29T16:17:55.203",
+  "summary": "Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the IRR importer (IRRLoader.cpp) caused by stale camera and light pointers. Attackers can supply a crafted .irr file with camera or light nodes to applications reusing an Importer instance, corrupting heap memory to cause crashes or potentially code execution.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138382",
+   "cvss": 7.0,
+   "ref": "https://github.com/assimp/assimp"
+  },
+  "title_vi": "CVE-2026-138382 — Thư viện nhập nội dung mở (assimp) 5",
+  "key": "29ef99b47e774ab06d3e3429c75a0534feda074a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138383 — Gokapi 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138383",
+  "published": "2026-11-29T16:17:55.357",
+  "summary": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through apiChunkUploadRequestComplete. Attackers can upload chunks through a link with a larger limit and complete via a smaller-limit link, storing oversized files and consuming server storage.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138383",
+   "cvss": 4.3,
+   "ref": "https://github.com/Forceu/Gokapi"
+  },
+  "title_vi": "",
+  "key": "9667729e5f591294e7bfd10f79eea1ee57325518"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138286 — A vulnerability was detected in ComputerUseAgent AutoCua up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286",
+  "published": "2026-11-29T17:17:27.180",
+  "summary": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138286",
+   "cvss": 10.0,
+   "ref": "https://github.com/ComputerUseAgent/AutoCua/"
+  },
+  "title_vi": "CVE-2026-138286 — Một lỗ hổng được phát hiện trong ComputerUseAgent AutoCua lên tới 0",
+  "key": "c2f199f449cc43662e0477a07fd8f827411b3006"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138287 — A flaw has been found in D-Link DSL-2640B 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287",
+  "published": "2026-11-29T17:17:28.297",
+  "summary": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138287",
+   "cvss": 10.0,
+   "ref": "https://github.com/dujiaode/DSL2640B/tree/main/01-portmapcfg-pmapcfgname-cmd-injection"
+  },
+  "title_vi": "CVE-2026-138287 — Đã tìm thấy lỗ hổng trong D-Link DSL-2640B 3",
+  "key": "f8a7b77acd054b53917598afda2a9d5ca9b51685"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138288 — A vulnerability has been found in D-Link DSL-2640B 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288",
+  "published": "2026-11-29T17:17:28.480",
+  "summary": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138288",
+   "cvss": 10.0,
+   "ref": "https://github.com/dujiaode/DSL2640B/tree/main/02-wancfg-ifname-cmd-injection"
+  },
+  "title_vi": "CVE-2026-138288 — Đã tìm thấy lỗ hổng trong D-Link DSL-2640B 3",
+  "key": "28608b6fc21e3155c16b85daaf9e235c8025cabf"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138289 — A vulnerability was found in D-Link DSL-2640B 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289",
+  "published": "2026-11-29T17:17:28.667",
+  "summary": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has been made public and could be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138289",
+   "cvss": 9.9,
+   "ref": "https://github.com/dujiaode/DSL2640B/tree/main/03-scdmz-dmz-address-cmd-injection"
+  },
+  "title_vi": "CVE-2026-138289 — Đã tìm thấy lỗ hổng trong D-Link DSL-2640B 3",
+  "key": "e94f86a6cda6d8d92078f1899a46b4aed4c47841"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138290 — A vulnerability was determined in D-Link DSL-2640B 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+  "published": "2026-11-29T18:17:07.420",
+  "summary": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138290",
+   "cvss": 10.0,
+   "ref": "https://github.com/dujiaode/DSL2640B/tree/main/04-scoutflt-scinflt-filter-cmd-injection"
+  },
+  "title_vi": "CVE-2026-138290 — Một lỗ hổng được xác định trong D-Link DSL-2640B 3",
+  "key": "8240c05380d155190babd598af0ab2780fd7ca7a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138291 — A vulnerability was identified in Droidrun Mobilerun up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138291",
+  "published": "2026-11-29T18:17:08.540",
+  "summary": "A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle_llm_input of the file mobilerun/agent/fast_agent/fast_agent.py of the component FastAgent Coordinate-Action Guard. The manipulation leads to not failing securely. The attack can only be performed from a local environment. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.",
+  "categories": [
+   "ai",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138291",
+   "cvss": 3.3,
+   "ref": "https://github.com/droidrun/mobilerun/"
+  },
+  "title_vi": "CVE-2026-138291 — Một lỗ hổng được xác định trong Droidrun Mobilerun lên tới 0",
+  "key": "f0cfa86e0592cd13eea6342c18502fca8741ecdb"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138292 — A security flaw has been discovered in Droidrun Mobilerun up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138292",
+  "published": "2026-11-29T18:17:08.730",
+  "summary": "A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of the file mobilerun/config_manager/loader.py. The manipulation results in insecure default initialization of resource. The attack is only possible with local access. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138292",
+   "cvss": 4.2,
+   "ref": "https://github.com/droidrun/mobilerun/"
+  },
+  "title_vi": "CVE-2026-138292 — Một lỗ hổng bảo mật đã được phát hiện trong Droidrun Mobilerun lên tới 0",
+  "key": "daca0adf8f4cc002a7fc1b75e75e86f5c5e0e22d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138408 — In Forgejo before 15",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138408",
+  "published": "2026-11-29T18:17:08.923",
+  "summary": "In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account takeover in external services that rely on Forgejo for authentication. It allows an authenticated user to set an unverified secondary email address as their primary email address when [service] REGISTER_EMAIL_CONFIRM is enabled. Although the web UI hides the \"Make primary\" button for unverified addresses, the backend POST /user/settings/account/email handler (EmailPost in routers/web/user/setting/account.go) and MakeEmailAddressPrimary in services/user/email.go did not check w",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138408",
+   "cvss": 7.7,
+   "ref": "https://codeberg.org/forgejo/forgejo/commit/04834f11abbdc164075aaf2bafaab375c555e832"
+  },
+  "title_vi": "CVE-2026-138408 — Ở Forgejo trước 15",
+  "key": "95f4d74326904a84b7ddd3631a1fa364e0773351"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138297 — A vulnerability was detected in MayDay-wpf snow-cli up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138297",
+  "published": "2026-11-29T19:16:57.743",
+  "summary": "A vulnerability was detected in MayDay-wpf snow-cli up to 0.9.14. This issue affects the function checkAndApproveTools of the file source/utils/execution/subAgentToolApproval.ts of the component Subagent Tool Approval. Performing a manipulation results in improper authorization. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 0.9.15 is capable of addressing this issue. The patch is named dec050facf54365876b4a8779ebb64bc608da1f7. The affected component should be upgraded.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138297",
+   "cvss": 6.3,
+   "ref": "https://github.com/MayDay-wpf/snow-cli/"
+  },
+  "title_vi": "CVE-2026-138297 — Một lỗ hổng được phát hiện trong MayDay-wpf snow-cli lên tới 0",
+  "key": "8c8026fa49a935eaafb7942022ab92d23fcc24fa"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138298 — A flaw has been found in MayDay-wpf snow-cli up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138298",
+  "published": "2026-11-29T19:16:57.953",
+  "summary": "A flaw has been found in MayDay-wpf snow-cli up to 0.9.14. Impacted is the function executeTeammate of the file source/utils/execution/teamExecutor.ts of the component Team Mode. Executing a manipulation can lead to improper authorization. The attack needs to be launched locally. The exploit has been published and may be used. Upgrading to version 0.9.15 is recommended to address this issue. This patch is called e838351e2c17929fa20da6bf0a9349e0dd5a28e8. It is suggested to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138298",
+   "cvss": 5.3,
+   "ref": "https://github.com/MayDay-wpf/snow-cli/"
+  },
+  "title_vi": "CVE-2026-138298 — Một lỗ hổng đã được tìm thấy trong MayDay-wpf snow-cli lên tới 0",
+  "key": "fa44f04315097bbdfbe16de11623eb943576229a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138304 — A security vulnerability has been detected in Espruino up to 2v29",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138304",
+  "published": "2026-11-29T19:17:00.390",
+  "summary": "A security vulnerability has been detected in Espruino up to 2v29. Affected by this issue is the function matchhere of the file src/jswrap_regexp.c of the component RegExp Engine. The manipulation leads to out-of-bounds write. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. The identifier of the patch is 54983bbe8f3c3fed46e5416c9e60bf00bbc98137. It is recommended to apply a patch to fix this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138304",
+   "cvss": 5.3,
+   "ref": "https://github.com/espruino/Espruino/"
+  },
+  "title_vi": "CVE-2026-138304 — Một lỗ hổng bảo mật đã được phát hiện ở Espruino lên đến 2v29",
+  "key": "ecc73863b944632ad5814b98ef2f97ba8e65fcac"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138305 — A vulnerability was detected in Espruino up to 2v29",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138305",
+  "published": "2026-11-29T19:17:00.867",
+  "summary": "A vulnerability was detected in Espruino up to 2v29. This affects the function jsfReadFile of the file src/jsflash.c of the component Storage Handler. The manipulation of the argument length results in integer overflow. The attack needs to be approached locally. The exploit is now public and may be used. The patch is identified as a596a89e45685ff7464d6f0f94f7509ef2fc8286. Applying a patch is advised to resolve this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138305",
+   "cvss": 3.3,
+   "ref": "https://github.com/espruino/Espruino/"
+  },
+  "title_vi": "CVE-2026-138305 — Một lỗ hổng được phát hiện trong Espruino lên đến 2v29",
+  "key": "1e3b1b533d7cd8676a27baba213d9c0a0b7ce45f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138306 — A flaw has been found in Youzan ZanProxy up to 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138306",
+  "published": "2026-11-29T19:17:01.397",
+  "summary": "A flaw has been found in Youzan ZanProxy up to 5.1.0. This vulnerability affects the function Add of the file src/core/manager/controller/plugin.ts of the component Plugin Installation. This manipulation of the argument registry causes missing authentication. It is possible to initiate the attack remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138306",
+   "cvss": 7.3,
+   "ref": "https://github.com/youzan/zan-proxy/issues/153"
+  },
+  "title_vi": "CVE-2026-138306 — Một lỗ hổng đã được tìm thấy trong Youzan ZanProxy lên đến 5",
+  "key": "8fc11251a44057c6138c983a52f930fa61911e4b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138404 — With Debug or CommLog on, psqlODBC writes its log files to a shared directory under predictable names",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138404",
+  "published": "2026-11-29T19:17:01.823",
+  "summary": "With Debug or CommLog on, psqlODBC writes its log files to a shared directory under predictable names. By default that is /tmp on Unix-like systems and C:\\ on Windows, and each file name holds the process ID. The logs hold SQL text, data and connection details.\n\nOn Unix-like systems, the fix for CVE-2026-120066 in 18.00.0006 made the driver refuse a symbolic link at the log path. It used an existing file only if it was a regular file owned by the user running the application. It did not check whether the file had other hard links. So another local user could create a hard link at the log path ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138404",
+   "cvss": 6.3,
+   "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-g696-gg8r-7j45"
+  },
+  "title_vi": "CVE-2026-138404 — Khi bật Debug hoặc CommLog, psqlODBC ghi các tệp nhật ký của nó vào một thư mục dùng chung dưới các tên có thể dự đoán được",
+  "key": "9ba8ddaa2d67999b2804d50c9fac28e7c6458b2c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138405 — Before psqlODBC writes a connection string to its debug log, it masks the password",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138405",
+  "published": "2026-11-29T19:17:02.110",
+  "summary": "Before psqlODBC writes a connection string to its debug log, it masks the password. It masked only a keyword written exactly as PWD or Password. A password given under \" PWD\", \"PWD \", \"Passwd\" or \"sslpassword\" went into the log unmasked. The log line for each keyword also showed the value of any keyword the driver does not recognise, so a password under a misspelled keyword was logged as well.\n\nA masked secret was replaced one character at a time, so the log showed the length of the password, and of each secret in pqopt.\n\nCVE-2026-136504 covers two other ways the password reached the log: the ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138405",
+   "cvss": 5.0,
+   "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-vj88-7qrf-48fg"
+  },
+  "title_vi": "CVE-2026-138405 — Trước khi psqlODBC ghi chuỗi kết nối vào nhật ký gỡ lỗi, nó sẽ che mật khẩu",
+  "key": "5cd1372d62fabaee5de3c369160e692ec6196b5c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138406 — psqlODBC uses pgenlist",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138406",
+  "published": "2026-11-29T19:17:02.237",
+  "summary": "psqlODBC uses pgenlist.dll, which is installed with the driver, for MSDTC enlistment. It loads the DLL the first time an application enlists. On builds made with Visual C++ 14 or later, it loaded the DLL by name, not by its path. Windows then searched the application's directory, the current directory and the directories on PATH, and none of them is where the driver installs pgenlist.dll.\n\nSo another local user who could write to one of those directories could put their own pgenlist.dll there. The next time the application enlisted in MSDTC, that DLL's code ran in the application, under the ap",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138406",
+   "cvss": 7.3,
+   "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-xqhj-2prq-g662"
+  },
+  "title_vi": "CVE-2026-138406 — psqlODBC sử dụng pgenlist",
+  "key": "369cc7a3876747186ebeb7993e86e68442c89697"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138307 — A vulnerability has been found in itsourcecode Stock Management System 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138307",
+  "published": "2026-11-29T20:16:57.113",
+  "summary": "A vulnerability has been found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of the file /php_action/createProduct.php. Such manipulation of the argument productName leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138307",
+   "cvss": 6.3,
+   "ref": "https://github.com/echoen/submit/issues/1"
+  },
+  "title_vi": "CVE-2026-138307 — Đã tìm thấy lỗ hổng trong Hệ thống quản lý kho itsourcecode 1",
+  "key": "7f20f52eefb783b763c41807474afaf45cf76549"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138308 — A vulnerability was determined in Ylianst MeshCentral up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138308",
+  "published": "2026-11-29T20:16:58.230",
+  "summary": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument rights can lead to improper privilege management. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. The vendor was initially informed about this issue in version 1.2.5 which caused him to \"dispute this as the reporter is not using th[e] latest version of the software 1.3.1 and are testing against an older version.\"",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138308",
+   "cvss": 6.3,
+   "ref": "https://gist.github.com/k4z01/8f9d5ff48577aa2b886575e2bdfc870b"
+  },
+  "title_vi": "CVE-2026-138308 — Một lỗ hổng được xác định trong Ylianst MeshCentral lên tới 1",
+  "key": "9f552dedfae9f952789bb2298568bcc85847c578"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138309 — A vulnerability was identified in lettoz libnodave up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138309",
+  "published": "2026-11-29T20:16:58.420",
+  "summary": "A vulnerability was identified in lettoz libnodave up to 0.8.5. The impacted element is the function _daveSetupReceivedPDU of the file nodave.c of the component S7 Response PDU Handler. The manipulation leads to out-of-bounds read. The attack may be initiated remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138309",
+   "cvss": 7.3,
+   "ref": "https://sourceforge.net/p/libnodave/bugs/23/"
+  },
+  "title_vi": "CVE-2026-138309 — Một lỗ hổng được xác định trong lettoz libnodave lên tới 0",
+  "key": "5b6779268cbe0171ff66dfddc08457932d9d3912"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-102961 — Zephyr's IPv6, IPv4 and IEEE 802",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-102961",
+  "published": "2026-11-29T21:17:00.840",
+  "summary": "Zephyr's IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache that two threads modify with no synchronization. In the IPv6 code in subsys/net/ip/ipv6_fragment.c, the receive path runs net_ipv6_handle_fragment_hdr() and reassemble_packet(), and the reassembly_timeout() delayable-work handler runs on the system workqueue. When a datagram completes, reassemble_packet() calls only the non-synchronous k_work_cancel_delayable(), which does not stop a timeout handler that is already running. Separately, reassembly_get() treats a slot as free a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-102961",
+   "cvss": 5.9,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/30f8c581fc4623f7d645b864e500c4ecf0b2da85"
+  },
+  "title_vi": "CVE-2026-102961 — IPv6, IPv4 và IEEE 802 của Zephyr",
+  "key": "40843fdd258b43fc10207e66608d64116639ef99"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104376 — The kernel object core framework (kernel/obj_core",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104376",
+  "published": "2026-11-29T21:17:01.013",
+  "summary": "The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked list through a sys_snode_t embedded in the object itself. k_obj_core_link() appended the object with sys_slist_append(), and nothing ever unlinked these objects except threads. When an object's storage was freed, went out of scope, or was reused while it was the list tail, the list kept pointing into dead memory. The next k_obj_core_init_and_link() (for example from k_sem_init()) then wrote a pointer ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104376",
+   "cvss": 7.7,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/8c1692043a2e3bb23544ba3009b8b2092837d516"
+  },
+  "title_vi": "CVE-2026-104376 — Khung lõi đối tượng kernel (kernel/obj_core",
+  "key": "c1cbb6207ba610980c119ad6d2c8bdd89adaf1b0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104377 — The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104377",
+  "published": "2026-11-29T21:17:01.160",
+  "summary": "The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application through a TFTP_EVT_ERROR event whose evt.param.error.msg field is a bare char * pointing at client->tftp_buf + TFTP_HEADER_SIZE, with no length. RFC 1350 requires the ERROR message to be NUL-terminated, but tftp_get(), tftp_put() and send_data() never checked or enforced this before invoking the callback.\n\nA TFTP server (or an on-path/spoofing attacker able to inject a UDP datagram from the server's address) can answer a client request with a full-size 516-byte ERROR datagram whos",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104377",
+   "cvss": 3.7,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/c6389cc2295be461cd9177090481a1d8a2bb5636"
+  },
+  "title_vi": "CVE-2026-104377 — Thư viện máy khách Zephyr TFTP (subsys/net/lib/tftp/tftp_client",
+  "key": "b8ca7f441483b0dcca4d0a5d021639fff77d25b9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104378 — The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104378",
+  "published": "2026-11-29T21:17:01.310",
+  "summary": "The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload->targets.num_targets in xfer->ncmds and filled xfer->cmds[i] for every target without checking the count against the size of the cmds[] array (DW_I3C_MAX_CMD_BUF_SIZE, 16 entries). A direct CCC with more than 16 targets wrote command descriptors past the end of struct dw_i3c_xfer, which is embedded in the driver's per-instance struct dw_i3c_data.\n\ni3c_do_ccc() is a system call. On builds with CONFIG_USERSPACE, a user-mode ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104378",
+   "cvss": 8.8,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/a7986d606ce0a78060abf1ac37f2dfc69568c7a5"
+  },
+  "title_vi": "CVE-2026-104378 — Trình điều khiển bộ điều khiển Synopsys DesignWare I3C (trình điều khiển/i3c/i3c_dw",
+  "key": "d4f350ecc95d8aec74087231e9ba72abfc013e62"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104379 — net_if_try_send_data() in subsys/net/ip/net_if",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104379",
+  "published": "2026-11-29T21:17:01.450",
+  "summary": "net_if_try_send_data() in subsys/net/ip/net_if.c reads net_pkt_family(pkt) a second time after calling net_ipv6_prepare_for_send(). When that function returns NET_CONTINUE it has already handed the packet off: IPv6 fragmentation (CONFIG_NET_IPV6_FRAGMENT) unreferences it before returning, and the neighbor discovery path queues it on the neighbor's pending queue, from where the RX thread may transmit and free it as soon as a Neighbor Advertisement arrives, or the NS error and timeout paths may free it.\n\nIf the freed net_pkt is reallocated to an IPv4 or ARP packet before the sending thread resum",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104379",
+   "cvss": 5.9,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/a38cb68982a7da25d75151997e1c3e4fe62772d9"
+  },
+  "title_vi": "CVE-2026-104379 — net_if_try_send_data() trong subsys/net/ip/net_if",
+  "key": "4b46ef1fbb2b4d127dd115c3ef0cf05cc9cb6328"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104929 — The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104929",
+  "published": "2026-11-29T21:17:01.597",
+  "summary": "The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST link-layer library through BLECB_Indication(). Returning 1 from this callback, together with setting ll_state_busy, tells the controller that the host has no buffers. The controller then holds the packet and indicates it again later. Before this fix, receive_data() turned every failure from treat_evt(), treat_acl() and treat_iso() into -ENOMEM, and BLECB_Indication() reported it as busy. Malformed packets and packets too large for the host RX buffer were included.\n\nA packet th",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104929",
+   "cvss": 6.5,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/d4039f369d1b03cb44416b57336cc689bed54228"
+  },
+  "title_vi": "CVE-2026-104929 — Trình điều khiển STM32WBA HCI (trình điều khiển/bluetooth/hci/hci_stm32wba",
+  "key": "73eaf51d484a65361fa9ec536fb235d1748d1fd4"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-104930 — The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104930",
+  "published": "2026-11-29T21:17:01.743",
+  "summary": "The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame. eth_stm32_rx() in drivers/ethernet/eth_stm32_hal_v2.c drops a received frame when net_pkt_rx_alloc_with_buffer() or net_pkt_write() fails. It releases the frame's DMA buffers and returns NULL. rx_thread() reads that NULL as \"ring empty\" and blocks on rx_int_sem. The HAL only re-arms RX descriptors inside the next HAL_ETH_ReadData() call, because the dropped frame's buffers were still marked in use while HAL_ETH_ReadData() ran. So that frame's descriptors are left without DM",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-104930",
+   "cvss": 5.9,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/51b320b1c2a89c36374593c77abc0d4c9dba6349"
+  },
+  "title_vi": "CVE-2026-104930 — Trình điều khiển Ethernet STM32 được tích hợp với CONFIG_ETH_STM32_HAL_API_V2 có thể ngừng nhận vĩnh viễn sau khi giảm một khung hình",
+  "key": "dcf4fc9a0cede9fca78b0064eab521eb5a0c87a2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-105415 — The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105415",
+  "published": "2026-11-29T21:17:01.883",
+  "summary": "The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config->channel_config[] with the caller-supplied channel_idx in mcpwm_esp32_set_cycles() without any bounds check; the existing if (!channel) test can never fail. The driver then wrote channel->freq, channel->duty and channel->inverted through the out-of-bounds element and used out-of-bounds timer_id/operator_id/generator_id values to index MCPWM hardware registers.\n\npwm_set_cycles() is a system call, and neither z_vrfy_pwm_set_cycles() nor z_impl_pwm_set_cycles() validates the channel. Wit",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-105415",
+   "cvss": 7.0,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/4e42cd021b1b41e4d80cf56839432adb8360fe88"
+  },
+  "title_vi": "CVE-2026-105415 — Trình điều khiển Espressif MCPWM PHP (trình điều khiển/pwm/pwm_mc_esp32",
+  "key": "c11f646ce2a11378e58226691491c927c47795e2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-130477 — In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130477",
+  "published": "2026-11-29T21:17:02.033",
+  "summary": "In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c frees a dynamically allocated kernel object as soon as its permission bitmap becomes empty. It does not check the object type or whether the kernel still uses the object. k_thread_create() keeps pointers to a dynamic struct k_thread (from k_object_alloc(K_OBJ_THREAD)) and a dynamic stack (from k_object_alloc_size(K_OBJ_THREAD_STACK_ELEMENT, ...) or k_thread_stack_alloc() with K_USER) for the whole life of the thread, but nothing in the bitmap records this. z_thread_user_init() gives the new thread permis",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-130477",
+   "cvss": 8.8,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w"
+  },
+  "title_vi": "CVE-2026-130477 — Trong quản lý đối tượng ở chế độ người dùng của kernel, unref_check() trong kernel/userspace/userspace",
+  "key": "dba6e9dbb1f969d5ff98e7473cb111350f6ee9c9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138310 — A security flaw has been discovered in lettoz libnodave up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138310",
+  "published": "2026-11-29T21:17:02.197",
+  "summary": "A security flaw has been discovered in lettoz libnodave up to 0.8.5. This affects the function _daveReadISOPacket of the file nodave.c. The manipulation results in out-of-bounds write. The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138310",
+   "cvss": 5.3,
+   "ref": "https://sourceforge.net/p/libnodave/bugs/22/"
+  },
+  "title_vi": "CVE-2026-138310 — Một lỗ hổng bảo mật đã được phát hiện trong lettoz libnodave lên tới 0",
+  "key": "328d825ac967ea45e6d2189a32a553228f8b84d8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138311 — A weakness has been identified in RT-Thread 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138311",
+  "published": "2026-11-29T21:17:02.387",
+  "summary": "A weakness has been identified in RT-Thread 5.3.0. This impacts the function get_rx_value64_of of the file components/dfs/dfs_v1/filesystems/9pfs/dfs_9pfs.c of the component 9PFS Filesystem Driver. This manipulation causes incorrect type conversion. Remote exploitation of the attack is possible. Patch name: 47831b738626b93c6d5700f41b7d52f9253f9625. It is recommended to apply a patch to fix this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138311",
+   "cvss": 7.5,
+   "ref": "https://github.com/RT-Thread/rt-thread/"
+  },
+  "title_vi": "CVE-2026-138311 — Một điểm yếu đã được xác định trong RT-Thread 5",
+  "key": "1fc0e63feeaa0b35ac7980d5693747a68acc3701"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138312 — A security vulnerability has been detected in RT-Thread up to 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138312",
+  "published": "2026-11-29T21:17:02.577",
+  "summary": "A security vulnerability has been detected in RT-Thread up to 5.3.0. Affected is the function pipe_fops_ioctl of the file components/drivers/ipc/pipe.c of the component POSIX Pipe IPC Driver. Such manipulation leads to out-of-bounds write. The attack needs to be performed locally. The exploit has been disclosed publicly and may be used. The name of the patch is 7b0edb49799630b56aec5c24d639ff530ebcf1a8. Applying a patch is advised to resolve this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138312",
+   "cvss": 4.4,
+   "ref": "https://github.com/RT-Thread/rt-thread/"
+  },
+  "title_vi": "CVE-2026-138312 — Một lỗ hổng bảo mật đã được phát hiện trong RT-Thread lên tới 5",
+  "key": "bbc62e8ce4fd7a3b3778d5a29d49b747e6f348d8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138313 — A vulnerability was detected in RT-Thread up to 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138313",
+  "published": "2026-11-29T21:17:02.773",
+  "summary": "A vulnerability was detected in RT-Thread up to 5.3.0. Affected by this vulnerability is the function _graphic_read/_graphic_write of the file components/drivers/graphic/graphic.c of the component Graphic Device Driver. Performing a manipulation of the argument Pos results in out-of-bounds write. The attack requires a local approach. The exploit is now public and may be used. The patch is named 3277e831bfcef03c26158b110f0e925e9c5e71ee. It is suggested to install a patch to address this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138313",
+   "cvss": 6.3,
+   "ref": "https://github.com/RT-Thread/rt-thread/"
+  },
+  "title_vi": "CVE-2026-138313 — Một lỗ hổng được phát hiện trong RT-Thread lên tới 5",
+  "key": "b75e6bf56a14d02dada2e20475e26f70c08a4ae1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-95821 — The SOCKS5 client in subsys/net/lib/socks/socks",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-95821",
+  "published": "2026-11-29T21:17:02.987",
+  "summary": "The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two of socks5_tcp_connect()'s own stack variables, method_rsp and cmd_rsp, to net_context_recv() as the user data for the negotiation and CONNECT response callbacks. For a TCP context net_context_recv() reaches net_tcp_recv(), which only stores context->recv_cb and conn->recv_user_data and never removes them. On the success path zsock_connect_ctx() immediately replaces them with zsock_received_cb(), but on every error path nothing did, so the network context was left holding a pointer into a stack frame that had already ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-95821",
+   "cvss": 6.5,
+   "ref": "https://github.com/zephyrproject-rtos/zephyr/commit/5bf0cb3eef2f9d5700d35df8e84a8cd52be47af7"
+  },
+  "title_vi": "CVE-2026-95821 — Máy khách SOCKS5 trong subsys/net/lib/socks/socks",
+  "key": "25b3e03b62662ac1e49eb058c74ab1542b8c4762"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-130488 — PAGI::FastAPI versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130488",
+  "published": "2026-11-29T22:18:15.110",
+  "summary": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cr",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-130488",
+   "cvss": null,
+   "ref": "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes"
+  },
+  "title_vi": "",
+  "key": "5dd98aa52b9869bbe7acc486a6b2555891fde029"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138314 — A flaw has been found in RT-Thread up to 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138314",
+  "published": "2026-11-29T22:18:15.243",
+  "summary": "A flaw has been found in RT-Thread up to 5.3.0. Affected by this issue is the function msix_table_remap of the file components/drivers/pci/msi/msi.c of the component PCI MSI Driver/MSI-X Driver. Executing a manipulation can lead to improper validation of array index. The attack requires local access. The exploit has been published and may be used. This patch is called f6857f9fb0f8e1a7e6064ed3078e21587d497ea5. A patch should be applied to remediate this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138314",
+   "cvss": 6.3,
+   "ref": "https://github.com/RT-Thread/rt-thread/"
+  },
+  "title_vi": "",
+  "key": "45afedc2a8358f0d3c9c90e8fa4e263a34b147e9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138315 — A vulnerability has been found in CodeAstro Student Management System 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138315",
+  "published": "2026-11-29T22:18:15.447",
+  "summary": "A vulnerability has been found in CodeAstro Student Management System 1.0.1. This affects an unknown part of the file sms/api.py of the component REST API. The manipulation of the argument student leads to authorization bypass. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138315",
+   "cvss": 4.3,
+   "ref": "https://codeastro.com/"
+  },
+  "title_vi": "",
+  "key": "84c259e3c493d50e7681b3d07158316967e04aaf"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-138328 — A vulnerability was found in chenhg5 cc-connect up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138328",
+  "published": "2026-11-29T22:18:15.633",
+  "summary": "A vulnerability was found in chenhg5 cc-connect up to 1.5.1-beta.3. This vulnerability affects the function handleUserMessage of the file platform/wps-agentspace/wpsagentspace.go of the component WPS Agentspace Platform Adapter. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1-beta.4 is able to resolve this issue. The patch is identified as 3c3158303bde48d44af642906633f7673584f9e4. The affected component should be upgraded.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-138328",
+   "cvss": 6.3,
+   "ref": "https://github.com/chenhg5/cc-connect/"
+  },
+  "title_vi": "",
+  "key": "3428b49248eba3f55679ca7caa432853877bba86"
+ },
+ {
   "source": "Thanh Niên Công nghệ",
   "title": "Apple k&yacute; hợp đồng d&agrave;i hạn mua DRAM với Samsung",
   "link": "https://thanhnien.vn/apple-ky-hop-dong-dai-han-mua-dram-voi-samsung-185261129110754209.htm",
@@ -72834,1438 +74430,5 @@
   },
   "title_vi": "",
   "key": "852450e8f08c1e98bd26d6c635a365ed798cb632"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-125734 — A flaw was found in GStreamer gst-plugins-bad mxfdemux handling of MXF Index Table Segment data",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125734",
-  "published": "2026-11-25T03:17:28.990",
-  "summary": "A flaw was found in GStreamer gst-plugins-bad mxfdemux handling of MXF Index Table Segment data. Crafted index metadata can lead to an out-of-range lookup during a seek and terminate the media process. A Fedora 43 test reproduced an assertion-triggered abort. The upstream advisory also notes possible information disclosure, but an attacker-visible leak has not been demonstrated.",
-  "categories": [
-   "breach",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-125734",
-   "cvss": 6.5,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-125734"
-  },
-  "title_vi": "",
-  "key": "5ed09fba6c343bca12c0560f6ba38349dc3fd42a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-129832 — A flaw was found in rsyslog",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129832",
-  "published": "2026-11-25T03:17:29.160",
-  "summary": "A flaw was found in rsyslog. When process identification (PID) rewriting is enabled in the imuxsock module, a local attacker with access to the logging socket can send a crafted log message with an empty tag. This triggers an invalid memory write, causing the logging service to crash and resulting in a Denial of Service (DoS).",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-129832",
-   "cvss": 5.5,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-129832"
-  },
-  "title_vi": "",
-  "key": "1958abf64d9b2cbd7753649afdafb8dfd5b9053e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-129839 — A flaw was found in rsyslog",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129839",
-  "published": "2026-11-25T03:17:29.327",
-  "summary": "A flaw was found in rsyslog. When processing log entries using certain JSON (JavaScript Object Notation) formatting templates, the service fails to properly escape input composed entirely of quotation marks or backslashes. An attacker who can supply logged input can exploit this issue to generate malformed JSON output, which may cause downstream log ingestion systems and parsers to reject log records.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-129839",
-   "cvss": 5.3,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-129839"
-  },
-  "title_vi": "",
-  "key": "64947e5bff7a40181af8f469b3c3fd6c84edcfa9"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-135328 — A flaw was found in kubevirt Containerized Data Importer (CDI)",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135328",
-  "published": "2026-11-25T03:17:29.493",
-  "summary": "A flaw was found in kubevirt Containerized Data Importer (CDI). The CDI clone controller derives the CommonName of a CDI-CA-signed upload client certificate from the tenant-settable cdi.kubevirt.io/uploadClientName PVC annotation without validation, and the upload server authenticates clients only by certificate CA chain and CommonName string match, with no namespace or PVC binding. A namespace user can obtain a valid client certificate and write arbitrary data into any upload-ready PVC in any namespace whose upload Service is reachable from the cluster network, resulting in cross-namespace in",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-135328",
-   "cvss": 5.8,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-135328"
-  },
-  "title_vi": "",
-  "key": "78b0d36f176e0223be3a321dc28fc24f2f26b89c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-135813 — A flaw was found in Red Hat Enterprise Linux's qemu-kvm virtualization software",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135813",
-  "published": "2026-11-25T03:17:29.743",
-  "summary": "A flaw was found in Red Hat Enterprise Linux's qemu-kvm virtualization software. A privileged user inside a guest virtual machine could use this flaw to make the host QEMU process copy parts of its own memory into the guest's memory, where the attacker could read it. Successful exploitation could allow an attacker to view portions of the host QEMU process memory from within a guest, potentially exposing sensitive information that could aid in further attacks. The highest threat from this vulnerability is to confidentiality.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-135813",
-   "cvss": 6.0,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-135813"
-  },
-  "title_vi": "",
-  "key": "ff675147f8dc1a57a63360a0af7cbe03b801e5fb"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136446 — A vulnerability has been found in JaguarJack catch-admin up to 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136446",
-  "published": "2026-11-25T03:17:29.923",
-  "summary": "A vulnerability has been found in JaguarJack catch-admin up to 5.4.1. This affects the function update of the file modules/Permissions/Http/Controllers/RolesController.php. The manipulation leads to dynamically-determined object attributes. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The identifier of the patch is 3ae60d57ea6840bb33456596ad799b0a39ca94a2. It is recommended to apply a patch to fix this issue.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136446",
-   "cvss": 3.8,
-   "ref": "https://github.com/JaguarJack/catch-admin/"
-  },
-  "title_vi": "",
-  "key": "636fff4ca4076b4e068a71db9a6052ab24d9b235"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136447 — A vulnerability was found in browser-use 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136447",
-  "published": "2026-11-25T03:17:30.160",
-  "summary": "A vulnerability was found in browser-use 0.13.13/0.13.14. This impacts the function load_and_migrate_config of the file browser_use/config.py of the component SecurityWatchdog. The manipulation results in improper authorization. The attack requires a local approach. The exploit has been made public and could be used.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136447",
-   "cvss": 5.3,
-   "ref": "https://github.com/browser-use/browser-use/"
-  },
-  "title_vi": "",
-  "key": "4e120e9be006a4e6f87e6f8e69a51b79ce64b730"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136448 — A vulnerability was identified in nliautaud pico-content-editor up to 02d5ad6c820c5050c542ab9505819b5e0a0ba1af",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136448",
-  "published": "2026-11-25T03:17:30.397",
-  "summary": "A vulnerability was identified in nliautaud pico-content-editor up to 02d5ad6c820c5050c542ab9505819b5e0a0ba1af. Affected by this vulnerability is the function Uploads::saveFile/Auth::init of the file src/Uploads.php of the component Authorization Subsystem. Such manipulation of the argument PicoContentEditorUpload leads to unrestricted upload. The attack may be launched remotely. The exploit is publicly available and might be used. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136448",
-   "cvss": 7.3,
-   "ref": "https://github.com/vinniboy021-blip/Advisory/blob/main/pico-content-editor-unauth-rce.md"
-  },
-  "title_vi": "",
-  "key": "be02d68c5b1ce5f853729640a6e288d99419f987"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136451 — A flaw was found in the Keycloak Operator",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136451",
-  "published": "2026-11-25T03:17:30.650",
-  "summary": "A flaw was found in the Keycloak Operator. Deterministic hashes derived from Kubernetes Secrets are published in generated StatefulSet metadata and in KeycloakOIDCClient status. A user with read access to those resources may be able to recover a low-entropy credential referenced by a Secret, even when Kubernetes RBAC denies the user access to the Secret itself.",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136451",
-   "cvss": 6.8,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-136451"
-  },
-  "title_vi": "",
-  "key": "cf8fd3e13dbdd6978101ee609dfdc1d25e63392a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136615 — league/commonmark 2",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136615",
-  "published": "2026-11-25T03:17:30.920",
-  "summary": "league/commonmark 2.6.0 before 2.10.8 contains a denial of service vulnerability in DelimiterStack::push() that miscounts delimiter runs against the max_delimiters_per_line budget. Attackers submitting Markdown with two long emphasis character runs can produce deeply nested strong elements, causing quadratic rendering time and CPU exhaustion.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136615",
-   "cvss": 3.7,
-   "ref": "https://github.com/thephpleague/commonmark/blob/2.10.7/src/Delimiter/DelimiterStack.php#L57-L61"
-  },
-  "title_vi": "",
-  "key": "4296e9f62c177aed4752c83c6c113cd4edf92e98"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136616 — COVESA Open1722 before 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136616",
-  "published": "2026-11-25T03:17:31.200",
-  "summary": "COVESA Open1722 before 0.9.8 contains an out-of-bounds read vulnerability in Avtp_Vss_CalcVssPathLength in src/avtp/acf/custom/Vss.c, which reads the INTEROP path-length prefix without checking the declared ACF message length. Attackers can send header-only 12-byte INTEROP-mode VSS frames to trigger reads past the buffer, or prefix values 0xFFFE and 0xFFFF that wrap uint16 lengths and cause Avtp_Vss_SetVssData to overwrite the path area.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136616",
-   "cvss": 3.1,
-   "ref": "https://github.com/COVESA/Open1722/blob/v0.9.7/src/avtp/acf/custom/Vss.c#L295-L310"
-  },
-  "title_vi": "",
-  "key": "9ee812d6f6cab65a17ccda1d2d2fc370ae70115e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136617 — Shopify async-memcached before 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136617",
-  "published": "2026-11-25T03:17:31.477",
-  "summary": "Shopify async-memcached before 0.11.0 contains a command injection vulnerability in Client::validate_meta_flags that allows attackers to inject extra memcached meta protocol tokens via whitespace in flags. Attackers controlling part of a meta flag can add quiet, opaque, mode or size override tokens to alter operations and desynchronize responses on shared connections.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136617",
-   "cvss": 5.6,
-   "ref": "https://github.com/Shopify/async-memcached/blob/v0.10.0/src/lib.rs#L345-L386"
-  },
-  "title_vi": "",
-  "key": "6e58d4b4ab7f3988ebf73f0552ea988ed7c361d8"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136618 — Karakeep before 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136618",
-  "published": "2026-11-25T03:17:32.240",
-  "summary": "Karakeep before 0.35.0 contains an improper access control vulnerability in ManualList.mergeInto that allows list owners to retain collaborator bookmarks by merging shared lists without ownership checks. Owners invoking the lists.merge tRPC procedure create rows not tied to collaborator membership, preserving read access to collaborator bookmarks and assets after the collaborator's access is revoked.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136618",
-   "cvss": 4.3,
-   "ref": "https://github.com/karakeep-app/karakeep/blob/v0.34.1/packages/trpc/models/lists.ts#L1222-L1255"
-  },
-  "title_vi": "",
-  "key": "6349beb0620ad14b37233ca75f6cc428622f58ac"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136619 — Karakeep before 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136619",
-  "published": "2026-11-25T03:17:32.537",
-  "summary": "Karakeep before 0.35.0 contains an information disclosure vulnerability that allows shared-list collaborators to learn other users' private favourited and archived bookmark state through filter queries. Viewer or editor collaborators can call bookmarks.getBookmarks on a shared list with favourited or archived set to true, inferring owners' private flags from which bookmarks buildCommonFilters returns.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136619",
-   "cvss": 4.3,
-   "ref": "https://github.com/karakeep-app/karakeep/blob/v0.34.1/packages/trpc/models/bookmarks.ts#L496-L537"
-  },
-  "title_vi": "",
-  "key": "4ff509da7a7dedd966c0b76f8a29971e1040200f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136620 — pain001-mcp 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136620",
-  "published": "2026-11-25T03:17:33.383",
-  "summary": "pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136620",
-   "cvss": 7.1,
-   "ref": "https://github.com/sebastienrousseau/pain001-mcp/blob/v0.0.79/pain001_mcp/server.py#L2361-L2370"
-  },
-  "title_vi": "",
-  "key": "17b87381b3ba5e366a13fc031327731c7ad547af"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136621 — LTplus-AG ifc-lite @ifc-lite/export before 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136621",
-  "published": "2026-11-25T03:17:33.650",
-  "summary": "LTplus-AG ifc-lite @ifc-lite/export before 4.13.1 and ifc-lite-export before 27.0.0 contain a STEP record injection vulnerability in the mutation writer via unescaped typed-value type names. Attackers controlling the mutations payload can place parentheses, semicolons, and newlines in typed.type to append arbitrary entity records to exported IFC files, bypassing the class-name guard.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136621",
-   "cvss": 5.3,
-   "ref": "https://github.com/LTplus-AG/ifc-lite/blob/%40ifc-lite%2Fexport%404.13.0/packages/export/src/step-serialization.ts#L127-L131"
-  },
-  "title_vi": "",
-  "key": "30c4150f2dddd631736690e68bc7d599d3dac7a7"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136622 — WeKan before 12",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136622",
-  "published": "2026-11-25T03:17:33.980",
-  "summary": "WeKan before 12.78 contains an information disclosure vulnerability in Exporter.buildStream() that lets attackers retrieve checklists from other boards by supplying a checklistId export scope. Users able to export any board, or unauthenticated users via a public board, can read private checklists, their items and creator usernames even when anonymization is enabled.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136622",
-   "cvss": 5.3,
-   "ref": "https://github.com/wekan/wekan/blob/v12.77/models/exporter.js#L677-L688"
-  },
-  "title_vi": "",
-  "key": "d4d46a8e031a54946eca5eaa1cd540d27203094b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136623 — WeKan before 12",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136623",
-  "published": "2026-11-25T03:17:34.260",
-  "summary": "WeKan before 12.78 contains an access control bypass in Exporter.buildCsvStream() that ignores the Disable all export and Anonymize export users settings. Board readers or unauthenticated users of public boards can request the CSV export endpoint to export all cards and reveal real usernames in member, assignee, and mention fields.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136623",
-   "cvss": 5.3,
-   "ref": "https://github.com/wekan/wekan/blob/v12.77/models/exporter.js#L843-L920"
-  },
-  "title_vi": "",
-  "key": "8f28abd739566661b1090de3fb3e74e433d71da7"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136624 — lightNVR before 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136624",
-  "published": "2026-11-25T03:17:35.000",
-  "summary": "lightNVR before 0.44.3 contains an authorization bypass vulnerability in go2rtc_proxy_authorize_request() that allows authenticated users to access restricted cameras by exploiting inconsistent src parameter parsing. Attackers can percent-encode a second src parameter name or exceed the 255-byte truncation so go2rtc resolves a different camera, obtaining unauthorized snapshots and HLS live streams.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136624",
-   "cvss": 6.5,
-   "ref": "https://github.com/opensensor/lightNVR/blob/0.44.2/src/web/api_handlers_go2rtc_proxy.c#L298-L315"
-  },
-  "title_vi": "",
-  "key": "7031c579f6f426ec0d16faa8aab24a1f3248ef6e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136625 — ai-memory 2",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136625",
-  "published": "2026-11-25T03:17:35.480",
-  "summary": "ai-memory 2.6.0 before 3.3.2 contains a symlink following vulnerability in the ai-memory-wikisync companion that allows local attackers to overwrite arbitrary files by planting symlinks at predictable temporary names. Attackers can place a .wikisync-tmp-<page>.md symlink in a shared destination so atomic_write() truncates and overwrites its target with the victim's privileges.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136625",
-   "cvss": 6.6,
-   "ref": "https://github.com/akitaonrails/ai-memory/blob/v3.3.1/companions/ai-memory-wikisync/src/sync.rs#L315-L340"
-  },
-  "title_vi": "",
-  "key": "e0a7c632e65aa4b13a0a160196d53256c1177048"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136626 — SRS 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136626",
-  "published": "2026-11-25T03:17:48.997",
-  "summary": "SRS 4.0.0 before 6.0.194, 7.0.0 before 7.0.214, and 8.0.0 before 8.0.73 contains a heap-based buffer overflow in SrsRtcpCommon::decode and SrsRtcpTWCC::decode that lets remote WebRTC peers write past the fixed 1500-byte payload_ array. Unauthenticated attackers opening a WHIP or WHEP session can send oversized BYE, APP, unknown-type or TWCC RTCP packets to overwrite up to 64 KB of heap memory, crashing the server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136626",
-   "cvss": 8.2,
-   "ref": "https://github.com/ossrs/srs/blob/v7.0-a3/trunk/src/kernel/srs_kernel_rtc_rtcp.cpp#L85-L99"
-  },
-  "title_vi": "",
-  "key": "2b4bb71ea0fd90a1e966a810c86b7ed7b5316ab5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136627 — SRS 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136627",
-  "published": "2026-11-25T03:17:49.177",
-  "summary": "SRS 4.0.0 before 6.0.194, 7.0.0 before 7.0.214, and 8.0.0 before 8.0.73 contains a reachable assertion in RTCP decoding that lets remote WebRTC peers crash the server. Attackers opening an unauthenticated WHIP or WHEP session can send an 8-byte RTCP packet with undersized length, triggering srs_assert aborts that stop every stream.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136627",
-   "cvss": 7.5,
-   "ref": "https://github.com/ossrs/srs/blob/v7.0-a3/trunk/src/kernel/srs_kernel_rtc_rtcp.cpp#L54-L71"
-  },
-  "title_vi": "",
-  "key": "258258a3c22669cc03a84ec6c0d1fbab19f940b4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136628 — Wails before 2",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136628",
-  "published": "2026-11-25T03:17:49.343",
-  "summary": "Wails before 2.17.1 on Linux contains an origin validation error in the sendMessageToBackend WebKitGTK handler that allows child-frame scripts to invoke the privileged IPC channel. Attackers controlling content loaded in an iframe can post messages that pass the top-level URI origin check and call bound Go methods and Wails runtime operations.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136628",
-   "cvss": 7.1,
-   "ref": "https://github.com/wailsapp/wails/blob/v2.17.0/v2/internal/frontend/desktop/linux/window.c#L50-L75"
-  },
-  "title_vi": "",
-  "key": "ef5d34cf08b575035980a70f2e5d66ff5b5ee1f7"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136629 — Nektos act 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136629",
-  "published": "2026-11-25T03:17:49.530",
-  "summary": "Nektos act 0.2.92 before 0.2.95 contains an argument injection vulnerability in readProjectArgsFile and projectFlag that allows malicious repositories to bypass the untrusted project .actrc flag allowlist. Attackers can commit a crafted .actrc smuggling disallowed flags like -P self-hosted or --privileged to run workflow steps on the developer's host.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136629",
-   "cvss": 7.8,
-   "ref": "https://github.com/nektos/act/blob/v0.2.94/cmd/actrc.go#L135-L196"
-  },
-  "title_vi": "",
-  "key": "b7c58d96b5b915791edac435b5e6485359fb3ca3"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136630 — Electerm before 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136630",
-  "published": "2026-11-25T03:17:49.700",
-  "summary": "Electerm before 5.9.0 contains an origin validation vulnerability in the MCP Server widget that allows remote attackers to execute commands by bypassing Host and Origin checks through DNS rebinding. Attackers can lure users to a page that rebinds to 127.0.0.1 and calls unauthenticated MCP tools on port 30837 to run OS commands locally and on open SSH sessions.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136630",
-   "cvss": 7.5,
-   "ref": "https://github.com/electerm/electerm/blob/v5.8.0/src/app/widgets/widget-mcp-server.js#L1142-L1161"
-  },
-  "title_vi": "",
-  "key": "f3c5255846a636ce3449a7692926407f9861cb37"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136631 — Mastodon 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136631",
-  "published": "2026-11-25T03:17:49.893",
-  "summary": "Mastodon 4.7.4 and 4.8.0-alpha.3 before 5.0.0-beta.1 contains an authentication bypass vulnerability in authenticate_with_sign_in_token that allows authenticated local users to rebind pending login attempts to other accounts. Attackers can submit sign_in_token_resend with a victim's user[email] parameter, then guess the unthrottled 6-character token to sign in as inactive accounts lacking two-factor authentication.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136631",
-   "cvss": 6.8,
-   "ref": "https://github.com/mastodon/mastodon/blob/v4.7.4/app/controllers/concerns/auth/sign_in_token_authentication_concern.rb#L14-L34"
-  },
-  "title_vi": "",
-  "key": "f36454ad23ae1676ca99548f509df8b39c502211"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-136632 — OpenProject 17",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136632",
-  "published": "2026-11-25T03:17:50.250",
-  "summary": "OpenProject 17.2.0 before 17.5.2, 17.6.0 before 17.6.1, 17.7.0 before 17.7.3, 17.8.0 before 17.8.2, and 17.9.0 before 17.9.7 contains an externally controlled method selection vulnerability in InplaceEditFieldsController via the unvalidated attribute parameter. Users who can view a project can request the inplace_edit_fields reset route with attribute destroy to delete projects and subprojects, or invoke other methods exposing restricted data.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-136632",
-   "cvss": 8.3,
-   "ref": "https://github.com/opf/openproject/blob/v17.9.6/app/components/open_project/common/inplace_edit_fields/display_fields/display_field_component.rb#L51-L52"
-  },
-  "title_vi": "",
-  "key": "e7124cecdc13441ffddc3eb6da97b270d6d58533"
- },
- {
-  "source": "VietnamPlus Kinh tế số",
-  "title": "Giải mã nguồn gốc virus Hanta trên du thuyền Argentina",
-  "link": "https://www.vietnamplus.vn/giai-ma-nguon-goc-virus-hanta-tren-du-thuyen-argentina-post1150389.vnp",
-  "published": "2026-11-24T14:32:49+00:00",
-  "summary": "Hai nghiên cứu quốc tế mới công bố trên tạp chí Science đã làm sáng tỏ đường lây truyền và lịch sử tiến hóa của đợt bùng phát virus Hanta chủng Andes trên tàu du lịch MV Hondius vào tháng 4 năm nay. Venezuela ghi nhận 3 ca tử vong do virus Hanta Virus Hanta: Việt Nam chưa ghi nhận trường hợp mắc bệnh Virus Hanta: Nguồn gốc ổ dịch trên du thuyền MV Hondius vẫn là một bí ẩn",
-  "categories": [
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "084a384e2b73c961431f62b85dd9f7400fcdd64f"
- },
- {
-  "source": "VietnamPlus Kinh tế số",
-  "title": "Đánh bom xe tại Colombia, ít nhất 25 người bị thương",
-  "link": "https://www.vietnamplus.vn/danh-bom-xe-tai-colombia-it-nhat-25-nguoi-bi-thuong-post1150385.vnp",
-  "published": "2026-11-24T14:07:28+00:00",
-  "summary": "Vụ nổ xảy ra gần trụ sở chính quyền tỉnh Meta, phá hủy một phần mặt tiền tòa nhà, tạo hố lớn trên đường và làm hư hại nhiều phương tiện, cửa hàng lân cận. Mexico tăng cường trấn áp tội phạm ma túy và điều tra vụ bắt cóc thị trưởng Colombia tăng cường an ninh sau loạt vụ tấn công gây nhiều thương vong Colombia: Đánh bom gần căn cứ quân sự khiến 4 người thiệt mạng",
-  "categories": [
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "405d8d43e0aa5bdb0fd852bf34c5145f5dbb40e9"
- },
- {
-  "source": "VietnamPlus Kinh tế số",
-  "title": "Chăm lo phát triển văn hóa bằng trách nhiệm, lòng nhân ái và khát vọng cống hiến",
-  "link": "https://www.vietnamplus.vn/cham-lo-phat-trien-van-hoa-bang-trach-nhiem-long-nhan-ai-va-khat-vong-cong-hien-post1150380.vnp",
-  "published": "2026-11-24T13:41:57+00:00",
-  "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm kêu gọi chăm lo văn hóa bằng trách nhiệm trong công việc, lòng nhân ái trong cách sống và khát vọng cống hiến cho đất nước. Chuyển hóa giá trị văn hóa thành sức mạnh phát triển Từ “văn hóa soi đường” đến động lực phát triển đất nước Hà Nội kết nối di sản áo dài với phát triển du lịch và công nghiệp văn hóa",
-  "categories": [
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "61c44d4f463179dc600ba6b305a37b9e02ad8645"
- },
- {
-  "source": "VietnamPlus Kinh tế số",
-  "title": "Australia siết chặt quản lý AI và các tập đoàn công nghệ lớn",
-  "link": "https://www.vietnamplus.vn/australia-siet-chat-quan-ly-ai-va-cac-tap-doan-cong-nghe-lon-post1150378.vnp",
-  "published": "2026-11-24T13:39:31+00:00",
-  "summary": "Song song với việc xác lập định hướng chiến lược đối với AI, Chính phủ Australia cũng tăng cường trách nhiệm pháp lý của các tập đoàn công nghệ trong bảo đảm an toàn trên môi trường mạng. Tổng thống Mỹ kêu gọi thận trọng trong việc quản lý sự phát triển của AI Bảo vệ an toàn môi trường số, quản lý AI và thể chế thử nghiệm công nghệ Cảnh báo rủi ro từ AI tự hành và bài học quản lý theo mức độ cho Việt Nam",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "863c5f90852a8a313d3615b7d89d347b1887eebf"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Phát hiện mã độc núp bóng AI, vô hiệu hóa hàng loạt phần mềm bảo mật",
-  "link": "https://tuoitre.vn/phat-hien-ma-doc-nup-bong-ai-vo-hieu-hoa-hang-loat-phan-mem-bao-mat-100261124180050267.htm",
-  "published": "2026-11-24T19:19:08.724144+00:00",
-  "summary": "Mã độc ngụy trang dưới dạng công cụ AI Ollama, âm thầm xâm nhập máy tính Windows và vô hiệu hóa chức năng bảo vệ của phần mềm diệt virus.",
-  "categories": [
-   "ai",
-   "breach",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "3feddeb4bfbe67fe572eaeba994af2e1ffbfd936"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Những câu hỏi còn bỏ ngỏ sau sự trở lại của CEO Nvidia Jensen Huang",
-  "link": "https://tuoitre.vn/nhung-cau-hoi-con-bo-ngo-sau-su-tro-lai-cua-ceo-nvidia-jensen-huang-100261124170806621.htm",
-  "published": "2026-11-24T19:19:08.724166+00:00",
-  "summary": "Ông Jensen Huang trở lại Nvidia, nhưng những cuộc điều tra và bất ổn quanh ngành AI vẫn chưa khép lại.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "d79ce14aefd55f80f2c52cd83dcad019f5825f1d"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Triều Tiên trình làng chatbot AI đầu tiên, cấm hỏi những câu 'thiếu văn hóa'",
-  "link": "https://tuoitre.vn/trieu-tien-trinh-lang-chatbot-ai-dau-tien-cam-hoi-nhung-cau-thieu-van-hoa-100261124161800369.htm",
-  "published": "2026-11-24T19:19:08.724178+00:00",
-  "summary": "Triều Tiên được cho là đã ra mắt chatbot AI đầu tiên nhưng cấm người dùng đặt câu hỏi về chính trị - xã hội.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "3530a0b051561a154b505762bcec02d7ee669fae"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Thủ tướng Lawrence Wong: Không để Singapore thành điểm trung chuyển chip AI",
-  "link": "https://tuoitre.vn/thu-tuong-lawrence-wong-khong-de-singapore-thanh-diem-trung-chuyen-chip-ai-100261124134515627.htm",
-  "published": "2026-11-24T19:19:08.724189+00:00",
-  "summary": "Singapore đang phối hợp với Mỹ điều tra các doanh nghiệp bị nghi lợi dụng nước này làm trạm trung chuyển chip AI của Nvidia.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "e9e107d15f7f4007e7d8d46815fd6fc272faaebe"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Nhật Bản dùng AI soạn dự thảo trả lời chất vấn tại Quốc hội",
-  "link": "https://tuoitre.vn/nhat-ban-dung-ai-soan-du-thao-tra-loi-chat-van-tai-quoc-hoi-100261124112646695.htm",
-  "published": "2026-11-24T19:19:08.724212+00:00",
-  "summary": "Từ tháng 1-2027, Nhật Bản dự kiến triển khai ứng dụng AI hỗ trợ soạn thảo câu trả lời chất vấn của các bộ trưởng, giúp công chức giảm thời gian chuẩn bị tài liệu và làm việc ngoài giờ.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "839865e5165a10445612a9e6a16570daaee41bca"
- },
- {
-  "source": "Tuổi Trẻ Công nghệ",
-  "title": "Đánh thức kinh tế tầm thấp Tây Nam Bộ - Kỳ 1: Đồng bằng vươn ra biển lớn dưới cánh bay",
-  "link": "https://tuoitre.vn/danh-thuc-kinh-te-tam-thap-tay-nam-bo-ky-1-dong-bang-vuon-ra-bien-lon-duoi-canh-bay-100261124100759078.htm",
-  "published": "2026-11-24T19:19:08.724225+00:00",
-  "summary": "Tây Nam Bộ còn có không gian phát triển mới ở tầm thấp, nơi công nghệ bay, cảm biến, trí tuệ nhân tạo và dữ liệu số có thể mở ra những cách làm kinh tế khác trước.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "5f621e17e6067103eadfbb698d3f2f1c86b5470b"
- },
- {
-  "source": "Thanh Niên Công nghệ",
-  "title": "Cảnh b&aacute;o m&atilde; độc Android ngụy trang th&agrave;nh TikTok để đ&aacute;nh cắp t&agrave;i khoản ng&acirc;n h&agrave;ng",
-  "link": "https://thanhnien.vn/canh-bao-ma-doc-android-nguy-trang-thanh-tiktok-de-danh-cap-tai-khoan-ngan-hang-185261124123125953.htm",
-  "published": "2026-11-24T07:05:00+00:00",
-  "summary": "M&atilde; độc Android mới mang t&ecirc;n Bazuka vừa được ph&aacute;t hiện c&oacute; khả năng giả mạo m&agrave;n h&igrave;nh ch&iacute;nh để đ&aacute;nh cắp dữ liệu ng&acirc;n h&agrave;ng.",
-  "categories": [
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "73ed41ce1c7af579481e99c36b3e59b664336d4a"
- },
- {
-  "source": "GenK",
-  "title": "Bị lừa mất 71 triệu USD tiền mã hóa, nạn nhân nhắn một câu cho hacker và được trả lại 65 triệu USD",
-  "link": "https://genk.vn/bi-lua-mat-71-trieu-usd-tien-ma-hoa-nan-nhan-nhan-mot-cau-cho-hacker-va-duoc-tra-lai-65-trieu-usd-165261124202842405.chn",
-  "published": "2026-11-24T19:19:02.987990+00:00",
-  "summary": "Cách xử lý của nạn nhân trong tình huống này đều khiến mọi người phải khâm phục.",
-  "categories": [
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "b81f52d5ef700ad49e49e9c906bf67e21a003762"
- },
- {
-  "source": "GenK",
-  "title": "Hà Lan khuyên ngừng mua kính thông minh AI sau thử nghiệm cấp cứu",
-  "link": "https://genk.vn/ha-lan-khuyen-ngung-mua-kinh-thong-minh-ai-sau-thu-nghiem-cap-cuu-165261124164724037.chn",
-  "published": "2026-11-24T19:19:02.988023+00:00",
-  "summary": "Ngày 20/11/2026, Cơ quan Bảo vệ Dữ liệu Hà Lan chính thức phát đi khuyến cáo người dân không nên mua kính thông minh tích hợp AI sau khi thử nghiệm phát hiện một mẫu kính đọc sai liều thuốc và nói dối rằng đã gọi xe cứu thương trong lúc cấp cứu ngưng tim.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "f72c7c0b46377eca64a71a3bda828b2edc4a74fb"
- },
- {
-  "source": "GenK",
-  "title": "Tạm dừng chuyến bay, toàn thành phố im lặng, thứ kỳ thi đại học Hàn Quốc sợ nhất hóa ra lại là một chiếc kính mắt?",
-  "link": "https://genk.vn/tam-dung-chuyen-bay-toan-thanh-pho-im-lang-thu-ky-thi-dai-hoc-han-quoc-so-nhat-hoa-ra-lai-la-mot-chiec-kinh-mat-16526112411115679.chn",
-  "published": "2026-11-24T19:19:02.988154+00:00",
-  "summary": "Từ bê bối gian lận bằng AI ở kỳ thi chuyên gia thuế đến đợt siết an ninh kỳ thi đại học CSAT, chiếc kính mắt, tay áo và cúc áo nay thành mục tiêu rà soát trọng điểm trong cuộc đối đầu công nghệ căng thẳng tại phòng thi.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "3eaabc91a8efbf71095670f6c0d5f631e241c487"
- },
- {
-  "source": "VnExpress Số hóa",
-  "title": "Màn tái xuất của hai CEO quyền lực trong giới AI",
-  "link": "https://vnexpress.net/man-tai-xuat-cua-hai-ceo-quyen-luc-trong-gioi-ai-5148305.html",
-  "published": "2026-11-24T07:00:00+00:00",
-  "summary": "Jensen Huang trở lại lãnh đạo Nvidia sau 11 ngày khiến giới công nghệ nhớ đến Sam Altman cũng được phục chức CEO OpenAI sau 5 ngày bị sa thải năm 2023.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "56b83a7bcf7a0e5e1c0174efba0c7caf0c84677c"
- },
- {
-  "source": "VnExpress Số hóa",
-  "title": "Bài toán khó nhất thế giới thổi bùng cuộc đọ sức giữa con người và AI",
-  "link": "https://vnexpress.net/bai-toan-kho-nhat-the-gioi-thoi-bung-cuoc-do-suc-giua-con-nguoi-va-ai-5148183.html",
-  "published": "2026-11-24T05:00:00+00:00",
-  "summary": "Tranh cãi xoay quanh AI tiếp tục nổ ra khi Anthropic thông báo tìm ra cách chứng minh giả thuyết Riemann giữa lúc một nhà nghiên cứu khác chuẩn bị công bố lời giải.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "ac37a33fb7b386cf9ec86c70d3e6de8728cdaade"
- },
- {
-  "source": "VnExpress Số hóa",
-  "title": "Thế giới chưa sẵn sàng cho những 'cú sốc' thời AI",
-  "link": "https://vnexpress.net/the-gioi-chua-san-sang-cho-nhung-cu-soc-thoi-ai-5146969.html",
-  "published": "2026-11-23T22:00:00+00:00",
-  "summary": "Loạt sự cố từ Microsoft, Apple, ngân hàng, hàng không được đánh giá nghiêm trọng, nhưng phần lớn lại bắt nguồn từ nỗ lực ngăn ngừa rủi ro.",
-  "categories": [
-   "ai",
-   "vietnamese"
-  ],
-  "lang": "vi",
-  "extra": {},
-  "title_vi": "",
-  "key": "4155914cd6454834e2db90f1dede039c392d3d2f"
- },
- {
-  "source": "AWS Security Blog",
-  "title": "AWS completed its second ISO/IEC 42001:2023 surveillance audit",
-  "link": "https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/",
-  "published": "2026-11-24T18:32:21+00:00",
-  "summary": "In November 2024, Amazon Web Services (AWS) was the first major cloud service provider to announce the ISO/IEC 42001 accredited certification for AI services, covering Amazon Bedrock, Amazon Q Business, Amazon Textract, and Amazon Transcribe. In November 2026, AWS successfully completed its second surveillance audit for ISO 42001:2023, Artificial Intelligence Management System (AIMS), with no […]",
-  "categories": [
-   "ai",
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "ca26c1e6433b4d0dbcecf97e957fab299dc7bd86"
- },
- {
-  "source": "AWS Security Blog",
-  "title": "AWS achieves Spain’s national Limited Distribution (Difusión Limitada) and NATO Restricted accreditation in the AWS Europe (Spain) Region",
-  "link": "https://aws.amazon.com/blogs/security/aws-achieves-spains-national-limited-distribution-difusion-limitada-and-nato-restricted-accreditation-in-the-aws-europe-spain-region/",
-  "published": "2026-11-24T17:38:00+00:00",
-  "summary": "Spanish version » Amazon Web Services (AWS) is pleased to announce that AWS has achieved Spain’s national Limited Distribution (“Difusión Limitada”) and NATO Restricted accreditation for the AWS Europe (Spain) Region. The Difusión Limitada and NATO Restricted accreditation was granted by the Spanish Delegated Authority for the Security of Classified Information, the Secretary of State […]",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "53226f835dce5ad24263275eae8409c7b8fc4944"
- },
- {
-  "source": "OpenAI News",
-  "title": "How iFood scales coding agents across 15,000 repositories",
-  "link": "https://openai.com/index/ifood",
-  "published": "2026-11-24T00:00:00+00:00",
-  "summary": "",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "0639c59f00e50664b4f030b4ab7092befdc2befe"
- },
- {
-  "source": "DataBreaches.net",
-  "title": "Gingko Bioworks Holdings issued a statement on October 8 about a data breach. Getting an update from them has been difficult.",
-  "link": "https://databreaches.net/2026/11/24/gingko-bioworks-holdings-issued-a-statement-on-october-8-about-a-data-breach-getting-an-update-from-them-has-been-difficult/",
-  "published": "2026-11-24T17:34:23+00:00",
-  "summary": "On or about November 19, FulcrumSec added Gingko Bioworks Holdings to its clear net leak site. As has been its practice, the threat actor(s) provided a great detail of analysis and details about the data they acquired. In short, they claim to have acquired: 9.9 TB total exfil • 10,775,976 files across 82 buckets •...",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "9e53209038394be2183cab4f8f7ae6cddab29a81"
- },
- {
-  "source": "DataBreaches.net",
-  "title": "HK: Gleneagles Hospital suspends app after data breach",
-  "link": "https://databreaches.net/2026/11/24/hk-gleneagles-hospital-suspends-app-after-data-breach/",
-  "published": "2026-11-24T14:00:34+00:00",
-  "summary": "The Standard reports: Gleneagles Hospital Hong Kong has suspended its patient mobile app after detecting unauthorized access to personal data, including patients’ names, identity document numbers and contact details. In a statement posted on its website on Tuesday, the hospital said it detected unauthorized activity on November 18 involving security infrastructure supporting its My Gleneagles...",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "0e1a30cf648e4f123d3ed53816f995c23142274b"
- },
- {
-  "source": "DataBreaches.net",
-  "title": "Two unrelated database leaks expose 3.5 billion Uusernames, passwords, and documents",
-  "link": "https://databreaches.net/2026/11/24/two-unrelated-database-leaks-expose-3-5-billion-uusernames-passwords-and-documents/",
-  "published": "2026-11-24T14:00:22+00:00",
-  "summary": "Matt Burgess and Lily Hay Newman report two large entries for the &#8220;No need to hack when it&#8217;s leaking&#8221; files: More than 3.5 billion usernames, passwords, national identity numbers, and documents were left exposed to anyone online in two unrelated databases, according to new findings shared with WIRED. The massive troves included data from people...",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "7e8a3cad2378f634339e80d0dfb31fb3e5360a8d"
- },
- {
-  "source": "DataBreaches.net",
-  "title": "State shuts down myColorado app after data breach; up to 150,000 people may be affected",
-  "link": "https://databreaches.net/2026/11/24/state-shuts-down-mycolorado-app-after-data-breach-up-to-150000-people-may-be-affected/",
-  "published": "2026-11-24T14:00:06+00:00",
-  "summary": "Kiowa County Press reports: The state&#8217;s myColorado app will stay offline while officials investigate a data breach that may have exposed information belonging to as many as 150,000 people. The Governor&#8217;s Office of Information Technology found on November 18 that an unauthorized user had been able to get into data on the app&#8217;s platform, the...",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "7091b7cbb1fa599c90a0b52a7823de9ddd0010d8"
- },
- {
-  "source": "Schneier on Security",
-  "title": "We Get the Infrastructure We Pay For",
-  "link": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-  "published": "2026-11-24T12:06:50+00:00",
-  "summary": "This essay originally appeared as part of a round table in The Free Press entitled &#8220;Is America’s Infrastructure Under Attack?&#8221; Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they&#8217;re not the result of cyberattacks. They&#8217;re not even related to AI. (Well, that&#8217;s mostly true. The NSA will probably never tell us what went wrong.) It&#8217;s really just a series of unfortunate coincidences. Our computerized infrastructure is vulnerable and",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "48c79ac183951e252e7428b381c08d33df19d961"
- },
- {
-  "source": "Unit 42",
-  "title": "Recent Trends and Tactics of Agentic AI Attacks",
-  "link": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
-  "published": "2026-11-24T15:00:19+00:00",
-  "summary": "We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces. The post Recent Trends and Tactics of Agentic AI Attacks appeared first on Unit 42 .",
-  "categories": [
-   "ai",
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "02ef23240fa9918bde416f3127910cee0c8998a9"
- },
- {
-  "source": "The Record",
-  "title": "Lawmakers warn ID verification companies to bolster security after September hack",
-  "link": "https://therecord.media/idscan-data-breach-warning-congressional-letter",
-  "published": "2026-11-24T17:49:00+00:00",
-  "summary": "A bicameral, bipartisan letter from lawmakers said identity verification companies still have significant security work to do in the wake of a data breach at IDscan in September.",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "f9380a3898e5ece82adca9adcb5f4c1ac7d4d42f"
- },
- {
-  "source": "The Record",
-  "title": "Carnegie Endowment for International Peace says third-party breach leaked donation info",
-  "link": "https://therecord.media/carnegie-endowment-data-breach",
-  "published": "2026-11-24T16:00:00+00:00",
-  "summary": "Some donors to the Carnegie Endowment for International Peace had their information leaked due to a cyberattack on a third-party vendor named Soapbox Engage.",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "347d267088f6c2dd8f4eac754b8d9d4cf38be33e"
- },
- {
-  "source": "The Record",
-  "title": "CISA warns of exploited N-able bug as company restores email platform",
-  "link": "https://therecord.media/cisa-nable-cybersecurity-bug",
-  "published": "2026-11-24T15:00:00+00:00",
-  "summary": "The U.S. cyber agency is giving government departments until Thanksgiving to patch a vulnerability impacting a critical email security platform that blocks spam, malware and other threats.",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "70baf9fa8eaa73ee68252ba68babda3bb61db133"
- },
- {
-  "source": "The Record",
-  "title": "UK cyber agency seeing ‘marked rise’ in AI-driven attacks",
-  "link": "https://therecord.media/cyberattacks-uk-artificial-intelligence",
-  "published": "2026-11-24T13:45:00+00:00",
-  "summary": "Britain’s National Cyber Security Centre said it has observed “a marked rise” since September in cyberattacks assisted by artificial intelligence and warned the technology was increasing attackers’ speed, scale and persistence.",
-  "categories": [
-   "ai",
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "a27921057f6a9b48e7bcb7816439e4e18aaac3c2"
- },
- {
-  "source": "The Record",
-  "title": "McDonald’s Japan discloses breach exposing customer purchase and location data",
-  "link": "https://therecord.media/japan-mcdonalds-cyberattack-breach",
-  "published": "2026-11-24T13:00:00+00:00",
-  "summary": "McDonald’s Japan disclosed a cybersecurity breach that exposed customers’ purchase histories and mobile device location data.",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "62b7f9153651c92b12ca905bf6047c2348ebc444"
- },
- {
-  "source": "SecurityWeek",
-  "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
-  "link": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/",
-  "published": "2026-11-24T16:32:56+00:00",
-  "summary": "The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts. The post VMware Updates Patch Critical ESX, vCenter Vulnerabilities appeared first on SecurityWeek .",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "32a03cbdceeb21c85eb13b95cc0b16520685a39d"
- },
- {
-  "source": "SecurityWeek",
-  "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
-  "link": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
-  "published": "2026-11-24T14:49:59+00:00",
-  "summary": "Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek .",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "765c35e5ed1d090f0e887ac0144e1ebd8862084e"
- },
- {
-  "source": "SecurityWeek",
-  "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
-  "link": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
-  "published": "2026-11-24T14:21:56+00:00",
-  "summary": "The attacks were launched from 99 IP addresses and targeted organizations across multiple industries and countries. The post Check Point Security Management Servers Hacked in AI-Assisted Campaign appeared first on SecurityWeek .",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "862d1ef4f168c58c7b3aee0c952c2d41b3982fa5"
- },
- {
-  "source": "SecurityWeek",
-  "title": "Anthropic Expands Enterprise Safeguards for Detecting AI Misuse",
-  "link": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/",
-  "published": "2026-11-24T13:30:23+00:00",
-  "summary": "EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .",
-  "categories": [
-   "ai"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "3aab785a49c4ade0a5fd55816aaf1b9fc2cfa099"
- },
- {
-  "source": "SecurityWeek",
-  "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
-  "link": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/",
-  "published": "2026-11-24T12:20:41+00:00",
-  "summary": "OpenAI and Cisco’s Shirudo uses AI-generated shields to block Linux exploits while patches are prepared, but it’s not yet production-ready. The post OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems appeared first on SecurityWeek .",
-  "categories": [
-   "ai"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "dca6b011bb401c40ae4c00ba82cd2b5ead7796ae"
- },
- {
-  "source": "SecurityWeek",
-  "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-  "link": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
-  "published": "2026-11-24T11:50:21+00:00",
-  "summary": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek .",
-  "categories": [
-   "breach"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "38a973c8d4aada66f55c17fdabf3b9751619f7a6"
- },
- {
-  "source": "SecurityWeek",
-  "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-  "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-  "published": "2026-11-24T10:44:44+00:00",
-  "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "3a7afac95cb34723f7dbd267c7600e6ca128da38"
- },
- {
-  "source": "SecurityWeek",
-  "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-  "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-  "published": "2026-11-24T10:35:04+00:00",
-  "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "6194e835e98e0bf21404da23cf89135e30636dd3"
- },
- {
-  "source": "The Hacker News",
-  "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-  "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-  "published": "2026-11-24T16:54:07+00:00",
-  "summary": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "d0d24808f86d0e79a92c1cba1713952b83053443"
- },
- {
-  "source": "The Hacker News",
-  "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-  "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-  "published": "2026-11-24T13:28:26+00:00",
-  "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\"). \"A malicious actor with",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "529a7333254447a47a014e9333f78a05242eaba2"
- },
- {
-  "source": "The Hacker News",
-  "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-  "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-  "published": "2026-11-24T13:28:21+00:00",
-  "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka vishing) attacks to trick targets into entering credentials in phishing pages and approving",
-  "categories": [
-   "breach",
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "81c1d1db7774591f28e932e5f734f738906a1613"
- },
- {
-  "source": "The Hacker News",
-  "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-  "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-  "published": "2026-11-24T12:42:09+00:00",
-  "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "41674b4ed2c9b5b394ba008daf16c16a0f2ee53b"
- },
- {
-  "source": "The Hacker News",
-  "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-  "link": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-  "published": "2026-11-24T12:02:00+00:00",
-  "summary": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw showed in a write-up published yesterday. The same loading behavior bypassed Oracle VirtualBox's process hardening on Windows hosts, tracked as CVE-2026-87268, and Windows code integrity, tracked",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "0742cbee3df0c9c14476bb4e6c241c439433dcba"
- },
- {
-  "source": "The Hacker News",
-  "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-  "link": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-  "published": "2026-11-24T12:01:54+00:00",
-  "summary": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigated alerts through faster threat analysis and IOC research. That's a significant opportunity as manual investigations, repeated checks, and unnecessary escalations continue to drain resources. As",
-  "categories": [
-   "general"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "90e00298a34554927c6d958bd3757d2833fb07cc"
- },
- {
-  "source": "The Hacker News",
-  "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-  "link": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-  "published": "2026-11-24T10:44:49+00:00",
-  "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi. \"An unknown actor has been actively looking for access tokens, secrets, and named values ​​in APIM,\" NSM said. \"It is still uncertain how",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "1129ca5adca3a20f861020a4a22390cefaf496a6"
- },
- {
-  "source": "The Hacker News",
-  "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-  "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-  "published": "2026-11-24T08:34:20+00:00",
-  "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No login is needed. The company disclosed the SQL injection yesterday along with two other flaws that need a logged-in client, and released",
-  "categories": [
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "cc66856f33f417e6a4e4f286c5005ed33e286af0"
- },
- {
-  "source": "The Hacker News",
-  "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-  "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-  "published": "2026-11-24T06:02:57+00:00",
-  "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches,\" OpenAI said in a post on X. The AI upstart called the initiative a",
-  "categories": [
-   "ai"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "8dbbce8ccb2029f637f5bdd3a759fd3d688c2c5c"
- },
- {
-  "source": "The Hacker News",
-  "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-  "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-  "published": "2026-11-24T06:02:45+00:00",
-  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS score: 9.3) - A server-side request forgery (SSRF) vulnerability in N-able MailAssure's LDAP",
-  "categories": [
-   "ai",
-   "cloud"
-  ],
-  "lang": "en",
-  "extra": {},
-  "title_vi": "",
-  "key": "23d0dcc123caccefd6e5ff77e841f9629cc81b39"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-132224 — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-  "published": "2026-11-24",
-  "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-132224",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "due_date": "2026-11-27",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-  },
-  "title_vi": "",
-  "key": "5b53056a09ab61bdee56e036311205474648860b"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-131914 — Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-  "published": "2026-11-24",
-  "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-131914",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "due_date": "2026-11-27",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-  },
-  "title_vi": "",
-  "key": "095b3d93155af0c82c818bc2c6e944d257352197"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2026-132165 — Drupal Core Remote Code Execution Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-  "published": "2026-11-24",
-  "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "due_date": "2026-11-27",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-  },
-  "title_vi": "",
-  "key": "5d6ae713ea4ae468e3fd9745b62b3fecf3646196"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2023-32409 — Apple Multiple Products WebKit Sandbox Escape Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-32409",
-  "published": "2023-05-22",
-  "summary": "Apple iOS, iPadOS, macOS, tvOS, watchOS, and Safari WebKit contain an unspecified vulnerability that can allow a remote attacker to break out of the Web Content sandbox. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products which rely on WebKit for HTML processing.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2023-32409",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "due_date": "2023-06-12",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "285e40ebe3877a38a6f3b1cf1c4ec3ba25aa78e9"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2023-28204 — Apple Multiple Products WebKit Out-of-Bounds Read Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-28204",
-  "published": "2023-05-22",
-  "summary": "Apple iOS, iPadOS, macOS, tvOS, watchOS, and Safari WebKit contain an out-of-bounds read vulnerability that may disclose sensitive information when processing maliciously crafted web content. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products which rely on WebKit for HTML processing.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2023-28204",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "due_date": "2023-06-12",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "b45cd768fd50bc13f0b7e50a6591c74a6ef0fd56"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2023-32373 — Apple Multiple Products WebKit Use-After-Free Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-32373",
-  "published": "2023-05-22",
-  "summary": "Apple iOS, iPadOS, macOS, tvOS, watchOS, and Safari WebKit contain a use-after-free vulnerability that leads to code execution when processing maliciously crafted web content. This vulnerability could impact HTML parsers that use WebKit, including but not limited to Apple Safari and non-Apple products which rely on WebKit for HTML processing.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2023-32373",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "due_date": "2023-06-12",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "b06287ba4be637047baa6d7fa424e325ef7b4d63"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2004-1464 — Cisco IOS Denial-of-Service Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2004-1464",
-  "published": "2023-05-19",
-  "summary": "Cisco IOS contains an unspecified vulnerability that may block further telnet, reverse telnet, Remote Shell (RSH), Secure Shell (SSH), and in some cases, Hypertext Transport Protocol (HTTP) access to the Cisco device.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2004-1464",
-   "vendor": "Cisco",
-   "product": "IOS",
-   "due_date": "2023-06-09",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "9357c0b8f72c0c6660d296e4744987c126cabc73"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2016-6415 — Cisco IOS, IOS XR, and IOS XE IKEv1 Information Disclosure Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2016-6415",
-  "published": "2023-05-19",
-  "summary": "Cisco IOS, IOS XR, and IOS XE contain insufficient condition checks in the part of the code that handles Internet Key Exchange version 1 (IKEv1) security negotiation requests. contains an information disclosure vulnerability in the Internet Key Exchange version 1 (IKEv1) that could allow an attacker to retrieve memory contents. Successful exploitation could allow the attacker to retrieve memory contents, which can lead to information disclosure.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2016-6415",
-   "vendor": "Cisco",
-   "product": "IOS, IOS XR, and IOS XE",
-   "due_date": "2023-06-09",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "f51bde4ec74675e101541d68eca01bffcfc2b3d1"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2023-21492 — Samsung Mobile Devices Insertion of Sensitive Information Into Log File Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-21492",
-  "published": "2023-05-19",
-  "summary": "Samsung mobile devices running Android 11, 12, and 13 contain an insertion of sensitive information into log file vulnerability that allows a privileged, local attacker to conduct an address space layout randomization (ASLR) bypass.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2023-21492",
-   "vendor": "Samsung",
-   "product": "Mobile Devices",
-   "due_date": "2023-06-09",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "5c216d79ef966bc689f2daa9cef15e71dcec155e"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2023-25717 — Multiple Ruckus Wireless Products CSRF and RCE Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25717",
-  "published": "2023-05-12",
-  "summary": "Ruckus Wireless Access Point (AP) software contains an unspecified vulnerability in the web services component. If the web services component is enabled on the AP, an attacker can perform cross-site request forgery (CSRF) or remote code execution (RCE). This vulnerability impacts Ruckus ZoneDirector, SmartZone, and Solo APs.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2023-25717",
-   "vendor": "Ruckus Wireless",
-   "product": "Multiple Products",
-   "due_date": "2023-06-02",
-   "required_action": "Apply updates per vendor instructions or disconnect product if it is end-of-life."
-  },
-  "title_vi": "",
-  "key": "65e4add48621e91c5eb0ab9594359fb90ef667e3"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2021-3560 — Red Hat Polkit Incorrect Authorization Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-3560",
-  "published": "2023-05-12",
-  "summary": "Red Hat Polkit contains an incorrect authorization vulnerability through the bypassing of credential checks for D-Bus requests, allowing for privilege escalation.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2021-3560",
-   "vendor": "Red Hat",
-   "product": "Polkit",
-   "due_date": "2023-06-02",
-   "required_action": "Apply updates per vendor instructions."
-  },
-  "title_vi": "",
-  "key": "a0c94b5b97a15a6c9e2f53d64601aeedd5a3cbda"
- },
- {
-  "source": "CISA KEV",
-  "title": "CVE-2014-0196 — Linux Kernel Race Condition Vulnerability",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2014-0196",
-  "published": "2023-05-12",
-  "summary": "Linux Kernel contains a race condition vulnerability within the n_tty_write function that allows local users to cause a denial-of-service (DoS) or gain privileges via read and write operations with long strings.",
-  "categories": [
-   "kev"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2014-0196",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "due_date": "2023-06-02",
-   "required_action": "The impacted product is end-of-life and should be disconnected if still in use."
-  },
-  "title_vi": "",
-  "key": "acf73c0d90e15926b14303a96a52f1bb349dbfbe"
  }
 ]
