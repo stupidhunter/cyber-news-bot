@@ -25757,5 +25757,19 @@
  "976745ffb5d018a19a2f8bf1340c2bb44e533479": "CVE-2026-145618 — Snipe-IT trước phiên bản 8",
  "f91fbcc5552fb3d1d3569637e652ac6c3776af51": "CVE-2026-145619 — Snipe-IT từ 8",
  "017fe06ee0180d48a240d50e7ed407ed1bc7248a": "CVE-2026-145620 — Snipe-IT trước phiên bản 8",
- "bea666f919653487dbf177347dd1698085e5a00a": "CVE-2026-145621 — Snipe-IT từ 8"
+ "bea666f919653487dbf177347dd1698085e5a00a": "CVE-2026-145621 — Snipe-IT từ 8",
+ "b5c999c2d4ca8b294f28cd587bbf5daba7ca618c": "CVE-2026-104640 — Plugin WordPress Gutenberg Block Editor Toolkit đến phiên bản 1",
+ "deb4f0a8474803c4b84f389119a9f676829e0333": "CVE-2026-111968 — Plugin Mail Subscribe List của WordPress đến phiên bản 2",
+ "815c0a63bb47003382b94dde63672863bccc0f07": "CVE-2026-118419 — Plugin WP Directory Kit WordPress trước phiên bản 1",
+ "7763996328a317cf5ede67660431fbebb24574c7": "CVE-2026-119041 — Plugin WP Crowdfunding cho WordPress đến phiên bản 2",
+ "5bd7fdb6efb66ff657cbd37e21dd60b4f1e7f239": "CVE-2026-128903 — Plugin Social News Center WordPress đến phiên bản 0",
+ "887bee6a28df91b9a2db3e1c5a53899c784b0eb2": "CVE-2026-132060 — Plugin Webcomic WordPress đến phiên bản 5",
+ "4a992295d9a710c21478f46f5685dada7c5920af": "CVE-2026-132067 — Plugin WordPress Amazon Product in a Post Plugin đến phiên bản 5",
+ "68296d40811c19c839c0cac47955f19ffe5e1b71": "CVE-2026-13141 — Plugin WordPress Hostinger Tools trước phiên bản 3",
+ "be827444ab0b31c08284c2304c4ee6b5b646842f": "CVE-2026-136104 — Lỗ hổng giải mã dữ liệu không đáng tin cậy trong all-in-one-wp-migration của ServMask, Inc All-in-One WP Migration cho phép chèn đối tượng",
+ "7bd1e357d7bc265683a57fca0c6cfc29bac36839": "CVE-2026-145738 — Plugin cweagans composer-patches (còn gọi là Composer Patches) 2",
+ "ec571afeee61105a2132afbd6ac616a2ce8bbb54": "CVE-2026-145754 — less trước phiên bản 713 xử lý sai các chuỗi thoát",
+ "2757e5b02e5c82838928d68b29a8fe4778098331": "CVE-2026-145755 — Thư viện OpenSAML C++ trước phiên bản 3",
+ "0515ddfa28df02dd5010876bd3a6daf5b2523ad0": "CVE-2026-136756 — Text::Minify::XS phiên bản từ 0",
+ "71bbbf7946e9625e01a999dbc1fe225be4e8a92d": "CVE-2026-145760 – Text::Minify::XS các phiên bản trước 0"
 }
