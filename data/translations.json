@@ -29096,5 +29096,17 @@
  "02b9c06b0c1be85e20e21cdf8348db8e47aba435": "Các lỗ hổng trên thiết bị Cisco, Barracuda Edge có mức độ nghiêm trọng tối đa đang bị tấn công",
  "8a1ddf1ed8d29ac3a86f9e106f928ad3be44b87d": "Ý thông qua dự luật về mạng xã hội cho thanh thiếu niên, tham gia làn sóng các quốc gia cấm truy cập mạng xã hội",
  "24cc955d37c9f7989683dcd30aff45ab8d39d6ff": "Cửa hậu SUOMIRAT mới viết bằng ngôn ngữ lập trình Rust có khả năng lây nhiễm như sâu máy tính được triển khai thông qua các cuộc tấn công ClickFix",
- "e6d4fc0938c4e7d2cc2894ca98314e3bd8416562": "Tin tặc khai thác tám lỗ hổng Mitel MiCollab và MiVoice, bao gồm các lỗ hổng RCE nghiêm trọng"
+ "e6d4fc0938c4e7d2cc2894ca98314e3bd8416562": "Tin tặc khai thác tám lỗ hổng Mitel MiCollab và MiVoice, bao gồm các lỗ hổng RCE nghiêm trọng",
+ "822e0b96650d34c7cb5f8ae1af0cfcb2c4231362": "CVE-2026-128977 — Lỗ hổng sử dụng sau khi giải phóng bộ nhớ trong cầu nối DRM/Galcore của trình điều khiển nhân GPU NXP Vivante/Galcore có thể cho phép kẻ tấn công cục bộ có đặc quyền thấp giải phóng bộ nhớ video trước",
+ "8388ed91537eed60ce905e7b943c7fa1c34db5b5": "CVE-2026-150281 — mẫu a",
+ "da07beaa333de27fc3afa6b865eaec3d514c3d06": "CVE-2026-152009 — Budibase là một nền tảng mã nguồn mở ít mã hóa",
+ "874ec541d677a1c2a1e7945a930602f6dd627e32": "CVE-2026-155713 — Một lỗ hổng bảo mật trong HPE Integrated Lights-Out 7 (iLO 7) có thể cho phép truy cập trái phép vào nội dung firmware được bảo vệ",
+ "84a438d2fa6bbca2714e491388bb812c78f7f925": "CVE-2026-155714 — Một lỗ hổng bảo mật trong các biện pháp kiểm soát quyền truy cập cấu hình SSH của HPE Integrated Lights-Out 7 (iLO 7) có thể cho phép thực thi mã với quyền hạn",
+ "8466d9472810e8593a80beb5502506414cc01f6d": "CVE-2026-155715 — Một lỗ hổng bảo mật trong HPE Integrated Lights-Out 7 (iLO 7) trong quản lý đặc quyền máy chủ web có thể cho phép thực thi mã với đặc quyền",
+ "efa730656823570db83d0266a941584eb9ce14d3": "CVE-2026-155716 — Một lỗ hổng trong Trình quản lý cập nhật firmware (FUM) của HPE Integrated Lights-Out 7 (iLO 7) có thể cho phép một người dùng được xác thực có đặc quyền gây ra lỗi bộ nhớ",
+ "6feda2cf6e3e3133a302d03eddc47a0d16c1dd45": "CVE-2026-155940 — ### Tóm tắt Bộ định tuyến của Starlette chấp nhận các đường dẫn yêu cầu có ký tự xuống dòng ở cuối (`%0A`), cho phép một yêu cầu như `/admin%0A` khớp với đường dẫn `/admin`",
+ "eca58b9c08a2d22481cef18ec69b3a9cc165c032": "Google tìm ra cách mới để kích hoạt lỗ hổng nghiêm trọng trong nhân Linux mà không cần sử dụng Multipath TCP",
+ "e3e899e1821b640c0bc3948e5cef702f9adb3380": "Năm ứng dụng Meta Muse giả mạo trên App Store của Apple chiếm đoạt tài khoản Facebook bất chấp tính năng xác thực 2 yếu tố",
+ "79d614e8050d0eccc4ac0730facc5053f9c6b6ef": "Tin tặc khai thác hai lỗ hổng trong plugin sao lưu của Acronis, đe dọa các máy chủ lưu trữ Linux",
+ "db6ab9b06c1f7f2a83f8f3580a0b1bafb897ab7a": "Quan sát BGP trong thời gian RPKI ngừng hoạt động"
 }
