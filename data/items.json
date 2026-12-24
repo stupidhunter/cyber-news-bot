@@ -1,6 +1,852 @@
 [
  {
   "source": "VietnamPlus Kinh tế số",
+  "title": "Syria: Đánh bom xe tại thủ đô Damascus làm nhiều người bị thương",
+  "link": "https://www.vietnamplus.vn/syria-danh-bom-xe-tai-thu-do-damascus-lam-nhieu-nguoi-bi-thuong-post1156655.vnp",
+  "published": "2026-12-24T15:34:04+00:00",
+  "summary": "Vụ đánh bom xe ở thủ đô Damascus khiến nhiều người bị thương, làm dấy lên lo ngại về an ninh khi Syria nỗ lực ổn định và tái thiết đất nước. Syria: Nổ xe buýt gần thủ đô Damascus khiến 2 người chết và 13 người bị thương Syria: Mùa Giáng sinh đặc biệt giữa nỗi lo an ninh tại Damascus Syria: Tấn công bằng rocket tại thủ đô Damascus",
+  "categories": [
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "373df8ad74546f90097aa18386fdbbfd52b1e95f"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+  "link": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+  "published": "2026-12-24T16:49:14+00:00",
+  "summary": "Tawnell D. Hobbs, Danielle Ivory, and Yanan Sun report: In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients. The hackers,...",
+  "categories": [
+   "ai",
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Tin tặc đang đánh cắp những bí mật sâu sắc nhất của bạn như thế nào và AI đang trợ giúp",
+  "key": "b2c0214fb8bc8d7e93a3782b1e5fbc43d0f12838"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "Singapore Health Group Investigates Cyberattack",
+  "link": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+  "published": "2026-12-24T16:30:18+00:00",
+  "summary": "Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial intelligence tools and allowed unauthorized access to information belonging to about 1.1 million people. The information potentially accessed includes names, contact details, national identification numbers, ages and administrative codes associated...",
+  "categories": [
+   "ai",
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Tập đoàn Y tế Singapore điều tra vụ tấn công mạng",
+  "key": "3dd2c2da613c8ce59f295d310001c827da1c8dca"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
+  "link": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
+  "published": "2026-12-24T16:27:50+00:00",
+  "summary": "Kate Stephenson reports: Melbourne Dental Clinic patients have been left blindsided after their patient data was secretly stolen in an internal data breach. Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to blame. “The...",
+  "categories": [
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Bệnh nhân của Phòng khám Nha khoa Melbourne được cảnh báo sau khi hai cựu nhân viên đánh cắp dữ liệu cá nhân",
+  "key": "e8516a18e25571c94deff8de74bfec9e3c1ae4b2"
+ },
+ {
+  "source": "DarkReading",
+  "title": "Healthcare Gets New AI-Focused Playbooks",
+  "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+  "published": "2026-12-23T18:49:38+00:00",
+  "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+  "categories": [
+   "ai"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Chăm sóc sức khỏe có Playbook mới tập trung vào AI",
+  "key": "7cba2df28404092193f6fc89d0df1c292896d10c"
+ },
+ {
+  "source": "The Hacker News",
+  "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+  "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "published": "2026-12-24T16:02:30+00:00",
+  "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+  "categories": [
+   "ai",
+   "cloud"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "PaperCut cảnh báo về việc khai thác tích cực nhiều lỗ hổng chưa được vá trong máy chủ NG/MF kết nối Internet",
+  "key": "e1032e102010f6f3a29351ed1661a96e1794c7ea"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-158904 — A flaw was found on rsyslog's TCP input modules",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158904",
+  "published": "2026-12-24T16:19:03.290",
+  "summary": "A flaw was found on rsyslog's TCP input modules. A malformed frames may lead to one or two error messages being generated while the session stays open. An remote unauthenticated attacker may leverage that by sending repeatedly crafted frames to keep the worker threads busy processing the errors, preventing the log messages from all other senders to that input to be processed.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-158904",
+   "cvss": 5.9,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-158904"
+  },
+  "title_vi": "CVE-2026-158904 — Đã tìm thấy lỗ hổng trên mô-đun đầu vào TCP của rsyslog",
+  "key": "4910a63ccda49a1f9080694cb1b580c0bf881a03"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159266 — A flaw has been found in grommunio grommunio-archive 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159266",
+  "published": "2026-12-24T16:19:03.863",
+  "summary": "A flaw has been found in grommunio grommunio-archive 1.4.9-lp160.5.14. This impacts the function parse_line of the file src/parser.c of the component envelope-recipient Parsing. Executing a manipulation can lead to improper input validation. The attack can be launched remotely. Upgrading to version 1.4.9-7 will fix this issue. It is suggested to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159266",
+   "cvss": 5.3,
+   "ref": "https://download.grommunio.com/community/openSUSE_Leap_16.0/"
+  },
+  "title_vi": "CVE-2026-159266 — Một lỗ hổng đã được tìm thấy trong kho lưu trữ grommuno grommunio 1",
+  "key": "7f1e35c051b231d8420253e20c7d440909ac37fb"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159267 — A vulnerability has been found in grommunio admin-api up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159267",
+  "published": "2026-12-24T16:19:04.143",
+  "summary": "A vulnerability has been found in grommunio admin-api up to 1.20. Affected is the function resetPasswd of the file endpoints/domain/users.py of the component Password Reset Endpoint. The manipulation leads to incorrect authorization. The attack may be initiated remotely. The identifier of the patch is 226317b89e6f4302e955ec55447d67d0faf91425. It is recommended to apply a patch to fix this issue.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159267",
+   "cvss": 6.3,
+   "ref": "https://github.com/grommunio/grommunio-admin-api/commit/f07239128f25e6cff476b1449eac310a866f1995"
+  },
+  "title_vi": "CVE-2026-159267 — Một lỗ hổng đã được tìm thấy trong grmunio admin-api lên tới 1",
+  "key": "20fa0a28791aebf30a11644d9040b676eb305ad0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159397 — Missing Authorization vulnerability in RelyWP Simple Points and Rewards simple-points-and-rewards allows Exploiting Incorrectly Configured Access Cont",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159397",
+  "published": "2026-12-24T16:19:04.397",
+  "summary": "Missing Authorization vulnerability in RelyWP Simple Points and Rewards simple-points-and-rewards allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Simple Points and Rewards: from n/a before 3.1.4.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159397",
+   "cvss": 4.3,
+   "ref": "https://patchstack.com/database/wordpress/plugin/simple-points-and-rewards/vulnerability/wordpress-simple-points-and-rewards-plugin-3-1-4-broken-access-control-vulnerability?_s_id=cve"
+  },
+  "title_vi": "CVE-2026-159397 — Lỗ hổng ủy quyền bị thiếu trong RelyWP Simple Points and Rewards Điểm và phần thưởng đơn giản cho phép khai thác quyền truy cập được định cấu hình không chính xác Tiếp theo",
+  "key": "509f2fc84e6c39a51776a0b98c75f807f3367b7c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159502 — SQLite before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159502",
+  "published": "2026-12-24T16:19:04.897",
+  "summary": "SQLite before 3.55.0 contains a stack exhaustion vulnerability in selectExpander() because FROM-clause subqueries within view definitions bypass the SQLITE_LIMIT_EXPR_DEPTH nesting limit. Attackers can supply a crafted database file containing chained views with deeply nested FROM subqueries to crash applications querying the outermost view.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159502",
+   "cvss": 5.5,
+   "ref": "https://github.com/sqlite/sqlite/blob/version-3.54.1/src/select.c#L6132-L6142"
+  },
+  "title_vi": "CVE-2026-159502 — SQLite trước 3",
+  "key": "026fb89ca1af2371d0cf54caed1aedf6f4a6575a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159503 — SQLite 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159503",
+  "published": "2026-12-24T16:19:05.097",
+  "summary": "SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in sqlite3changeset_finalize() caused by a stale column count after allocation failure. Attackers can supply a changeset whose second table header declares more columns than the first to crash the process or free invalid pointers under memory pressure.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159503",
+   "cvss": 5.3,
+   "ref": "https://github.com/sqlite/sqlite/blob/version-3.54.1/ext/session/sqlite3session.c#L3777-L3812"
+  },
+  "title_vi": "CVE-2026-159503 — SQLite 3",
+  "key": "507b5174d30062e7f3d490a1b88127c65a0731ca"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159504 — SQLite before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159504",
+  "published": "2026-12-24T16:19:05.313",
+  "summary": "SQLite before 3.55.0 built with FTS5 contains an out-of-bounds read vulnerability that allows attackers able to execute SQL to read past position-list bounds by triggering a truncated blob in fts5PoslistBlob(). Attackers can lower PRAGMA hard_heap_limit, configure an FTS5 rank function, and run a MATCH query with ORDER BY rank and snippet() to crash the host process.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159504",
+   "cvss": 5.5,
+   "ref": "https://github.com/sqlite/sqlite/blob/version-3.54.1/ext/fts5/fts5_main.c#L2993-L3044"
+  },
+  "title_vi": "CVE-2026-159504 — SQLite trước 3",
+  "key": "0bb0edd2c9534d9a60722ae946ee24f9c6195e9e"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159505 — Teable before 2026-12-08T14-03-22Z",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159505",
+  "published": "2026-12-24T16:19:05.530",
+  "summary": "Teable before 2026-12-08T14-03-22Z.4257 contains an authorization bypass vulnerability in ShareSocketService.validRecordSnapshotPermission() that checks record ids only against the undefined view filter. Unauthenticated attackers with a publicly shared link field can POST out-of-scope record ids to the snapshot-bulk endpoint to read link-visible fields of restricted linked-table records.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159505",
+   "cvss": 3.7,
+   "ref": "https://github.com/teableio/teable/blob/release.2026-12-06T21-15-34Z.4209/apps/nestjs-backend/src/features/share/share-socket.service.ts#L305-L323"
+  },
+  "title_vi": "CVE-2026-159505 — Có thể sử dụng trước 2026-12-08T14-03-22Z",
+  "key": "dd71b10c29f61e81700b9f67c34ef5b8a8e2f9b9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159506 — snac2 through 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159506",
+  "published": "2026-12-24T16:19:05.737",
+  "summary": "snac2 through 2.97 contains an HTML injection vulnerability in html_entry() and html_notifications() that renders unsanitized EmojiReact shortnames as raw HTML. Attackers controlling a federated ActivityPub server can react with shortnames containing HTML such as meta refresh tags to redirect viewers to attacker-chosen pages.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159506",
+   "cvss": 4.7,
+   "ref": "https://codeberg.org/grunfink/snac2/commit/9dc6cb8621bfa1ea0f63828a08c35c952f33bffd"
+  },
+  "title_vi": "CVE-2026-159506 — snac2 đến 2",
+  "key": "2230e2f30fe121a417e918133f28352ea3fe4b92"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159507 — thc-ipv6 through 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159507",
+  "published": "2026-12-24T16:19:05.990",
+  "summary": "thc-ipv6 through 3.8 contains a buffer underwrite vulnerability in check_packets() in trace6.c that allows remote attackers to write before the rmtu array by supplying a zero hop position. Attackers can answer trace6 probes in tunnel detection mode with a crafted ICMPv6 Packet Too Big message to write a chosen four-byte value, corrupting memory and crashing trace6.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159507",
+   "cvss": 4.2,
+   "ref": "https://github.com/vanhauser-thc/thc-ipv6/blob/v3.8/trace6.c#L87-L106"
+  },
+  "title_vi": "CVE-2026-159507 — thc-ipv6 đến 3",
+  "key": "02c7bf0571019b78a5eed027f919589f7c5202f5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159508 — RuView wifi-densepose-sensing-server 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159508",
+  "published": "2026-12-24T16:19:06.233",
+  "summary": "RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication vulnerability in the require_bearer() middleware that leaves streaming endpoints unprotected when RUVIEW_API_TOKEN is set. Unauthenticated network attackers can connect to /ws/sensing or the exempted /api/v1/stream/pose endpoint to read live presence, pose and vital-sign streams.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159508",
+   "cvss": 7.5,
+   "ref": "https://github.com/ruvnet/RuView/blob/544b74689501769ea3d3108ada208f69e7328950/v2/crates/wifi-densepose-sensing-server/src/bearer_auth.rs#L35-L44"
+  },
+  "title_vi": "CVE-2026-159508 — Máy chủ cảm biến wifi RuView 0",
+  "key": "292d49f2754531f7b8322bb73e03a081e94ce977"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159509 — qm 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159509",
+  "published": "2026-12-24T16:19:06.483",
+  "summary": "qm 0.1.2 before 0.1.15 contains an incorrect authorization vulnerability in isAdminContentRead() that fails to restrict agent-initiated admin reads of GET /v1/admin/scopes. When an org admin asks the agent to list scopes in a shared channel, listAdminScopes() leaks private direct-message previews as lastMessage, exposing them to non-admin channel members.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159509",
+   "cvss": 3.5,
+   "ref": "https://github.com/yc-software/qm/blob/v0.1.14/src/api/routes/admin/scope-config.ts#L180-L213"
+  },
+  "title_vi": "CVE-2026-159509 — qm 0",
+  "key": "7facab2e69cf02d6af11e55ed77cd1429acd3c55"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159510 — treg (tools-registry) 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159510",
+  "published": "2026-12-24T16:19:06.710",
+  "summary": "treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run_tool_server() that allows authenticated org members to execute commands by bypassing catalog deny patterns. Attackers with tool-registration rights can send POST /run with subcommands like doppler run to an allow-listed CLI, launching arbitrary programs as the treg server user.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159510",
+   "cvss": 8.8,
+   "ref": "https://github.com/superdesigndev/treg/blob/1fa6365a17a0d92539307a332faa3453250c3dce/src/treg/api.py#L879-L916"
+  },
+  "title_vi": "CVE-2026-159510 — treg (đăng ký công cụ) 0",
+  "key": "71d13c2ad33735648848a2593e2e54959649be2d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159511 — Rebacklogs before 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159511",
+  "published": "2026-12-24T16:19:06.940",
+  "summary": "Rebacklogs before 4.3.5 contains a missing authorization vulnerability in TicketsController, SprintsController, ProjectTicketStatusesController and ProjectTicketCategoriesController that allows authenticated non-members to access private projects by supplying record or project ids. Attackers can read private tickets, comments and history, list open sprints and backlog stories, and delete ticket statuses and categories.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159511",
+   "cvss": 7.1,
+   "ref": "https://github.com/kaishuu0123/rebacklogs/blob/v4.3.4/app/controllers/project_ticket_categories_controller.rb#L40-L45"
+  },
+  "title_vi": "CVE-2026-159511 — Rebacklog trước 4 ngày",
+  "key": "9aa0a7eb3e058bbfcd0fe950d729fb728ca3bb92"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-147464 — ### Summary An untrusted server can cause excessive memory and CPU use in a client streaming a `gzip` or `deflate` response, even when the application",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147464",
+  "published": "2026-12-24T17:18:01.983",
+  "summary": "### Summary\n\nAn untrusted server can cause excessive memory and CPU use in a client streaming a `gzip` or `deflate` response, even when the application discards each decoded chunk.\n\n### Details\n\nHTTPX2 continued passing chunks to the decompressor after the compressed stream ended. The decompressor retained the trailing bytes in `unused_data` and copied the accumulated bytes each time another chunk arrived.\n\n### Impact\n\nMemory use grows with the trailing data. Across successive chunks, the total copying work can grow quadratically. Both synchronous and asynchronous clients are affected.\n\n### Pa",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-147464",
+   "cvss": 5.9,
+   "ref": "https://github.com/pydantic/httpx2/security/advisories/GHSA-wwwj-544w-g5v6"
+  },
+  "title_vi": "CVE-2026-147464 — ### Tóm tắt Máy chủ không đáng tin cậy có thể gây ra việc sử dụng quá nhiều bộ nhớ và CPU trong máy khách khi phát trực tuyến phản hồi `gzip` hoặc `deflate`, ngay cả khi ứng dụng",
+  "key": "84d046abbcce4a9055322182ce9557cb5a21d81c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-154865 — Sonatype Nexus Repository 3 versions 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154865",
+  "published": "2026-12-24T17:18:03.343",
+  "summary": "Sonatype Nexus Repository 3 versions 3.18.0 through 3.70.5 that use the OrientDB database contain an authorization bypass through a user-controlled key in the REST API. An authenticated user (an account that has supplied valid credentials; this includes the anonymous user if anonymous access is enabled and granted the required permission) can read metadata of components and assets in repositories they are not authorized to access. Versions 3.71.0 and later are not affected.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-154865",
+   "cvss": null,
+   "ref": "https://support.sonatype.com/hc/en-us/articles/58698064542355/"
+  },
+  "title_vi": "CVE-2026-154865 — Kho lưu trữ Sonatype Nexus 3 phiên bản 3",
+  "key": "3ec95d55c9629e611d1fb6776aa1a98a171fa75d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-157059 — ### Summary An untrusted server can exhaust client resources when an application accepts the response charset and streams lines or server-sent events ",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157059",
+  "published": "2026-12-24T17:18:03.597",
+  "summary": "### Summary\n\nAn untrusted server can exhaust client resources when an application accepts the response charset and streams lines or server-sent events (SSE).\n\n### Details\n\nThe incremental UTF-7 decoder can retain input without emitting text. The `max_line_length` and `max_event_size` checks run on decoded text, so neither limit bounds the bytes retained by the decoder.\n\n### Impact\n\nA response can consume excessive memory and CPU before the line or event size check can reject it. HTTPX2 2.18.2 requires explicit opt-in for UTF-7 response decoding.\n\n### Patches\n\nUpgrade to `httpx2` 2.18.2 or late",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-157059",
+   "cvss": 5.9,
+   "ref": "https://github.com/pydantic/httpx2/security/advisories/GHSA-h5wf-h55x-73m2"
+  },
+  "title_vi": "CVE-2026-157059 — ### Tóm tắt Máy chủ không đáng tin cậy có thể làm cạn kiệt tài nguyên máy khách khi một ứng dụng chấp nhận bộ ký tự phản hồi và các dòng phát trực tuyến hoặc các sự kiện do máy chủ gửi",
+  "key": "9a37d3d209a584dccf67906107786dd6b2571171"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-158905 — A vulnerability was found in rsyslog package",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158905",
+  "published": "2026-12-24T17:18:03.810",
+  "summary": "A vulnerability was found in rsyslog package. When handling a received timestamp rsyslog doesn't limit the fractional seconds of the given timestamp, allowing a malicious actor to send a crafted log message with a overly long timestamp, leading an internal counter to overflow and resulting in one character chosen by the attacker to be included in the formatted timestamp. When rsyslog is running with `ommongodb` module load, a crafted message with a shorter number of digits may lead to a division-by-zero exception and cause the rsyslog process to crash.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-158905",
+   "cvss": 4.8,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-158905"
+  },
+  "title_vi": "CVE-2026-158905 - Đã tìm thấy lỗ hổng trong gói rsyslog",
+  "key": "0793c1042ab73c259b40009752776acccf8c2219"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-158906 — A flaw was found in the imptcp module from the rsyslog package",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158906",
+  "published": "2026-12-24T17:18:04.067",
+  "summary": "A flaw was found in the imptcp module from the rsyslog package. The imptcp ignores the legacy `$AllowedSender` directive allowing peers that were unauthorized to send messages to the rsyslog server to connect to it and get its messages processed and stored, configuring an authorization by-pass.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-158906",
+   "cvss": 5.3,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-158906"
+  },
+  "title_vi": "CVE-2026-158906 - Đã tìm thấy lỗ hổng trong mô-đun imptcp từ gói rsyslog",
+  "key": "26f189433fe983bc655902e171bcab0c20792d8e"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-158907 — A use-after-free flaw was discovered in the RainerScript code of rsyslog package",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158907",
+  "published": "2026-12-24T17:18:04.310",
+  "summary": "A use-after-free flaw was discovered in the RainerScript code of rsyslog package. When rsyslog is loading its configuration it removes statements that have no effects, but if such statement was the first one on a given rule set a received message that leads to the removed rule set to be called can trigger a use-after-free leading the rsyslogd to crash.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-158907",
+   "cvss": 5.9,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-158907"
+  },
+  "title_vi": "CVE-2026-158907 — Một lỗ hổng use-after-free được phát hiện trong mã RainerScript của gói rsyslog",
+  "key": "49a407c881c5f59a112b7bbd08ccaa3f9a60724d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159269 — A vulnerability was identified in SepineTam mcp-for-stata up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159269",
+  "published": "2026-12-24T17:18:05.483",
+  "summary": "A vulnerability was identified in SepineTam mcp-for-stata up to 1.22.0. This affects the function _execute_windows/_execute_windows_with_monitors of the file src/stata_mcp/stata/stata_do/do.py of the component stata_do. Such manipulation of the argument dofile_path leads to os command injection. The attack can be executed remotely. The exploit is publicly available and might be used. Upgrading to version 1.23.0 is able to mitigate this issue. The name of the patch is ac3b6f6aff4192b70bc3e00914a3dcce47ba1825. It is advisable to upgrade the affected component.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159269",
+   "cvss": 7.3,
+   "ref": "https://gist.github.com/Ccruch/39ebe8964101ad3385188be71060d3f9"
+  },
+  "title_vi": "CVE-2026-159269 — Một lỗ hổng được xác định trong SepineTam mcp-for-stata lên tới 1",
+  "key": "a82669364896494d27f3b597da997e89e040809d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159270 — A security flaw has been discovered in alldatacenter alldata up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159270",
+  "published": "2026-12-24T17:18:05.780",
+  "summary": "A security flaw has been discovered in alldatacenter alldata up to 0.7.1. This vulnerability affects the function add/execute of the file JobInfoController.java of the component service-data-dts. Performing a manipulation of the argument glueType/glueSource results in os command injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. The vendor's founder & CTO closed the researcher's report as \"Not Planned\" without stating technical grounds.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159270",
+   "cvss": 7.3,
+   "ref": "https://github.com/alldatacenter/alldata/"
+  },
+  "title_vi": "CVE-2026-159270 - Một lỗ hổng bảo mật đã được phát hiện trong tất cả dữ liệu của trung tâm dữ liệu lên đến 0",
+  "key": "dd224ebdbd65a4ba3ad4bf53179818ea294d381c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159271 — A weakness has been identified in the-book-group_admin edu_mall_java_api up to 20261211",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159271",
+  "published": "2026-12-24T17:18:06.073",
+  "summary": "A weakness has been identified in the-book-group_admin edu_mall_java_api up to 20261211. This issue affects some unknown processing of the file edu-mall_orderField-sql-injection_EN.md. Executing a manipulation of the argument orderField can lead to sql injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159271",
+   "cvss": 7.3,
+   "ref": "https://github.com/sikii7/CVE-md/blob/main/edu_mall_java_api-master/edu-mall_orderField-sql-injection_EN.md"
+  },
+  "title_vi": "CVE-2026-159271 — Một điểm yếu đã được xác định trong the-book-group_admin edu_mall_java_api lên tới 20261211",
+  "key": "87e8efac3d49e100c85b5568a978064e403dbb5b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159399 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RelyWP AI Text to Speech ai-text-to-speech allow",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159399",
+  "published": "2026-12-24T17:18:06.337",
+  "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech: from n/a before 3.3.2.",
+  "categories": [
+   "ai",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159399",
+   "cvss": 6.5,
+   "ref": "https://patchstack.com/database/wordpress/plugin/ai-text-to-speech/vulnerability/wordpress-ai-text-to-speech-plugin-3-3-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  },
+  "title_vi": "CVE-2026-159399 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong RelyWP AI Text to Speech ai-text-to-speech cho phép",
+  "key": "b5c9ff311b3edd77037eacef4bdd73717c5148ee"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159537 — Argo CD 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159537",
+  "published": "2026-12-24T17:18:06.523",
+  "summary": "Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site scripting vulnerability because the web UI opens the Chart.yaml home URL without scheme validation. Attackers controlling an allowed Helm chart repository can set home to a javascript: URL, so clicking the chart link runs script calling the Argo CD API with the victim's permissions.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159537",
+   "cvss": 8.1,
+   "ref": "https://github.com/argoproj/argo-cd/blob/v3.6.2/ui/src/app/applications/components/application-details/application-details.tsx#L468"
+  },
+  "title_vi": "CVE-2026-159537 — CD 2 của Argo",
+  "key": "769da3b72bf828e7838616097a7a06522393a320"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159549 — In ProFTPD through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159549",
+  "published": "2026-12-24T17:18:06.817",
+  "summary": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, mod_sftp's SCP download (send_data() in contrib/mod_sftp/scp.c) loops forever when the file being sent is truncated during the transfer: the read returns 0 at the new end of the file, the sent length never reaches the size taken when the transfer started, and each iteration resets the NoTransfer and Stalled timers. An authenticated SCP user who downloads a file that they (or another process) truncate during the transfer makes the session process spin without handling client packets until TimeoutIdle or TimeoutSession ends it (denial of",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159549",
+   "cvss": 3.1,
+   "ref": "https://github.com/proftpd/proftpd/commit/1694ab31264b037fcade10e326658289525cb34a"
+  },
+  "title_vi": "CVE-2026-159549 — Trong ProFTPD đến 1",
+  "key": "8c44e4cd9044b3dd32386d111665cc96a93070b8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159272 — A security vulnerability has been detected in bensonarts GalleryCMS 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159272",
+  "published": "2026-12-24T18:19:06.060",
+  "summary": "A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unknown function of the file application/config/config.php of the component Session Authentication. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159272",
+   "cvss": 7.3,
+   "ref": "https://github.com/bensonarts/GalleryCMS/"
+  },
+  "title_vi": "CVE-2026-159272 — Một lỗ hổng bảo mật đã được phát hiện trong bensonarts GalleryCMS 2",
+  "key": "93c6cd3db6a5a4d4b61a358bbb006cf6b289018f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159548 — A flaw was found in the OpenShift PTP Operator",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159548",
+  "published": "2026-12-24T18:19:06.377",
+  "summary": "A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or admin can create or update PTP custom resources that the operator reconciles with elevated privileges. On affected OpenShift 4.12 through 4.15 streams, those resources can be acted on outside the intended administrative boundary.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159548",
+   "cvss": 8.8,
+   "ref": "https://access.redhat.com/kb/7151225"
+  },
+  "title_vi": "CVE-2026-159548 — Đã tìm thấy lỗ hổng trong OpenShift PTP Operator",
+  "key": "dd2530b8009d0d92db16c1860b50c5bc13f2a371"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159550 — In ProFTPD through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159550",
+  "published": "2026-12-24T18:19:06.553",
+  "summary": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls (modules/mod_ls.c, listdir()) that follows symlinks (with the -L option, or with ShowSymlinks off) recurses without bound into a symlink to one of the directory's own parents given by absolute path; is_safe_symlink() only rejects relative targets such as . or .., and the ListOptions maxdepth, maxdirs, and maxfiles limits are unlimited by default. A logged-in FTP user with such a symlink in a directory they can list (for example, one they created th",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159550",
+   "cvss": 4.3,
+   "ref": "https://github.com/proftpd/proftpd/commit/05e3b6b56b2179ede2b144481519c2fdc4cb94c8"
+  },
+  "title_vi": "CVE-2026-159550 — Trong ProFTPD đến 1",
+  "key": "2a57619c2b8a1270b65fd6bf9afffccfd515df8d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159551 — In ProFTPD through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159551",
+  "published": "2026-12-24T18:19:06.730",
+  "summary": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, pr_netio_write() (src/netio.c) loops without progress when it writes to a data stream after the transfer has been aborted: pr_netio_poll() reports the abort only once, the data stream case then skips the write because of XFER_ABORTED, and the remaining length never decreases. A logged-in FTP user (including an anonymous user, if anonymous logins are allowed) who sends ABOR during a NLST or LIST of a large directory makes their session process spin until TimeoutStalled (default 3600 seconds, never if 0) ends it; repeated sessions consum",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159551",
+   "cvss": 4.3,
+   "ref": "https://github.com/proftpd/proftpd/commit/f3945760bdad6cf0c19ce8f12a376f26605d81ad"
+  },
+  "title_vi": "CVE-2026-159551 — Trong ProFTPD đến 1",
+  "key": "f74865fbe23940fd971f5c6993b99f397d815048"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159552 — In ProFTPD through 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159552",
+  "published": "2026-12-24T18:19:06.917",
+  "summary": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so adding an entry to a full list loops until a session timer ends the session. ban_event_list_add() spins while holding the shared-memory write lock of the ban table, which blocks other sessions. With Ban",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159552",
+   "cvss": 7.5,
+   "ref": "https://github.com/proftpd/proftpd/commit/b037e9c3adf30df0ced04de46849b134e694ddda"
+  },
+  "title_vi": "CVE-2026-159552 — Trong ProFTPD đến 1",
+  "key": "8cb577e1a68677a001bb1af1c3db8ebfbc178d11"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159273 — A vulnerability was detected in Lwl-Erp Jj-Erp up to 486b0f7d5359c213d702eedb0f2d11f954d6d396",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159273",
+  "published": "2026-12-24T19:18:24.873",
+  "summary": "A vulnerability was detected in Lwl-Erp Jj-Erp up to 486b0f7d5359c213d702eedb0f2d11f954d6d396. The affected element is the function resourceDownload of the file pan-admin/src/main/java/cn/coco/pan/web/controller/common/CommonController.java of the component Download Handler. The manipulation of the argument Name results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159273",
+   "cvss": 5.3,
+   "ref": "https://github.com/sikii7/CVE-md/blob/main/jj-erp-master/jj-erp_arbitrary-file-read-via-unnormalized-download-path_EN.md"
+  },
+  "title_vi": "CVE-2026-159273 — Một lỗ hổng được phát hiện trong Lwl-Erp Jj-Erp lên tới 486b0f7d5359c213d702eedb0f2d11f954d6d396",
+  "key": "5e8ebc4bc47ddd8fa05b619a64a4e3d11739cdc2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159274 — A flaw has been found in alldatacenter alldata up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159274",
+  "published": "2026-12-24T19:18:25.660",
+  "summary": "A flaw has been found in alldatacenter alldata up to 0.7.1. The impacted element is the function getColumnsByQuerySql/getColumnNames of the file DatasourceQueryServiceImpl.java of the component data-dts. This manipulation of the argument querySql/tableName causes sql injection. The attack can be initiated remotely. The exploit has been published and may be used. Vendor closed the security report with the comment \"Not Planned\". No technical rebuttal or reproduction failure was provided.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159274",
+   "cvss": 7.3,
+   "ref": "https://github.com/alldatacenter/alldata/"
+  },
+  "title_vi": "CVE-2026-159274 - Một lỗ hổng đã được tìm thấy trong tất cả dữ liệu của trung tâm dữ liệu lên đến 0",
+  "key": "d6cafba2147185611b8f5d4afb89dda58c9e8ba8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159597 — A missing authorization check in the agent monitoring data ingestion component of MongoDB Ops Manager allows a party holding a valid agent API key for",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159597",
+  "published": "2026-12-24T19:18:31.600",
+  "summary": "A missing authorization check in the agent monitoring data ingestion component of MongoDB Ops Manager allows a party holding a valid agent API key for any single project to write monitoring data into other projects and organizations they do not own, and to reactivate deactivated projects. This may result in unauthorized modification of monitoring records and project status across tenant boundaries.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159597",
+   "cvss": 4.3,
+   "ref": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900"
+  },
+  "title_vi": "CVE-2026-159597 — Kiểm tra ủy quyền bị thiếu trong thành phần nhập dữ liệu giám sát tác nhân của MongoDB Ops Manager cho phép một bên giữ khóa API tác nhân hợp lệ để",
+  "key": "d3957d6575823b8dcef3d5802b2439c5b66f1ee9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159599 — Ops Manager's webhook alert templating does not limit the CPU time, iterations, or output a user-supplied notification template can use when the serve",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159599",
+  "published": "2026-12-24T19:18:31.780",
+  "summary": "Ops Manager's webhook alert templating does not limit the CPU time, iterations, or output a user-supplied notification template can use when the server renders it. A user with the project-level Monitoring Admin role, who is not a global administrator, can save a template that keeps server threads busy indefinitely. This may stop alert notifications from being delivered for all projects on the Ops Manager server and may degrade server responsiveness.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159599",
+   "cvss": 6.5,
+   "ref": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900"
+  },
+  "title_vi": "CVE-2026-159599 — Mẫu cảnh báo webhook của Trình quản lý hoạt động không giới hạn thời gian CPU, số lần lặp hoặc đầu ra mà mẫu thông báo do người dùng cung cấp có thể sử dụng khi phân phối",
+  "key": "75c3e311ce931eab0b5e26260d7a6cd2a6ea9036"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-124757 — A flaw was found in needrestart",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124757",
+  "published": "2026-12-24T20:19:24.250",
+  "summary": "A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching, which allows a local user to spoof process ownership to appear as part of an administrative session. When automated notification hooks process these forged sessions, attacker-controlled process names are unsafely evaluated within a root shell command.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-124757",
+   "cvss": 7.8,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-124757"
+  },
+  "title_vi": "CVE-2026-124757 — Đã tìm thấy lỗ hổng trong Needrestart",
+  "key": "c645e68e3e8adeabf7cb1fa15f0b298e22d02c0e"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159275 — A vulnerability has been found in bwyxy xy-service-out up to 12da270da8358a5cf6caf64dd705342cfa979692",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159275",
+  "published": "2026-12-24T20:19:29.840",
+  "summary": "A vulnerability has been found in bwyxy xy-service-out up to 12da270da8358a5cf6caf64dd705342cfa979692. This affects the function testConnection of the file xy-system/src/main/java/com/xy/system/dispatch/adapter/AbstractTemplateDispatchAdapter.java of the component Blog Dispatch Platform Module. Such manipulation of the argument probeUrl leads to server-side request forgery. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159275",
+   "cvss": 4.3,
+   "ref": "https://github.com/sikii7/CVE-md/blob/main/xy-service-out-main/xy-service_probeUrl-unvalidated-SSRF_EN.md"
+  },
+  "title_vi": "CVE-2026-159275 — Một lỗ hổng đã được tìm thấy trong bwyxy xy-service-out lên tới 12da270da8358a5cf6caf64dd705342cfa979692",
+  "key": "59646769343975566cd5ebafc3f2ca1e15cf83ab"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159282 — A vulnerability was determined in Canner WrenAI GenBI Classic up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159282",
+  "published": "2026-12-24T20:19:30.110",
+  "summary": "A vulnerability was determined in Canner WrenAI GenBI Classic up to 0.29.2. Affected is the function handler of the file wren-ui/src/pages/api/v1/run_sql.ts of the component wren-ui. Executing a manipulation can lead to missing authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Vendor's public security policy explicitly states that the historical WrenAI GenBI app preserved on the legacy/v1 branch (tag v1-final) is not receiving security updates beyond the freeze, so no fix is planned for the affected legacy product line.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159282",
+   "cvss": 5.3,
+   "ref": "https://gist.github.com/sqx1950059869-star/3e147547f63a7eb7271cb45ef726f433"
+  },
+  "title_vi": "CVE-2026-159282 — Một lỗ hổng được xác định trong Canner WrenAI GenBI Classic lên tới 0",
+  "key": "49c02c7b394571635cf6fd4e7f66f8d9128be8e8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159283 — A vulnerability was identified in Canner WrenAI GenBI Classic up to 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159283",
+  "published": "2026-12-24T20:19:30.393",
+  "summary": "A vulnerability was identified in Canner WrenAI GenBI Classic up to 0.29.2. Affected by this vulnerability is the function saveDataSource of the file wren-ui/src/apollo/server/resolvers/projectResolver.ts of the component wren-ui. The manipulation leads to missing authentication. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Vendor's public security policy explicitly states that the historical WrenAI GenBI app preserved on the legacy/v1 branch (tag v1-final) is not receiving security updates beyond the freeze, so no fix is planned for the a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159283",
+   "cvss": 7.3,
+   "ref": "https://gist.github.com/sqx1950059869-star/ea2cd746f824ea827f9db7ee327d722c"
+  },
+  "title_vi": "CVE-2026-159283 — Một lỗ hổng được xác định trong Canner WrenAI GenBI Classic lên tới 0",
+  "key": "1faf8a21178cbcea43bb90368ed22abc618373c0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159594 — A flaw was found in bluez",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159594",
+  "published": "2026-12-24T20:19:30.677",
+  "summary": "A flaw was found in bluez. An integer overflow exists in encode_pdu() within src/shared/att.c when calculating the outgoing Attribute Protocol (ATT) PDU size for signed writes. When processing a large payload length, the uint16_t accumulator wraps, causing memory allocation based on the undersized result. The att->mtu check evaluates against the wrapped value, causing a subsequent memcpy() operation to copy the original payload length into the smaller heap buffer, resulting in a heap-based buffer overflow.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159594",
+   "cvss": 7.4,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-159594"
+  },
+  "title_vi": "CVE-2026-159594 — Một lỗ hổng được tìm thấy trong bluez",
+  "key": "8687d430d25f87221d47a4a32b79c9e3fd7f31e9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159595 — A flaw was found in BlueZ's Service Discovery Protocol (SDP) record serializer (sdp_gen_record_pdu())",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159595",
+  "published": "2026-12-24T20:19:30.867",
+  "summary": "A flaw was found in BlueZ's Service Discovery Protocol (SDP) record serializer (sdp_gen_record_pdu()). The two-pass serializer underallocates the destination heap buffer for SDP records whose first attribute is a scalar or string. The initial sizing pass omits the outer sequence header, whereas the subsequent write pass adds this header after performing its capacity check before copying the attribute. This discrepancy leads to a 2-byte heap out-of-bounds write, or a 3-byte heap out-of-bounds write if the record size requires promotion from a SEQ8 to a SEQ16 header.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159595",
+   "cvss": 5.8,
+   "ref": "https://access.redhat.com/security/cve/CVE-2026-159595"
+  },
+  "title_vi": "CVE-2026-159595 — Đã tìm thấy một lỗ hổng trong trình tuần tự hóa bản ghi Giao thức khám phá dịch vụ (SDP) của BlueZ (sdp_gen_record_pdu())",
+  "key": "545fbee6a3eddb4396ad46cc797ffb469784736f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159600 — A missing authorization check in the Ops Manager Performance Advisor component may allow an authenticated user with read-only access to one project to",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159600",
+  "published": "2026-12-24T20:19:31.063",
+  "summary": "A missing authorization check in the Ops Manager Performance Advisor component may allow an authenticated user with read-only access to one project to view stored Performance Advisor results that belong to another project. This only applies when the Performance Advisor feedback setting, which is off by default, has been turned on by an administrator. It may result in unintended disclosure of database names, index suggestions and sample query information.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159600",
+   "cvss": 3.1,
+   "ref": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900"
+  },
+  "title_vi": "CVE-2026-159600 — Kiểm tra ủy quyền bị thiếu trong thành phần Cố vấn Hiệu suất của Trình quản lý Hoạt động có thể cho phép người dùng được xác thực có quyền truy cập chỉ đọc vào một dự án để",
+  "key": "5d8afeef4e897bd249be2f19cb128a402626242c"
+ },
+ {
+  "source": "VietnamPlus Kinh tế số",
   "title": "Hà Lan cấm bán kính thông minh của Meta vì lo ngại xâm phạm quyền riêng tư",
   "link": "https://www.vietnamplus.vn/ha-lan-cam-ban-kinh-thong-minh-cua-meta-vi-lo-ngai-xam-pham-quyen-rieng-tu-post1156634.vnp",
   "published": "2026-12-24T13:45:09+00:00",
@@ -2944,7 +3790,7 @@
    "cvss": 8.8,
    "ref": "https://www.dell.com/support/kbdoc/en-in/000515611/dsa-2026-447-dell-powermaxos-dell-powermax-eem-dell-unisphere-for-powermax-dell-unisphere-for-powermax-virtual-appliance-dell-solutions-enabler-and-dell-solutions-enabler-virtual-appliance-security-update-for-multiple-vulnerabilities"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-143923 — Dell Unisphere dành cho PowerMax chứa lỗ hổng SQL SQL trong API REST sao lưu cơ sở dữ liệu hệ thống",
   "key": "b85d2b73756970bcf82a6c8999ec80a9ee307b57"
  },
  {
@@ -2962,7 +3808,7 @@
    "cvss": 7.6,
    "ref": "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152239 — Cập nhật hệ thống Dell, các phiên bản trước 2",
   "key": "44fd5cf3562128fde475bb6e470f55734b5f63e6"
  },
  {
@@ -2981,7 +3827,7 @@
    "cvss": null,
    "ref": "https://www.netskope.com/resources/netskope-resources/netskope-security-advisory-nskpsa-2026-009"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-155451 — Netskope được thông báo về sự cố Ủy quyền cấp đối tượng bị hỏng (BOLA) trên điểm cuối đăng ký Netskope Private Access (NPA) trong đó JWT khiếu nại",
   "key": "a4acdd234a4d21605752dc1088a1f4f6f4c3ca7d"
  },
  {
@@ -2999,7 +3845,7 @@
    "cvss": 8.8,
    "ref": "https://access.redhat.com/security/cve/CVE-2026-157950"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157950 - Đã tìm thấy một lỗ hổng trong quá trình triển khai máy chủ Giao thức bối cảnh mô hình (MCP) trong tiện ích mở rộng Quarkus MCP",
   "key": "2d9dcea4e19aa9ea84ee2a8018ea599e5a740ad8"
  },
  {
@@ -3017,7 +3863,7 @@
    "cvss": 4.8,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-6w5r-hr79-gjj9"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159032 — SQLSetPos và SQLBulkOperations cập nhật hoặc xóa hàng mà ứng dụng hiển thị ở một vị trí nhất định trong tập hợp hàng của nó",
   "key": "60b3060419bfe67d6cce7056688f0ddbb1e611de"
  },
  {
@@ -3035,7 +3881,7 @@
    "cvss": 6.8,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-5xx6-75h6-rwr2"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159033 — Trong các trường hợp bên dưới, trình điều khiển đã bỏ hoặc cắt cài đặt kết nối mà không gặp lỗi hoặc ghi bí mật vào nhật ký gỡ lỗi của nó",
   "key": "272387b5a8242720628332de0d100b51c7dc1a27"
  },
  {
@@ -3053,7 +3899,7 @@
    "cvss": 6.8,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-mp53-gcm5-x82x"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159034 — Trong các trường hợp bên dưới, một hàng đề cập đến một đối tượng lớn không phải đối tượng mà ứng dụng đã gửi hoặc một đối tượng lớn được đọc thay cho giá trị của cột,",
   "key": "76e0ad725c362aaaa65af1d3bd35d0b49bc1c357"
  },
  {
@@ -3071,7 +3917,7 @@
    "cvss": 6.4,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-7f4h-7w7f-mqgr"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159035 — Trong các trường hợp dưới đây, một đầu vào rất dài hoặc không mong muốn đã làm hỏng ứng dụng, khiến ứng dụng bị treo, lấp đầy đĩa chứa nhật ký gỡ lỗi hoặc khiến ứng dụng bị hỏng.",
   "key": "15d8dfa35096dc11790128cabea0ef00aec56391"
  },
  {
@@ -3089,7 +3935,7 @@
    "cvss": 7.0,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-x4gr-xprw-vhc7"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159036 — Những trường hợp này ảnh hưởng đến Windows",
   "key": "8b7fb095eaeac7cd970fe59c6a739a2868fd7b5e"
  },
  {
@@ -3107,7 +3953,7 @@
    "cvss": 7.5,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-7f22-hhmq-j3g2"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159037 — Một ứng dụng liên kết cột kết quả dưới dạng SQL_C_DEFAULT định cỡ bộ đệm của nó theo loại trình điều khiển được mô tả cho cột",
   "key": "f3fee9c6e305ce3accb8f620df3ae7f2bb16749f"
  },
  {
@@ -3125,7 +3971,7 @@
    "cvss": 7.5,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-rjwj-v59p-8x69"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159038 — Một ứng dụng có thể sử dụng một kết nối từ nhiều luồng, mỗi luồng có bộ điều khiển câu lệnh riêng",
   "key": "072a62ad619c3f20dfd79d1cbd3a46990da6ed8b"
  },
  {
@@ -3143,7 +3989,7 @@
    "cvss": 8.1,
    "ref": "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-f5r8-8qp3-3jpr"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159039 — Trình điều khiển giữ các hàng và phím của con trỏ có thể cuộn hoặc cập nhật trong bộ đệm riêng",
   "key": "efcfb1ee47e9dc7d21541e0e46246ed87eeefd90"
  },
  {
@@ -10516,7 +11362,7 @@
   ],
   "lang": "en",
   "extra": {},
-  "title_vi": "",
+  "title_vi": "[SỰ KIỆN ẢO] Biết bề mặt tấn công của bạn: Đi trước các mối đe dọa mạng",
   "key": "86f0a1854dc496107081c4bc81d2d0eca10dafc7"
  },
  {
@@ -73781,872 +74627,5 @@
   },
   "title_vi": "",
   "key": "0fc81441a605d29b4ae4d72cb636b4e7934fe136"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146377 — In the Linux kernel, the following vulnerability has been resolved: net/mlx5e: ring the tx doorbell when an accel offload drops a packet When mlx5e_ac",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146377",
-  "published": "2026-12-22T14:19:46.263",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: ring the tx doorbell when an accel offload drops a packet\n\nWhen mlx5e_accel_tx_begin() drops the skb, e.g. because PSP can't\nencapsulate it, mlx5e_xmit() returns without posting anything. The skbs\nbefore it in a bulk dequeue may have been posted with xmit_more, which\ndefers the doorbell to the next one, and an MPWQE session may be open.\nThe device then doesn't see them until the next transmit on that SQ, and\nsince the queue isn't stopped, the TX watchdog doesn't fire.\n\nFlush the SQ on this drop like the DMA error p",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146377",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/12a0b49dad24af0a3e6cedb701ee06cd46a513db"
-  },
-  "title_vi": "",
-  "key": "8494bd8aa9ae8621ae5c92208de33571c0e17190"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146378 — In the Linux kernel, the following vulnerability has been resolved: slimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown DMA teardown te",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146378",
-  "published": "2026-12-22T14:19:46.420",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nslimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown\n\nDMA teardown terminates transfers and releases the channels but leaves\nthe coherent message buffers allocated. A subsequent initialization\noverwrites their addresses, and removal loses them permanently.\n\nFree the buffers after terminating DMA. Clear channels released during\ninitialization failure so teardown cannot free the same resources again.\n\nThis issue was found by our static analysis tool under development.",
-  "categories": [
-   "breach",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146378",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/177918ccb90a468fd9b0890b507990278851a03c"
-  },
-  "title_vi": "",
-  "key": "9539f549d9000751df7f64e70a08fee25a7fba6c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146379 — In the Linux kernel, the following vulnerability has been resolved: serial: rp2: remove ports on IRQ request failure in probe Since commit 016002848c8",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146379",
-  "published": "2026-12-22T14:19:46.593",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nserial: rp2: remove ports on IRQ request failure in probe\n\nSince commit 016002848c82 (\"serial: rp2: use 'request_firmware' instead\nof 'request_firmware_nowait'\"), rp2_probe() loads the firmware and\nregisters all the UART ports (via rp2_load_firmware()) before requesting\nthe IRQ. But if devm_request_irq() fails, probe just returns the error\nand leaves the ports registered with the serial core.\n\nrp2_remove() is not called for a failed probe, so the ports stay\nregistered, pointing to a card whose devm-managed memory (card->ports",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146379",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/18b35ac94b2d0c3fae5b3f9b0c9efb23ce8ef815"
-  },
-  "title_vi": "",
-  "key": "bbd9b7900efcd2f54ee8826373b9bd91ed26e69d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146380 — In the Linux kernel, the following vulnerability has been resolved: phy: phy-bcm-ns2-usbdrd: cancel extcon work on unbind to avoid use-after-free ns2_",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146380",
-  "published": "2026-12-22T14:19:46.770",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nphy: phy-bcm-ns2-usbdrd: cancel extcon work on unbind to avoid use-after-free\n\nns2_drd_phy_probe() schedules driver->wq_extcon (extcon_work), which is\nalso queued from the ID/VBUS GPIO interrupt handler gpio_irq_handler().\nThe work handler dereferences the driver data via container_of().\n\nstruct ns2_phy_driver is allocated with devm_kzalloc() and the driver has\nno remove callback, so on unbind devres frees it after probe's resources\nare released. The GPIO interrupts are requested with devm_request_irq(),\nand so released by de",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146380",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/035620ca8b41b6a964691ef3cd285800aa7d5e11"
-  },
-  "title_vi": "",
-  "key": "f5fcf8aac8e2a6cfb2a0ca9064c704937b18063a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146381 — In the Linux kernel, the following vulnerability has been resolved: PCI/sysfs: Fix pci_write_legacy_io() lockdown checking Comparing the posting with ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146381",
-  "published": "2026-12-22T14:19:46.910",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nPCI/sysfs: Fix pci_write_legacy_io() lockdown checking\n\nComparing the posting with the commit:\n\n  https://patch.msgid.link/20260720211541.1509744-1-kwilczynski@kernel.org\n  https://git.kernel.org/linus/747b9bbbbdfd\n\nit's obvious that the hunks of 747b9bbbbdfd (\"PCI/sysfs: Add lockdown\nchecks to legacy I/O and memory handlers\") got applied to the wrong\nfunctions.\n\nThis resulted in this warning:\n\n  Attribute legacy_io: Invalid permissions 0157777\n\nand legacy I/O accesses would succeed when they should not.\n\nMove the security_lo",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146381",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/b788bedeca21f1566725849096fee77164c8db51"
-  },
-  "title_vi": "",
-  "key": "768f7e52c43e694910782af3b19e41eece4c5a8c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146382 — In the Linux kernel, the following vulnerability has been resolved: power: supply: core: fix use-after-free of supplier names A consumer's psy->suppli",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146382",
-  "published": "2026-12-22T14:19:47.013",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\npower: supply: core: fix use-after-free of supplier names\n\nA consumer's psy->supplied_from[] array keeps pointing at the supplier's\ndesc->name after the supplier is unregistered. That pointer dangles once\nthe name is freed or when the name lives in the supplier's module\n.rodata and the module is unloaded.\n\nEvery subsequent power_supply_changed() passes that freed pointer to\nstrcmp() in __power_supply_is_supplied_by(), triggering a\nuse-after-free. If the freed memory is poisoned or reused, consumers\nalso fail to match the supp",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146382",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/5dfb60abca5a55fb7c082af73e35ce0fcc16a046"
-  },
-  "title_vi": "",
-  "key": "5e95ac0914b0c9ce3aec75f5fb9f02c432a44a3b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146383 — In the Linux kernel, the following vulnerability has been resolved: seg6: check segments_left in the pulled SRH to fix an out-of-bounds read get_and_v",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146383",
-  "published": "2026-12-22T14:19:47.143",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nseg6: check segments_left in the pulled SRH to fix an out-of-bounds read\n\nget_and_validate_srh() relies on ipv6_find_hdr() and IP6_FH_F_SKIP_RH\nto ignore a routing header whose segments_left is 0. ipv6_find_hdr()\nreads the field where the packet data is, which can be a page\nfragment. seg6_get_srh() then pulls the header into the linear area,\nand nothing checks the field in that copy.\n\nA sender that can still write to the fragment, as with an AF_PACKET TX\nring, can change the field from 1 to 0 between the two reads.\nadvance_ne",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146383",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/1f7ed65d6f083f872931090c3f0bfcb5251724b7"
-  },
-  "title_vi": "",
-  "key": "258fa733c5913e9fba8205c8de96b46c379a52cd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146384 — In the Linux kernel, the following vulnerability has been resolved: sctp: preserve the peer transport during INIT error cleanup sctp_process_init() re",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146384",
-  "published": "2026-12-22T14:19:47.280",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: preserve the peer transport during INIT error cleanup\n\nsctp_process_init() removes non-ACTIVE peer transports when INIT processing\nfails. The transport matching peer_addr may itself be UNCONFIRMED, because\nsctp_assoc_add_peer() only promotes an existing UNKNOWN transport to\nACTIVE.\n\nIf no ACTIVE transport remains, the cleanup can remove the last transport.\nsctp_assoc_rm_peer() then interprets the empty list head as a transport and\npasses the invalid replacement to sctp_assoc_set_primary(). KASAN reports a\nnull-ptr-deref",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146384",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0e3a919c020ef0f50016020d6f2ec94ff7534745"
-  },
-  "title_vi": "",
-  "key": "14c35f6dc57d1132c52b10261ffc6323e85c375b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146385 — In the Linux kernel, the following vulnerability has been resolved: uprobes: Skip remove_breakpoint() if UPROBE_COPY_INSN is not set install_breakpoin",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146385",
-  "published": "2026-12-22T14:19:47.443",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nuprobes: Skip remove_breakpoint() if UPROBE_COPY_INSN is not set\n\ninstall_breakpoint() only inserts a breakpoint via set_swbp() after\nprepare_uprobe() populates uprobe->arch and sets UPROBE_COPY_INSN in\nuprobe->flags.\n\nIf prepare_uprobe() fails (for example in copy_insn() or\narch_uprobe_analyze_insn()) or was never called (for example when no\nmatching VMA was present at registration time or consumers were filtered\nout), UPROBE_COPY_INSN stays unset and uprobe->arch.insn remains\nzero-initialized or unvalidated. During uprobe_r",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146385",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/21085d03478ab4871cc2da932602bc967646300a"
-  },
-  "title_vi": "",
-  "key": "626e454c0f35b453f4f6ba119af176b6fbed9f40"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146386 — In the Linux kernel, the following vulnerability has been resolved: tracing: Sync and disable fsnotify_work before removing trace instance Dynamic tra",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146386",
-  "published": "2026-12-22T14:19:47.570",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Sync and disable fsnotify_work before removing trace instance\n\nDynamic tracefs instances create a \"tracing_max_latency\" file via\ntrace_create_maxlat_file(), which initializes tr->fsnotify_irqwork and\ntr->fsnotify_work. Whenever a snapshot or max latency update triggers\nlatency_fsnotify(tr), it queues tr->fsnotify_irqwork, whose handler\nqueues tr->fsnotify_work onto fsnotify_wq to call\nfsnotify_inode(tr->d_max_latency->d_inode, FS_MODIFY).\n\nHowever, __remove_instance() never synchronizes tr->fsnotify_irqwork or\ncancel",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146386",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/a559f93c571944445902b4da4e08ddf7c4f94e3b"
-  },
-  "title_vi": "",
-  "key": "eddf31866a8637c90936a32a8530540f3dbd001f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146387 — In the Linux kernel, the following vulnerability has been resolved: tracing: Do not cache the event across trace_pipe splice calls tracing_fill_pipe_p",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146387",
-  "published": "2026-12-22T14:19:47.693",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing: Do not cache the event across trace_pipe splice calls\n\ntracing_fill_pipe_page() leaves iter->ent set when an event does not\nfit, and the next splice prints it without looking it up again. The\nreader page it points into can be freed in between, for instance by a\nwrite to buffer_subbuf_size_kb.\n\nLook the event up on every call under the reader locks and clear\niter->ent before dropping them.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146387",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0f9844820d642942f8e44a35f2390011faea5132"
-  },
-  "title_vi": "",
-  "key": "7ac34cacaa1db4a128f6d35ed8584934f7ddf531"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146388 — In the Linux kernel, the following vulnerability has been resolved: tun: clear the socket file pointer on release to fix a struct file UAF tun_chr_ope",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146388",
-  "published": "2026-12-22T14:19:47.817",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntun: clear the socket file pointer on release to fix a struct file UAF\n\ntun_chr_open() stores the file in the socket embedded in the tun_file,\nand nothing clears it when the file is released. A packet written to\nthe fd is charged to that socket and keeps it alive, so the socket can\noutlive the file. For a packet that is still in the stack after\nclose(), sk->sk_socket->file points to a freed struct file.\n\nxt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and\ncls_flow follow that pointer to read file->f_cred, a ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146388",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/14eed1b19c6680dd9c8f6d8db5092a5fdeacb123"
-  },
-  "title_vi": "",
-  "key": "111ecfe7584479425828fc8598da5901f9cbcafc"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146389 — In the Linux kernel, the following vulnerability has been resolved: tcp: Skip congestion control updates for the same instance bpf_struct_ops_map_link",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146389",
-  "published": "2026-12-22T14:19:47.957",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: Skip congestion control updates for the same instance\n\nbpf_struct_ops_map_link_update() invokes the subsystem update callback\neven when the link already uses the new map. For TCP congestion control,\ntcp_update_congestion_control() then adds and removes the same list\nentry, which can corrupt tcp_cong_list.\n\nReturn success without changing the list when the old and new\ncongestion control ops are identical.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146389",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0e687bb50d42ea7fbe6b2a0bc5e88715e7693ff0"
-  },
-  "title_vi": "",
-  "key": "0dd69307f8421c0893e818a7e4997680db8d09bf"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146390 — In the Linux kernel, the following vulnerability has been resolved: tcp: avoid table_perturb overflow on single node hosts Since commit e67b72b90b7e (",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146390",
-  "published": "2026-12-22T14:19:48.073",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: avoid table_perturb overflow on single node hosts\n\nSince commit e67b72b90b7e (\"tcp: use alloc_large_system_hash() to\nallocate table_perturb\"), table_perturb comes from\nalloc_large_system_hash(). On 64-bit hosts with more than one node with\nmemory, hashdist is set and the table comes from vmalloc_huge().\nEverywhere else it needs one contiguous 256KB block.\n\nWhen that block isn't there, for example after many HugeTLB pages were\nreserved at boot, alloc_large_system_hash() retries with smaller sizes\nand ignores low_limit. Th",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146390",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/3da50e2b41fa4403a04cb9cf143ba6f48e170226"
-  },
-  "title_vi": "",
-  "key": "f48cef4f40fe670dd0d7703563be54078c8f7a4f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146391 — In the Linux kernel, the following vulnerability has been resolved: tap: clear the socket file pointer on release to fix a struct file UAF tap_open() ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146391",
-  "published": "2026-12-22T14:19:48.217",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntap: clear the socket file pointer on release to fix a struct file UAF\n\ntap_open() stores the file in the socket embedded in the tap_queue,\nand nothing has ever cleared it when the file is released. As in tun,\na frame written to the fd keeps the socket alive after close(), and\nsk->sk_socket->file then points to a freed struct file.\n\nA frame written to a macvtap device on top of a bridge reaches\nnfnetlink_queue with the tap socket attached, and NFQA_CFG_F_UID_GID\nmakes it read file->f_cred through that pointer, a use-after-fre",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146391",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/4fee75870e0984bdb43b731a0c509c2f87af746e"
-  },
-  "title_vi": "",
-  "key": "22af4499de7d27f33437809d761e4be878c09d2d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146392 — In the Linux kernel, the following vulnerability has been resolved: mac802154: validate pinned interface before beacon transmission mac802154_beacon_w",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146392",
-  "published": "2026-12-22T14:19:48.343",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: validate pinned interface before beacon transmission\n\nmac802154_beacon_worker() selects a beacon request under RCU and pins\nthe corresponding netdev before dropping the read lock.  The transmit\nhelper used to read the request again, so a concurrent interface switch\ncould make it dereference an unpinned netdev.\n\nUse the pinned wpan_dev throughout transmission.  Under RTNL, verify that\nthe request still belongs to that interface and that the interface is\nrunning.  Build the beacon from the protected template while st",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146392",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/21ba15120adda4d587859ae533ae5e26785bc451"
-  },
-  "title_vi": "",
-  "key": "bc958a7490a3dad9ec125a8b2435ad5dd718fc6b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146393 — In the Linux kernel, the following vulnerability has been resolved: mac802154: fix uninit-value in ieee802154_header_create() During fuzz testing, the",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146393",
-  "published": "2026-12-22T14:19:48.473",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: fix uninit-value in ieee802154_header_create()\n\nDuring fuzz testing, the following issue was discovered:\n\nBUG: KMSAN: uninit-value in ieee802154_hdr_push_sechdr net/ieee802154/header_ops.c:54 [inline]\nBUG: KMSAN: uninit-value in ieee802154_hdr_push+0xa62/0xb20 net/ieee802154/header_ops.c:108\n ieee802154_hdr_push_sechdr net/ieee802154/header_ops.c:54 [inline]\n ieee802154_hdr_push+0xa62/0xb20 net/ieee802154/header_ops.c:108\n ieee802154_header_create+0xa83/0xd20 net/mac802154/iface.c:396\n wpan_dev_hard_header include/",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146393",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0c907baae73f9e602a0f2f0b2541420b7e9a8d0e"
-  },
-  "title_vi": "",
-  "key": "cf36b783047797bd594f15f2b11957a70d3da0f6"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146394 — In the Linux kernel, the following vulnerability has been resolved: mac802154: avoid extra skb references in RX queues __ieee802154_rx_handle_packet()",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146394",
-  "published": "2026-12-22T14:19:48.623",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: avoid extra skb references in RX queues\n\n__ieee802154_rx_handle_packet() passes each cloned skb to\nieee802154_subif_frame() and does not release it after the call. The\ncallee consumes the skb on every path: it either frees it, hands it to\nthe networking stack, or stores it in a queued RX descriptor.\n\nThe beacon and MAC command paths nevertheless call skb_get() before\nstoring the skb. The worker drops only that additional reference, leaving\nthe original clone reference without an owner and leaking every queued\nskb.\n",
-  "categories": [
-   "breach",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146394",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/63ec980959690bedebec7a353dae24c643e59bf3"
-  },
-  "title_vi": "",
-  "key": "c6ab47d9eea29d557a3cba3b4a347f65cde20c56"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-146395 — In the Linux kernel, the following vulnerability has been resolved: ipc/msg: serialize receive permission checks with IPC_SET do_msgrcv() checks read ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146395",
-  "published": "2026-12-22T14:19:48.743",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipc/msg: serialize receive permission checks with IPC_SET\n\ndo_msgrcv() checks read permission before taking the queue lock.  IPC_SET\ncan revoke access after that check and before the receiver joins\nq_receivers.  It then misses the IPC_SET wakeup and can receive a later\nmessage despite losing access.\n\nTake the queue lock before the receive loop so the permission check,\nmessage lookup and insertion into q_receivers are serialized with IPC_SET.\nThe receiver releases the lock before sleeping.  On an -EAGAIN wakeup it\nreacquires t",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-146395",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0f72be66c58e751acc6ab921ff0332f540a829e7"
-  },
-  "title_vi": "",
-  "key": "f78beeca49da57d0304621847b6209a0c3cfe449"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152851 — Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152851",
-  "published": "2026-12-22T14:19:52.007",
-  "summary": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-150940. Reason: This candidate is a reservation duplicate of CVE-2026-150940. Notes: All CVE users should reference CVE-2026-150940 instead of this candidate. All references and descriptions in this candidate have been removed to prevent accidental usage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152851",
-   "cvss": null,
-   "ref": ""
-  },
-  "title_vi": "",
-  "key": "2b68899a3a91d979d5ce7f433928be0c9ed9ee6a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156251 — A vulnerability was determined in lakernote EasyAdmin up to bafac5afa544f0f6357f7f576bb28ece1b0412d8",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156251",
-  "published": "2026-12-22T14:20:02.433",
-  "summary": "A vulnerability was determined in lakernote EasyAdmin up to bafac5afa544f0f6357f7f576bb28ece1b0412d8. Impacted is the function onlineUsers of the file src/main/java/com/laker/admin/module/sys/controller/LoginController.java of the component Online Users Function. Executing a manipulation can lead to missing authorization. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The vendor was contacted early ab",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156251",
-   "cvss": 6.3,
-   "ref": "https://github.com/jac40577-art/EasyAdmin/blob/main/EasyAdmin%20Online%20Users%20Function%20Plaintext%20Token%20Leakage%20Leading%20to%20Arbitrary%20Account%20Takeover%20Vulnerability.md"
-  },
-  "title_vi": "",
-  "key": "53143a3082e65ca194c0ff4438ee27e8f9fe491d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156254 — A weakness has been identified in Linksys Velop LN1100 1",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156254",
-  "published": "2026-12-22T14:20:02.710",
-  "summary": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156254",
-   "cvss": 9.1,
-   "ref": "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/6_execsyscommand_bypass/report-6.md"
-  },
-  "title_vi": "",
-  "key": "b707a90cce1b4ac88b2bc153beb033c5e4626c93"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156708 — In the Linux kernel, the following vulnerability has been resolved: ipc/msg: keep expelled receivers from taking new messages Patch series \"ipc/msg: p",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156708",
-  "published": "2026-12-22T14:20:03.410",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipc/msg: keep expelled receivers from taking new messages\n\nPatch series \"ipc/msg: prevent reads after queue permission revocation\".\n\nA process whose read access to a SysV message queue was revoked by IPC_SET\ncan receive a message sent afterward.  A blocked receiver needs no\ncapability and can have a different UID from the queue owner.  Patch 1\nprevents delivery to a receiver awakened by IPC_SET.  Patch 2 closes the\nwindow between the read permission check and waiter insertion.\n\nIPC_SET wakes all blocked receivers, including t",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156708",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/426dcc144fdc56ef3f4d45481c9deadaed27737e"
-  },
-  "title_vi": "",
-  "key": "70ab8f186e3656cc44c755140a2e50f0a95d1fa4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156709 — In the Linux kernel, the following vulnerability has been resolved: ieee802154: look up the wpan_phy dump ifindex in the caller's netns nl802154_dump_",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156709",
-  "published": "2026-12-22T14:20:03.540",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nieee802154: look up the wpan_phy dump ifindex in the caller's netns\n\nnl802154_dump_wpan_phy_parse() looks up NL802154_ATTR_IFINDEX in\ninit_net, while the dump only returns phys in the caller's netns. For a\ncaller outside init_net, the result depends on what the ifindex is in\ninit_net. If no device there has it, the dump returns -ENODEV, even\nwhen the ifindex is one of the caller's own 802.15.4 interfaces. If an\n802.15.4 interface there has it, the dump is empty. If any other device\nthere has it, the filter is ignored and the ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156709",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/23fdd34183017240ae1747b49b4fe0f6e46155b7"
-  },
-  "title_vi": "",
-  "key": "05b366a42e2e3a51338657252fbd8b155e9146d3"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156710 — In the Linux kernel, the following vulnerability has been resolved: ice: Fix page fault on XDP_PASS skb allocation failure In the XDP_PASS receive pat",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156710",
-  "published": "2026-12-22T14:20:03.663",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nice: Fix page fault on XDP_PASS skb allocation failure\n\nIn the XDP_PASS receive path, xdp_build_skb_from_buff() can return\nNULL when it cannot allocate an skb head. ICE currently clears\nxdp->data before checking for that failure, then passes the buffer to\nlibeth_xdp_return_buff_slow(). The return helper needs xdp->data to\nfind and recycle the page-pool buffer, so the NULL pointer can cause\na page fault instead.\n\nLeave xdp->data intact on the failure path so the helper can recycle\nthe buffer; it clears the pointer afterward. O",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156710",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/8edd5216eb40e8d41035933dd1be3d5aab5ef8ba"
-  },
-  "title_vi": "",
-  "key": "13f20144e2e72de6f06e6d3b7f7ccd44a28479d6"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156711 — In the Linux kernel, the following vulnerability has been resolved: fuse: make readdir requests big enough for the largest dirent Since commit 27992ef",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156711",
-  "published": "2026-12-22T14:20:03.780",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nfuse: make readdir requests big enough for the largest dirent\n\nSince commit 27992ef80770 (\"fuse: Increase FUSE_NAME_MAX to PATH_MAX\")\na dirent can be larger than a page. But the readdir request can still be\na single page, for a small getdents() buffer or when alloc_pages_bulk()\ndidn't give us more. The server can't fit the dirent and sends an empty\nreply which we take as end of directory. So the long name and all\nentries after it silently disappear.\n\nMake the request big enough for the largest dirent the server may send.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156711",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/1cd2ef1bb85b52c617109862ddbbe80ec782a784"
-  },
-  "title_vi": "",
-  "key": "c6ad0b0b6ac59746b53a7f1e78bd1ad9b20da672"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156712 — In the Linux kernel, the following vulnerability has been resolved: fuse: don't truncate under a shared inode lock in fuse_direct_IO() On a failed wri",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156712",
-  "published": "2026-12-22T14:20:03.887",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nfuse: don't truncate under a shared inode lock in fuse_direct_IO()\n\nOn a failed write fuse_direct_IO() rolls back the i_size extension done\nby a partially completed extending write.\n\n\t/* For extending writes we already hold exclusive lock */\n\tif (ret < 0 && offset + count > i_size)\n\t\tfuse_do_truncate(file);\n\nThe comment states the safety argument: if the write extends past EOF,\nthen fuse_dio_lock() must have taken the inode lock exclusively, so\nfuse_do_truncate() -> fuse_do_setattr() -> fuse_set_nowrite() is\nserialized agains",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156712",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/19a98978259e6b447d1eb2eaba35d897762b4ab5"
-  },
-  "title_vi": "",
-  "key": "718cc1f55210e992829ef4dda6c53ba56fbed7c0"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156713 — In the Linux kernel, the following vulnerability has been resolved: fprobe: Use unique IDs to tell fprobes apart fprobe_return() can call the wrong fp",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156713",
-  "published": "2026-12-22T14:20:04.003",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nfprobe: Use unique IDs to tell fprobes apart\n\nfprobe_return() can call the wrong fprobe's exit_handler, or a NULL\npointer, if an fprobe is unregistered while the traced function sleeps.\n\nfprobe_fgraph_entry() stores a pointer to the fprobe on the shadow stack.\nIf that fprobe is freed and a new one reuses the memory, fprobe_return()\ncan't tell them apart:\n\n    traced function             tracefs\n    ===============             =======\n    fprobe_fgraph_entry()\n      write_fprobe_header(old)\n    schedule()\n                     ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156713",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/38fffe921851d10ca89532cecaede0475c3f542d"
-  },
-  "title_vi": "",
-  "key": "04b15cc17d86349337ec74785b79105f44cbfae2"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156714 — In the Linux kernel, the following vulnerability has been resolved: crypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths The linear fast pa",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156714",
-  "published": "2026-12-22T14:20:04.110",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncrypto: aes - Flush dcache in CBC-CTS and XTS linear fast paths\n\nThe linear fast paths in crypto_aes_cbc_cts_{en,de}crypt() and\ncrypto_aes_xts_{en,de}crypt() write directly to sg_virt(req->dst)\nwithout going through scatterwalk_done_dst(), so they fail to flush the\ndcache on architectures where ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE is true.\n\nAdd a small __always_inline helper sg_flush_dcache() and call it from\nthose fast paths.  When !ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE, the helper\ncompiles out completely.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156714",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/23f10a8d055689d664995468ae5ab7b38f71faf8"
-  },
-  "title_vi": "",
-  "key": "0b8a6eba334dd7bf843de958779afbf6e012716a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156715 — In the Linux kernel, the following vulnerability has been resolved: cgroup: don't lose a task in css_task_iter when a migration fails A cgroup",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156715",
-  "published": "2026-12-22T14:20:04.213",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncgroup: don't lose a task in css_task_iter when a migration fails\n\nA cgroup.procs reader can miss a process that never left the cgroup.\nWith processes 148, 150 and 151 in src:\n\n  read one byte of src/cgroup.procs\n  echo 151 > empty/cgroup.procs        fails with ENOSPC\n  read the rest                        \"148 150\", 151 is missing\n\nSince commit 5ee01f1a7343 (\"cgroup: fix race between task migration and\niteration\"), cgroup_migrate_add_task() skips an iterator past a task\nbefore it moves the task to mg_tasks. If the task was ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156715",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/15d468968fc6e9a291cf37742ca864836f8ea559"
-  },
-  "title_vi": "",
-  "key": "8a793d602a26da5ddbf0064cd4a41a2dbf99bbb5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156716 — In the Linux kernel, the following vulnerability has been resolved: cgroup/freezer: check own tasks and descendants for the frozen state A cgroup with",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156716",
-  "published": "2026-12-22T14:20:04.353",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncgroup/freezer: check own tasks and descendants for the frozen state\n\nA cgroup with its own tasks and child cgroups can report frozen=1 while\npart of its subtree still runs. cgroup2 allows this layout in threaded\ncgroups, and in domain cgroups that don't enable a domain controller for\ntheir children.\n\ncgroup_update_frozen() only looks at the cgroup's own tasks, and\ncgroup_propagate_frozen() only looks at its descendants. So a parent can\nbecome frozen when only one of the two is frozen. The wrong state can also\nstay after a th",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156716",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0009de02ef3e398828e0956cc749f38964fa4ac3"
-  },
-  "title_vi": "",
-  "key": "106fda6546c3b44f77f83d0b6f0ef36ef74253cb"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156717 — In the Linux kernel, the following vulnerability has been resolved: 6lowpan: fix netdev_priv() type confusion in lowpan_event() lowpan_event() assumes",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156717",
-  "published": "2026-12-22T14:20:04.463",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\n6lowpan: fix netdev_priv() type confusion in lowpan_event()\n\nlowpan_event() assumes any netdevice with dev->type == ARPHRD_6LOWPAN\nhas a struct lowpan_dev in netdev_priv(dev). However, non-6LoWPAN\ndevices can also have ARPHRD_6LOWPAN, e.g. a TUN device via TUNSETLINK\nor a bonding device inheriting dev->type from its lower device.\n\nBringing such a device up or down causes lowpan_event() to read and\noverwrite unrelated netdev_priv() memory. Since unprivileged users can\ncreate TUN and bonding devices in a user and network namesp",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156717",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/092207b6f1b6da952d9fd71aa92a5215e20bc6c9"
-  },
-  "title_vi": "",
-  "key": "c0c45491addc1641819febef181a0bb1ade03793"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156718 — In the Linux kernel, the following vulnerability has been resolved: tty: reset ldisc to N_TTY on reopen after hangup Line disciplines should not call ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156718",
-  "published": "2026-12-22T14:20:04.593",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntty: reset ldisc to N_TTY on reopen after hangup\n\nLine disciplines should not call into a TTY driver for a device that has\nbeen hung up as the underlying hardware may have been powered down or\nresources may have been freed.\n\nSince commit 638b9648ab51 (\"tty: Fix the ldisc hangup race\") the line\ndiscipline is however reinitialised on hangup which means that ldiscs\nthat register class devices on initialisation (e.g. N_SLIP) can call\nback into a TTY driver after hangup.\n\nCommit 892d1fa7eaae (\"tty: Destroy ldisc instance on hangup",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156718",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/699fe2b4c55beea9c9a1e98cd429212eeee1fc36"
-  },
-  "title_vi": "",
-  "key": "409d4ae4e1cf940a54d54d88576171f3390b1a12"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156719 — In the Linux kernel, the following vulnerability has been resolved: ring-buffer: Let the reader spin on head page update When a writer hits the head p",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156719",
-  "published": "2026-12-22T14:20:04.733",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nring-buffer: Let the reader spin on head page update\n\nWhen a writer hits the head page, it needs to move it. The update\nhappens in two steps: first it swaps the HEAD link for UPDATE and then\nswaps the following from NORMAL to HEAD. However, if a stale\ncpu_buffer->head_page sits past the UPDATE link, rb_set_head_page() will\nfind HEAD directly and allow swapping.\n\nThis is where things get hairy. If an outer update is interrupted before\nsetting HEAD, a nested writer finishes the update first. Another CPU\nrunning trace_pipe can s",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156719",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/14424c3f2a05b3186174705dbbdd6f9eee7796c2"
-  },
-  "title_vi": "",
-  "key": "e5aadc41a99b296ec3caed734f21d6c4e9421f15"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156720 — In the Linux kernel, the following vulnerability has been resolved: safesetid: use real GID for GID policy lookup SafeSetID policies constrain the ID ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156720",
-  "published": "2026-12-22T14:20:04.853",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsafesetid: use real GID for GID policy lookup\n\nSafeSetID policies constrain the ID transitions available to a task for\neach source ID.  id_permitted_for_cred() always builds that source key\nfrom the old real UID, even when it is checking a GID transition.  If the\nreal UID and real GID differ, the policy attached to the real GID is\ntherefore missed and the lookup can return the unconstrained default.\n\nOn current mainline, a test task with real UID 1000, real GID 2000 and\nonly CAP_SETGID obtained non-allowlisted GID 2002 despit",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156720",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/216583780b2d7e7a7374416686cd15e8e2a7583a"
-  },
-  "title_vi": "",
-  "key": "4968a55b9765b394c4b08d97b5f2af7854d667da"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156721 — In the Linux kernel, the following vulnerability has been resolved: spi: omap2-mcspi: lock the DMA request bit updates omap2_mcspi_set_dma_req() does ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156721",
-  "published": "2026-12-22T14:20:04.973",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nspi: omap2-mcspi: lock the DMA request bit updates\n\nomap2_mcspi_set_dma_req() does an unlocked read-modify-write of the\ncached CHCONF value to set or clear DMAR/DMAW. On full-duplex DMA\ntransfers the RX and TX completion callbacks both call it to clear\ntheir own bit. The callbacks are invoked from the per-channel dmaengine\ntasklets, which can run concurrently on different CPUs. One of them\ncan then write back a stale copy that still has the other's bit set.\n\nDMAR or DMAW then stays set in the cached value and is written back ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156721",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/3bf439c172b4117df45ab41d94cb9138d0ff42d1"
-  },
-  "title_vi": "",
-  "key": "8aca1a0df2c0ec389a27913c9181382f775f2184"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156722 — In the Linux kernel, the following vulnerability has been resolved: thunderbolt: Keep the USB4 port when component_add() fails When component_add() fa",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156722",
-  "published": "2026-12-22T14:20:05.100",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nthunderbolt: Keep the USB4 port when component_add() fails\n\nWhen component_add() fails, usb4_port_device_add() unregisters the\ndevice but doesn't return:\n\n    ret = component_add(&usb4->dev, &connector_ops);\n    if (ret) {\n            dev_err(&usb4->dev, \"failed to add component\\n\");\n            device_unregister(&usb4->dev);\n    }\n\nThe port was registered just before, so device_unregister() normally\ndrops the last reference and usb4_port_device_release() frees usb4.\nThe function still goes on to set up runtime PM on usb4->de",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156722",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/425ee163d94c0bd26eff0831dfefa5cbfef5c555"
-  },
-  "title_vi": "",
-  "key": "c6c7178b01b527ccb7d4004771cd093ced89a490"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156723 — In the Linux kernel, the following vulnerability has been resolved: thunderbolt: Return -ETIMEDOUT if XDomain peer returns ERROR_NOT_READY The XDomain",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156723",
-  "published": "2026-12-22T14:20:05.210",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nthunderbolt: Return -ETIMEDOUT if XDomain peer returns ERROR_NOT_READY\n\nThe XDomain protocol retries the message when it gets -EAGAIN from the\nhandler. However, this also happens if the remote peer replies with\nERROR_NOT_READY as tb_xdp_handle_error() also returns -EAGAIN. This can\nlead to infinite retry loop. Fix this by returning -ETIMEDOUT in that\ncase.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156723",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/29cfeb7b386ae5dad1dde2f3ac0e9577b7fc4276"
-  },
-  "title_vi": "",
-  "key": "a81ce854782c85aa6972a94ab049b05e9bad2c42"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156724 — In the Linux kernel, the following vulnerability has been resolved: phy: rockchip: inno-hdmi: Fix potential stale clock provider The clock provider re",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156724",
-  "published": "2026-12-22T14:20:05.333",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nphy: rockchip: inno-hdmi: Fix potential stale clock provider\n\nThe clock provider remains registered if PHY provider registration fails.\nDevice-managed cleanup then frees the clock hardware and PHY private\ndata still referenced by the provider.\n\nUse a device-managed clock provider so both probe failure and removal\nunregister it before the clock hardware is released.\n\nThis issue was found by our static analysis tool under development.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156724",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/3ceab5732f80625f326b5603bf2e97ce013051d2"
-  },
-  "title_vi": "",
-  "key": "e2badb597e530d26bca46631dad1e227b24026a0"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156725 — In the Linux kernel, the following vulnerability has been resolved: thermal: intel: hfi: Guard against uninitialised hfi_instance on allocation failur",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156725",
-  "published": "2026-12-22T14:20:05.437",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal: intel: hfi: Guard against uninitialised hfi_instance on allocation failure\n\nintel_hfi_online() links per-CPU hfi_cpu_info to the package's\nhfi_instance before allocating hw_table and local_table, and fails to\nclear hfi_instance->hw_table after free_pages_exact() when local_table\nallocation fails.  Because the thermal LVT is still unmasked,\nintel_hfi_process_event() and hfi_syscore_resume() can then dereference\nNULL or freed pointers or operate on uninitialised locks.\n\nKeep info->hfi_instance linked so a DPTI handler ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156725",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/8a578fc474fc74d3934a67ecbaaf81e22b2554f4"
-  },
-  "title_vi": "",
-  "key": "1abdc6d9411c882046f88f4255d9eed6950f5068"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156726 — In the Linux kernel, the following vulnerability has been resolved: thermal: intel: hfi: Pass byte size to alloc_pages_exact() and free_pages_exact() ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156726",
-  "published": "2026-12-22T14:20:05.543",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal: intel: hfi: Pass byte size to alloc_pages_exact() and free_pages_exact()\n\nintel_hfi_online() passes hfi_features.nr_table_pages (a page count) to\nalloc_pages_exact() and free_pages_exact() instead of the table size in\nbytes.  When CPUID leaf 6 enumerates more than one HFI table page, only\na single page is allocated, allowing hardware writes via\nMSR_IA32_HW_FEEDBACK_PTR to corrupt adjacent physical memory and\nintel_hfi_process_event() to read out of bounds.\n\nConvert the page count to bytes using hfi_features.nr_table_",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156726",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/04a0c44b0890e567bbfdefb032628bba7cd48622"
-  },
-  "title_vi": "",
-  "key": "ef3fcb7ca8cefcac4567d05b75604edf2ebdd4af"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156727 — In the Linux kernel, the following vulnerability has been resolved: thermal: int3400: Clean up ODVP attributes after unregistering thermal zone int340",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156727",
-  "published": "2026-12-22T14:20:05.667",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal: int3400: Clean up ODVP attributes after unregistering thermal zone\n\nint3400_thermal_remove() calls cleanup_odvp() before\nthermal_zone_device_unregister().  A concurrent sysfs mode write can\nstill invoke int3400_thermal_change_mode() -> evaluate_odvp(),\nrecreating the odvpN sysfs attributes before priv is freed and leaving\ndangling attributes that trigger a use-after-free in odvp_show().\n\nMove cleanup_odvp() after thermal_zone_device_unregister(), matching\nthe probe error path.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156727",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/09f2e27094e1f88bcb9e4af32f55e5cdd20a9045"
-  },
-  "title_vi": "",
-  "key": "8564480ec477c77807484233127089c9d1698c16"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156728 — In the Linux kernel, the following vulnerability has been resolved: xhci: sideband: check virt device under xhci lock when stopping endpoints Start wo",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156728",
-  "published": "2026-12-22T14:20:05.787",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxhci: sideband: check virt device under xhci lock when stopping endpoints\n\nStart work to protect sideband API functions against the xhci driver\nfreeing or reallocating the virt device (vdev) in the middle of an API\ncall.\n\nMake the following sideband API calls hold xhci->lock while validating\nthe vdev and its endpoint, and while queueing the stop endpoint command:\n\nxhci_sideband_unregister()\nxhci_sideband_stop_endpoint()\nxhci_sideband_remove_endpoint()\n\nLocking changes are still needed in several xhci 'core' driver vdev free\np",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156728",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/b40b739367e87f7758be421c64edb09bd9137b5b"
-  },
-  "title_vi": "",
-  "key": "4a88b2c2c0ea527bc248d89aae2c29a82e816cee"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156729 — In the Linux kernel, the following vulnerability has been resolved: xhci: sideband: avoid use-after-free of stale virt device pointer The sideband str",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156729",
-  "published": "2026-12-22T14:20:05.887",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxhci: sideband: avoid use-after-free of stale virt device pointer\n\nThe sideband structure caches vdev, an xhci_virt_device pointer that\nthe xhci driver may free and reallocate while the sideband is still\nregistered, leaving the sideband with a dangling sb->vdev pointer.\n\nThis can happen during resume, either when the xhci driver detects xHC\npower loss and resets the xHC, freeing all virt devices without\ninforming class drivers, or during reset-resume when usb core\nre-enumerates the device and xhci frees and allocates a new vi",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156729",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/425f5e122911bb28dbeb4cdfe3b513ea24efa689"
-  },
-  "title_vi": "",
-  "key": "1b26ffcd0615ea7631c714218f0cd5be862bc3d4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156730 — In the Linux kernel, the following vulnerability has been resolved: xhci: fix use-after-free for errors mid TD on empty halted rings If a TD with an e",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156730",
-  "published": "2026-12-22T14:20:06.000",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxhci: fix use-after-free for errors mid TD on empty halted rings\n\nIf a TD with an error mid TD is followed by an event that doesn't point\nto that TD, handle_tx_event() gives back the TD with xhci_dequeue_td().\nIf this was the last TD of the URB, the URB is given back and the TD,\npart of the freed urb_priv, is freed with it.\n\nIf the TD list is then empty and the endpoint is halted, handle_tx_event()\njumps to check_endpoint_halted and passes the now dangling td pointer to\nxhci_handle_halted_endpoint(), which adds it to the endp",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156730",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/7d8c26c4127d5c0a07fa547f97a1f3f8d3cc5d93"
-  },
-  "title_vi": "",
-  "key": "847129a6319161ae9401ef313cd40da7288820d2"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156731 — In the Linux kernel, the following vulnerability has been resolved: xhci: fix NULL pointer dereference of rhub_port in xhci_urb_enqueue() xhci_urb_enq",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156731",
-  "published": "2026-12-22T14:20:06.117",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nxhci: fix NULL pointer dereference of rhub_port in xhci_urb_enqueue()\n\nxhci_urb_enqueue() checks vdev->rhub_port->link_inactive before queueing\na URB, but rhub_port is only set in xhci_setup_addressable_virt_dev()\nwhen the device is enabled or addressed.\n\nIf the virt device is freed and reallocated for an existing usb device,\nthe new virt device has no rhub_port until usb core enables or addresses\nthe device again. This happens for example when the xHC is reset during\nresume, and xhci_discover_or_reset_device() reallocates th",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156731",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/0e407e216dc6bfde2310a8d48aef9244cf6c348d"
-  },
-  "title_vi": "",
-  "key": "745a69b993db46fbb6ef2e40d6d684cc44232c39"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156732 — In the Linux kernel, the following vulnerability has been resolved: usb: xhci: Demote isoch buffer overrun message to debug level An isochronous Buffe",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156732",
-  "published": "2026-12-22T14:20:06.247",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: xhci: Demote isoch buffer overrun message to debug level\n\nAn isochronous Buffer Overrun event means the device sent more\ndata than the TD could hold.\nThis is triggered by the device, not by a driver bug, and the\nerror is already reported to the class driver as\n-EOVERFLOW in iso_frame_desc[].status.\n\nLogging it with xhci_warn() can flood the kernel log.\nA USB S/PDIF adapter (262a:9123) whose S/PDIF input loses its\nsignal produces this event on nearly every microframe,\nabout 7,200 messages per second, keeping systemd-journ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156732",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/286bb8123f7a94c397fcb9307d8c3080f7246d17"
-  },
-  "title_vi": "",
-  "key": "eb24669fd958aba6ebbe4b7cdcedfd580354a53e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156733 — In the Linux kernel, the following vulnerability has been resolved: usb: xhci: Fix ep0 maxpacket update on enabled slots A slot in Enabled state has u",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156733",
-  "published": "2026-12-22T14:20:06.380",
-  "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: xhci: Fix ep0 maxpacket update on enabled slots\n\nA slot in Enabled state has uninitialized output contexts;\nit doesn't need and cannot accept Evaluate Context command.\nAttempting the command only results in a (harmless) warning,\nobserved when core uses \"old scheme\" on a full-speed device:\n\n  WARN: invalid context state for evaluate context command.\n\nThis problem doesn't seem to have existed before ep0 update\nwas moved from urb_enqueue() to endpoint_reset(). USB core\ndoesn't use URBs before enable_device() or address_devi",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156733",
-   "cvss": null,
-   "ref": "https://git.kernel.org/stable/c/2dbb43c83e9a52a03112dc11652d33ec98f6a257"
-  },
-  "title_vi": "",
-  "key": "74c2f30c3f0e8be74fd1665008c9bfd029065364"
  }
 ]
