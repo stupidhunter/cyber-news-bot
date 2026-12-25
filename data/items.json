@@ -1,6 +1,531 @@
 [
  {
   "source": "VietnamPlus Kinh tế số",
+  "title": "Nigeria: Giẫm đạp tại điểm phát quà Giáng sinh, 19 người chết",
+  "link": "https://www.vietnamplus.vn/nigeria-giam-dap-tai-diem-phat-qua-giang-sinh-19-nguoi-chet-post1156821.vnp",
+  "published": "2026-12-25T15:51:36+00:00",
+  "summary": "Tình trạng chen lấn, xô đẩy dẫn đến vụ giẫm đạp&nbsp;tại điểm phát quà Giáng sinh ở&nbsp;Nigeria&nbsp;khiến ít nhất 19 người thiệt mạng và 12 người khác bị thương. Tấn công tại Nigeria, hàng chục người thiệt mạng và bị bắt cóc Nigeria đối mặt thêm vụ bắt cóc hàng chục học sinh tại trường học Tấn công kinh hoàng ở Nigeria, hơn 50 người thiệt mạng",
+  "categories": [
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "5de3797de2278f9e1dc66f54648bde357887373a"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+  "link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+  "published": "2026-12-25T15:39:06+00:00",
+  "summary": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients&#8217; personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital&#8217;s...",
+  "categories": [
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Cơ quan thanh toán của Bệnh viện Đại học Quốc gia Seoul bị hack… một số thông tin bệnh nhân bị rò rỉ",
+  "key": "b299bd09b1182ee7dbc78e201785c6899d24f1b8"
+ },
+ {
+  "source": "The Hacker News",
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "published": "2026-12-25T18:28:52+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+  "categories": [
+   "general"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Kẻ tấn công lạm dụng tường lửa của trường đại học trong chiến dịch WordPress quét hơn 351.000 trang web",
+  "key": "2cc17e241d702d176e206411165a5fa717cefeb4"
+ },
+ {
+  "source": "The Hacker News",
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "published": "2026-12-25T17:19:21+00:00",
+  "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+  "categories": [
+   "general"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Tin tặc khai thác lỗi xử lý tiền gửi của Coinbase để đánh cắp tiền của công ty",
+  "key": "0996382dc599b277eeaa5d48249abf1ce9ca6808"
+ },
+ {
+  "source": "The Hacker News",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "published": "2026-12-25T15:53:47+00:00",
+  "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+  "categories": [
+   "cloud"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Quản trị viên sửa lỗ hổng RCE xác thực trước nghiêm trọng, nhưng hình ảnh Docker chính thức vẫn xuất hiện phiên bản dễ bị tấn công",
+  "key": "c1c363319f438ef4b8553935fe81cf24b8a8c084"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160020 — ai-jail 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160020",
+  "published": "2026-12-25T16:18:29.350",
+  "summary": "ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed processes to redirect git metadata by modifying unprotected .git paths. Attackers can write .git/commondir, overwrite a worktree .git pointer, or rename .git to plant core.fsmonitor settings, aliases, or hooks that execute on the host.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160020",
+   "cvss": 8.2,
+   "ref": "https://github.com/akitaonrails/ai-jail/blob/v3.10.1/src/sandbox/bwrap.rs#L2665-L2677"
+  },
+  "title_vi": "CVE-2026-160020 — ai-tù 3",
+  "key": "94ee37144c30db7342b10b3221bfcf809a68c3f4"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160021 — Taskosaur before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160021",
+  "published": "2026-12-25T16:18:29.533",
+  "summary": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160021",
+   "cvss": 8.3,
+   "ref": "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/jira-sync/jira-sync.service.ts#L224-L230"
+  },
+  "title_vi": "CVE-2026-160021 — Taskosaur trước 0",
+  "key": "381bdf073235c253d9c71ef2502a525e85a74c34"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160022 — Taskosaur before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160022",
+  "published": "2026-12-25T16:18:29.710",
+  "summary": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete integrations.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160022",
+   "cvss": 7.6,
+   "ref": "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/auth/guards/roles.guard.ts#L162-L171"
+  },
+  "title_vi": "CVE-2026-160022 — Taskosaur trước 0",
+  "key": "43cbfd69d70aa54ae6537ba3f07df3dd923e80f6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160023 — Magnitude CLI before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160023",
+  "published": "2026-12-25T16:18:29.883",
+  "summary": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160023",
+   "cvss": 8.8,
+   "ref": "https://github.com/magnitudedev/magnitude/blob/%40magnitudedev/cli%400.1.3/packages/acn/src/server.ts#L162-L166"
+  },
+  "title_vi": "CVE-2026-160023 — CLI cường độ trước 0",
+  "key": "efd28f9e05ea2504fac09eb3319144dd515eca25"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160024 — Websoft9 before 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160024",
+  "published": "2026-12-25T16:18:30.057",
+  "summary": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160024",
+   "cvss": 8.8,
+   "ref": "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/api/v1/routers/integrations.py#L22-L29"
+  },
+  "title_vi": "CVE-2026-160024 — Websoft9 trước 2",
+  "key": "55198f6645d944ba83f76a7a0be8d3aafd38cce8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160025 — Websoft9 before 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160025",
+  "published": "2026-12-25T16:18:30.233",
+  "summary": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration.",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160025",
+   "cvss": 8.8,
+   "ref": "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/config/config.ini#L8-L9"
+  },
+  "title_vi": "CVE-2026-160025 — Websoft9 trước 2",
+  "key": "20d6e407683b42c9c4dfabca3cc39e48c41d48e0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160026 — IoTSharp through 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160026",
+  "published": "2026-12-25T16:18:30.403",
+  "summary": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify other tenants' rule chains by supplying their RuleId. Attackers can POST attacker-supplied XML and flows to /api/Rules/SaveDiagram to deactivate existing flows and replace another tenant's rule chain with attacker-defined logic.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160026",
+   "cvss": 5.9,
+   "ref": "https://github.com/IoTSharp/IoTSharp/blob/v3.6.1/IoTSharp/Controllers/RulesController.cs#L372-L420"
+  },
+  "title_vi": "CVE-2026-160026 — IoTSharp đến phiên bản 3",
+  "key": "27f9b475843bd0af5e4cd0189ad6829e942173d7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160027 — FastapiAdmin before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160027",
+  "published": "2026-12-25T16:18:30.593",
+  "summary": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated users with scoped delete permissions can send sequential ids to ticket, SSH host, SSH snippet, or dbconsole connection delete endpoints to delete other users' records.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160027",
+   "cvss": 6.5,
+   "ref": "https://github.com/fastapiadmin/FastapiAdmin/blob/v3.4.1/backend/app/core/base_crud.py#L269-L284"
+  },
+  "title_vi": "CVE-2026-160027 — FastapiAdmin trước phiên bản 3",
+  "key": "e646651fc7ae6f82eb1a92dd2f311d7efcac4cbd"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160028 — barebox before 2026",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160028",
+  "published": "2026-12-25T16:18:30.787",
+  "summary": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically present attackers can attach a USB device with 17 interfaces or endpoints to overwrite struct usb_device fields, causing code execution on 32-bit targets or crashes on 64-bit targets.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160028",
+   "cvss": 6.8,
+   "ref": "https://github.com/barebox/barebox/blob/v2026.10.0/drivers/usb/core/usb.c#L253-L305"
+  },
+  "title_vi": "CVE-2026-160028 — hộp trống trước năm 2026",
+  "key": "bdbb7db8b3e6204d65828761091432640970bcd3"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160029 — Arcjet Python SDK before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160029",
+  "published": "2026-12-25T16:18:30.967",
+  "summary": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated attackers to bypass detect_sensitive_info rules. Attackers can submit about 4 KB of separator characters to exhaust the WebAssembly stack, causing evaluate_sensitive_info_locally() to return no result and letting sensitive data pass undenied.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160029",
+   "cvss": 5.3,
+   "ref": "https://github.com/arcjet/arcjet-py/blob/v1.0.0/src/arcjet/_local.py#L518-L540"
+  },
+  "title_vi": "CVE-2026-160029 — Arcjet Python SDK trước phiên bản 1",
+  "key": "b40009d772688880c184213eedb33db6acb6794c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160030 — Arcjet Go SDK before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160030",
+  "published": "2026-12-25T16:18:31.137",
+  "summary": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs.",
+  "categories": [
+   "ai",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160030",
+   "cvss": 5.3,
+   "ref": "https://github.com/arcjet/arcjet-go/blob/v1.0.0-rc.1/redact/redact.go#L193-L208"
+  },
+  "title_vi": "CVE-2026-160030 — Arcjet Go SDK trước 1",
+  "key": "3dec5ab980c42cdb64ce4273b650a300576411af"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160031 — Arcjet Go SDK before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160031",
+  "published": "2026-12-25T16:18:31.310",
+  "summary": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once per separator-only token. Remote unauthenticated attackers can submit long runs of separator characters in SensitiveInfo-covered fields to exhaust the WebAssembly stack, aborting request handling and causing Redact() calls to fail.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160031",
+   "cvss": 6.5,
+   "ref": "https://github.com/arcjet/arcjet-go/blob/v1.0.0-rc.1/local_decision.go#L285-L303"
+  },
+  "title_vi": "CVE-2026-160031 — Arcjet Go SDK trước 1",
+  "key": "d326b09386badeea9c777c528891917f2232aef3"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159724 — Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159724",
+  "published": "2026-12-25T18:18:58.790",
+  "summary": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159724",
+   "cvss": 6.5,
+   "ref": "https://patchstack.com/database/wordpress/plugin/groundhogg/vulnerability/wordpress-groundhogg-plugin-4-14-4-broken-access-control-vulnerability?_s_id=cve"
+  },
+  "title_vi": "CVE-2026-159724 — Lỗ hổng ủy quyền bị thiếu trong Groundhogg Groundhogg groundhogg cho phép khai thác các cấp độ bảo mật kiểm soát truy cập được định cấu hình không chính xác",
+  "key": "c8971da19ecda0657624a4e5fceb948603d69a1d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-159726 — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159726",
+  "published": "2026-12-25T18:18:58.970",
+  "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.14.4.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-159726",
+   "cvss": 5.3,
+   "ref": "https://patchstack.com/database/wordpress/plugin/groundhogg/vulnerability/wordpress-groundhogg-plugin-4-14-4-content-injection-vulnerability?_s_id=cve"
+  },
+  "title_vi": "CVE-2026-159726 — Việc vô hiệu hóa không đúng cách các thẻ HTML liên quan đến tập lệnh trong trang web (XSS cơ bản) có lỗ hổng trong Groundhogg Groundhogg groundhogg cho phép chèn mã",
+  "key": "a8744f42bb7fd6c890960ede4ef363cb02ca2ddd"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160039 — The HexaCluster pg_dbms_job extension 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160039",
+  "published": "2026-12-25T18:18:59.153",
+  "summary": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160039",
+   "cvss": 8.8,
+   "ref": "https://github.com/HexaCluster/pg_dbms_job/commit/8a408ae723935934a6039db3fb339f9af89cbbcf"
+  },
+  "title_vi": "CVE-2026-160039 — Phần mở rộng HexaCluster pg_dbms_job 2",
+  "key": "709d4c5677405957d649fef623b416a3f99fe301"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132811 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132811",
+  "published": "2026-12-25T20:18:17.443",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in leaking the client's password.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132811",
+   "cvss": 6.8,
+   "ref": "https://strongswan.org/security/CVE-2026-132811.html"
+  },
+  "title_vi": "CVE-2026-132811 — Ở StrongSwan trước 6",
+  "key": "75cf34258647f55a7a98adf37500734008e57ec7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132812 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132812",
+  "published": "2026-12-25T20:18:17.617",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handling of received CRLs can prevent a revoked peer's certificate from being rejected.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132812",
+   "cvss": 3.1,
+   "ref": "https://strongswan.org/security/CVE-2026-132812.html"
+  },
+  "title_vi": "CVE-2026-132812 — Ở StrongSwan trước 6",
+  "key": "7fda2c8c23cc1b035c3f99762db9ca1ea2536663"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132813 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132813",
+  "published": "2026-12-25T20:18:17.813",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132813",
+   "cvss": 7.5,
+   "ref": "https://strongswan.org/security/CVE-2026-132813.html"
+  },
+  "title_vi": "CVE-2026-132813 — Ở StrongSwan trước 6",
+  "key": "ef4ae82903fa1e003857ac9e4a40e6e89a177cde"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132815 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132815",
+  "published": "2026-12-25T20:18:17.973",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery (SSRF) or a denial of service.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132815",
+   "cvss": 6.5,
+   "ref": "https://strongswan.org/security/CVE-2026-132815.html"
+  },
+  "title_vi": "CVE-2026-132815 — Ở StrongSwan trước 6",
+  "key": "25aa1cf8085bf8f486b2892cf30a6ae65bb71310"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132816 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132816",
+  "published": "2026-12-25T20:18:18.140",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial message can result in resource exhaustion due to the unlimited creation of IKE SA objects.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132816",
+   "cvss": 5.3,
+   "ref": "https://strongswan.org/security/CVE-2026-132816.html"
+  },
+  "title_vi": "CVE-2026-132816 — Ở StrongSwan trước 6",
+  "key": "94b3580685c44d97913345a16049bd4aad8c0ddf"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132817 — In strongSwan through 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132817",
+  "published": "2026-12-25T20:18:18.300",
+  "summary": "In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132817",
+   "cvss": 7.5,
+   "ref": "https://strongswan.org/security/CVE-2026-132817.html"
+  },
+  "title_vi": "CVE-2026-132817 — Ở trạng thái StrongSwan đến 6",
+  "key": "3c690303634b7d419bb407c6f70a8672c317dc4c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132818 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132818",
+  "published": "2026-12-25T20:18:18.467",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA public keys can result in a denial of service.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132818",
+   "cvss": 5.3,
+   "ref": "https://strongswan.org/security/CVE-2026-132818.html"
+  },
+  "title_vi": "CVE-2026-132818 — Ở StrongSwan trước 6",
+  "key": "221933f97370ac3bd82e4468c07f95b1d483265d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132819 — In strongSwan through 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132819",
+  "published": "2026-12-25T20:18:18.623",
+  "summary": "In strongSwan through 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities can result in a deadlock or potential state manipulation.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132819",
+   "cvss": 5.3,
+   "ref": "https://strongswan.org/security/CVE-2026-132819.html"
+  },
+  "title_vi": "CVE-2026-132819 — Ở trạng thái StrongSwan đến 6",
+  "key": "dd1dc672fba5230298cdc8d82f93f58c2a0a62d7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132820 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132820",
+  "published": "2026-12-25T20:18:18.783",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132820",
+   "cvss": 8.2,
+   "ref": "https://strongswan.org/security/CVE-2026-132820.html"
+  },
+  "title_vi": "CVE-2026-132820 — Ở StrongSwan trước 6",
+  "key": "145f63bb0a28301d85060f59fbc25fbdb5d9d217"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-132821 — In strongSwan before 6",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132821",
+  "published": "2026-12-25T20:18:18.943",
+  "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL messages can result in a crash on a responder or redirection of a client.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-132821",
+   "cvss": 6.5,
+   "ref": "https://strongswan.org/security/CVE-2026-132821.html"
+  },
+  "title_vi": "CVE-2026-132821 — Ở StrongSwan trước 6",
+  "key": "c9b439f1f79bf077a831d4289ff775478cb5f6b1"
+ },
+ {
+  "source": "VietnamPlus Kinh tế số",
   "title": "Tỷ phú Elon Musk dự báo AI có thể vượt con người vào năm 2027",
   "link": "https://www.vietnamplus.vn/ty-phu-elon-musk-du-bao-ai-co-the-vuot-con-nguoi-vao-nam-2027-post1156819.vnp",
   "published": "2026-12-25T15:18:32+00:00",
@@ -2173,7 +2698,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/car-rental-manager/vulnerability/wordpress-car-rental-manager-plugin-1-5-11-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-150978 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Magepeople inc",
   "key": "d1a7f5fb10b4abbb6615af7fc56cb0d7a81e91da"
  },
  {
@@ -2191,7 +2716,7 @@
    "cvss": 8.8,
    "ref": "https://patchstack.com/database/wordpress/plugin/woocommerce-abandoned-cart/vulnerability/wordpress-abandoned-cart-lite-for-woocommerce-plugin-7-0-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152469 — Lỗ hổng Giả mạo yêu cầu trên nhiều trang web (CSRF) trong phần mềm Tyche Abandoned Cart Lite dành cho WooC Commerce woocommerce-abandoned-cart cho phép Cross Site Req",
   "key": "66d0d2b021cec085a52341c5e1577fb79981410a"
  },
  {
@@ -2209,7 +2734,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/thim-elementor-kit/vulnerability/wordpress-thim-elementor-kit-plugin-1-5-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152474 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong ThimPress Thim Elementor Kit thim-elementor-kit",
   "key": "42d1048eed4b1cb888e0a71a4071b01f9340ffcf"
  },
  {
@@ -2227,7 +2752,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/everest-backup/vulnerability/wordpress-everest-backup-plugin-2-3-19-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152525 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Everestthemes Everest Backup everest-backup allo",
   "key": "66036d75cdc54e7d83df80a446a0657ab929f159"
  },
  {
@@ -2245,7 +2770,7 @@
    "cvss": 8.8,
    "ref": "https://patchstack.com/database/wordpress/plugin/newsletter-optin-box/vulnerability/wordpress-noptin-plugin-4-5-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152531 — Lỗ hổng giả mạo yêu cầu chéo trang web (CSRF) trong Nhóm bản tin Noptin Hộp bản tin Noptin cho phép giả mạo yêu cầu trang web chéo",
   "key": "a9c2baff0912501955bd5702fb275bea12ab52d0"
  },
  {
@@ -2263,7 +2788,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/simply-static/vulnerability/wordpress-simply-static-plugin-3-9-7-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152540 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong Patrick Posner Simply Static cho phép đơn giản tĩnh",
   "key": "e905f9a515696662a1a8d2baf701ed32ae984f1f"
  },
  {
@@ -2281,7 +2806,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/ka3-accessibility-issue-register/vulnerability/wordpress-ka3-accessibility-issue-register-plugin-0-2-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152554 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Giải pháp kỹ thuật số thông minh KA3 KA3 Accessibil",
   "key": "60a8578195c36dfeb132bf08709bbf23cefbddb2"
  },
  {
@@ -2299,7 +2824,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/custom-price-for-woocommerce/vulnerability/wordpress-custom-price-for-woocommerce-plugin-1-1-34-broken-access-control-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152559 — Thiếu lỗ hổng ủy quyền trong WP Desk Custom Price cho WooCommerce tùy chỉnh giá cho thương mại điện tử cho phép khai thác Acce được định cấu hình không chính xác",
   "key": "75a031e52e3c342b0ab611f94860157764fef016"
  },
  {
@@ -2317,7 +2842,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/majestic-support/vulnerability/wordpress-majestic-support-plugin-1-2-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152560 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong Ahmad Majestic Support Hỗ trợ hùng vĩ cho phép S",
   "key": "c329b6ae00b48e4c38f6dee81daa3b3d3d007fa6"
  },
  {
@@ -2335,7 +2860,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/flexible-subscriptions/vulnerability/wordpress-flexible-subscriptions-plugin-1-8-15-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152561 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong WP Desk Flex Subscriptions linh hoạt-đăng ký",
   "key": "c8c2cdf34daf82417ef2120d6faaab93d25317f1"
  },
  {
@@ -2353,7 +2878,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/flexible-coupons/vulnerability/wordpress-flexible-pdf-coupons-plugin-1-14-17-broken-access-control-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152573 — Lỗ hổng ủy quyền bị thiếu trong WP Desk Flex PDF Coupons flex-coupons cho phép khai thác bảo mật kiểm soát truy cập được định cấu hình không chính xác",
   "key": "56e7b783fdc3233d739e5e4eea60d1c38132d44f"
  },
  {
@@ -2371,7 +2896,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/webba-booking-lite/vulnerability/wordpress-webba-booking-plugin-6-5-14-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152578 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Webba Plugins Webba Booking webba-booking-lite a",
   "key": "b334b21bbb759b0ad2c8b6ca6c0715a603d5ec17"
  },
  {
@@ -2389,7 +2914,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/appointment-hour-booking/vulnerability/wordpress-appointment-hour-booking-plugin-1-6-18-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-152580 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Cuộc hẹn đặt lịch giờ hẹn của Codepeople-",
   "key": "bdcb7930872fa6001c55ae3eab3ce8f9d5c01b67"
  },
  {
@@ -2407,7 +2932,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/essential-real-estate/vulnerability/wordpress-essential-real-estate-plugin-5-4-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-156995 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong g5theme Essential Real Estate Essential-real-est",
   "key": "a399601b82bf153ab8961539c0b98289c3cb089a"
  },
  {
@@ -2425,7 +2950,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/romethemeform/vulnerability/wordpress-romethemeform-for-elementor-plugin-1-3-0-broken-access-control-vulnerability-2?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157138 — Lỗ hổng ủy quyền bị thiếu trong Rometheme RomethemeForm For Elementor rometheform cho phép khai thác Sec kiểm soát truy cập được định cấu hình không chính xác",
   "key": "1e746655a7829b670c9988d081a0da2244262def"
  },
  {
@@ -2443,7 +2968,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/automatic-domain-changer/vulnerability/wordpress-automatic-domain-changer-plugin-3-0-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157142 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong tự động-doma của nuagelab Công cụ thay đổi tên miền tự động",
   "key": "5eb88b3242ab571dd3dc74aafec83da8008fac3c"
  },
  {
@@ -2461,7 +2986,7 @@
    "cvss": 8.8,
    "ref": "https://patchstack.com/database/wordpress/plugin/leadconnector/vulnerability/wordpress-leadconnector-plugin-4-0-10-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157153 — Lỗ hổng giả mạo yêu cầu trên nhiều trang web (CSRF) trong LeadConnector LeadConnector leadconnector cho phép giả mạo yêu cầu trên nhiều trang web",
   "key": "df2ed9506d00cf2c81d840f21c28459ca170279a"
  },
  {
@@ -2479,7 +3004,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/enhanced-e-commerce-for-woocommerce-store/vulnerability/wordpress-conversios-io-plugin-7-2-31-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157189 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Conversios Conversios",
   "key": "9e3d995dd87f6f1f3264fa9e42d7370654f51a3f"
  },
  {
@@ -2497,7 +3022,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/wpdirectorykit/vulnerability/wordpress-wp-directory-kit-plugin-1-6-10-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157194 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong Wp Directory Kit WP Directory Kit wpdirectorykit",
   "key": "165206fd31114f5f3ae7cd4fccd0de3a862197cf"
  },
  {
@@ -2515,7 +3040,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/freesoul-deactivate-plugins/vulnerability/wordpress-freesoul-deactivate-plugins-plugin-manager-and-cleanup-plugin-2-9-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158153 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Jose Mortellaro Freesoul Tắt plugin – Pl",
   "key": "ee1178507e01f7d6703cd3ec1596d95a189ae1ec"
  },
  {
@@ -2533,7 +3058,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/ultra-addons-for-wpforms/vulnerability/wordpress-ultra-addons-for-wpforms-plugin-1-1-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158503 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Cross-site Scripting') trong Themefic Ultra Addons dành cho WPForms ultra-addons-f",
   "key": "3c4af9dab63dde553e5180d7075ea76493812074"
  },
  {
@@ -2551,7 +3076,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/bakkbone-florist-companion/vulnerability/wordpress-floristpress-plugin-7-8-8-broken-access-control-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158508 — Lỗ hổng thiếu ủy quyền trong BAKKBONE Australia FloristPress bakkbone-florist-companion cho phép khai thác quyền truy cập được cấu hình không chính xác Tiếp theo",
   "key": "25b7fdffba377f40f924dcd7379a30746a455f85"
  },
  {
@@ -2569,7 +3094,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/starbox/vulnerability/wordpress-starbox-plugin-3-5-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158523 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong SEO Squirrly Starbox starbox cho phép XSS được lưu trữ",
   "key": "a55ab0fd45e9d06b178f8a9c6e88a1ba17f1a02c"
  },
  {
@@ -2587,7 +3112,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/testimonial-slider-and-showcase/vulnerability/wordpress-testimonial-slider-plugin-3-0-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158654 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Mamunur Rashid Testimonial Slider testimonial-sl",
   "key": "24b3c15c42da0b665dad1e3fd56967e20602c2e8"
  },
  {
@@ -2605,7 +3130,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/hivepress/vulnerability/wordpress-hivepress-plugin-1-8-8-cross-site-scripting-xss-vulnerability-3?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158660 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong HivePress HivePress hivepress cho phép XSS được lưu trữ",
   "key": "a70ab84c79cf6aef5e6222f7de9dded7530ac420"
  },
  {
@@ -2623,7 +3148,7 @@
    "cvss": 7.2,
    "ref": "https://patchstack.com/database/wordpress/plugin/block-for-mailchimp/vulnerability/wordpress-mailchimp-block-plugin-1-1-21-server-side-request-forgery-ssrf-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158662 — Lỗ hổng giả mạo yêu cầu phía máy chủ (SSRF) trong bPlugins MailChimp Block block-for-mailchimp cho phép giả mạo yêu cầu phía máy chủ",
   "key": "58ebb4df7efa1dbc47d22eac11cba483204da237"
  },
  {
@@ -2641,7 +3166,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/ultimate-post-kit/vulnerability/wordpress-ultimate-post-kit-plugin-4-6-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-158754 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Ultimate-post-kit của BdTheme Ultimate Post Kit",
   "key": "4cb76313bac28fc23cae0ebfae8f7896de9b2a6f"
  },
  {
@@ -2659,7 +3184,7 @@
    "cvss": 4.7,
    "ref": "https://github.com/seidnerj/advisories/blob/main/advisories/2026/SA-2026-001-starling-home-hub.md"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159712 — Một lỗ hổng được xác định trong Starling Home Hub SHH-01 đến năm 2025",
   "key": "baf40e6013cbcf6f43464c4c39e6f9c847853bc2"
  },
  {
@@ -2677,7 +3202,7 @@
    "cvss": 6.5,
    "ref": "https://patchstack.com/database/wordpress/plugin/ag-custom-admin/vulnerability/wordpress-absolutely-glamorous-custom-admin-plugin-7-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-159721 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong quản trị viên tùy chỉnh Cusmin Tuyệt đối quyến rũ ag-cust",
   "key": "1c58cac70c199f4f1cd85b79ced5efca3a369ff8"
  },
  {
@@ -2695,7 +3220,7 @@
    "cvss": 6.6,
    "ref": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1819"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-155565 — Lỗ hổng xung đột giải thích trong TÜBİTAK BİLGEM Trình quản lý chứng chỉ Pardus cho phép Chứng chỉ gốc độc hại",
   "key": "5b06d88a5e32b28329b7fb8a0a5a426662bbcce2"
  },
  {
@@ -2713,7 +3238,7 @@
    "cvss": 7.1,
    "ref": "https://patchstack.com/database/wordpress/plugin/wpappninja/vulnerability/wordpress-wpmobile-app-plugin-11-100-cross-site-scripting-xss-vulnerability?_s_id=cve"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-157196 — Lỗ hổng trung hòa đầu vào không đúng cách trong quá trình tạo trang web ('Tập lệnh chéo trang') trong Amauri",
   "key": "f5f297d5d3c8555fb64a2564b878b3d94bb95a97"
  },
  {
@@ -73950,547 +74475,5 @@
   },
   "title_vi": "CVE-2026-86570 — Lỗ hổng thiếu xác thực trong Trình điều khiển sao chép khối lượng Hitachi cho Linux",
   "key": "ea825466acfc616bfcf8c37cff6616e6b0b49925"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-86571 — Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86571",
-  "published": "2026-12-22T06:19:40.787",
-  "summary": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-86571",
-   "cvss": 7.3,
-   "ref": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
-  },
-  "title_vi": "CVE-2026-86571 — Lỗ hổng tràn số nguyên trong Trình điều khiển sao chép khối lượng Hitachi cho Linux",
-  "key": "6079d1188f5b16379fdcd571e3d13e7b9712e3f8"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-86572 — Double Free Vulnerability in Hitachi Volume Replication Driver for Linux",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86572",
-  "published": "2026-12-22T06:19:40.950",
-  "summary": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-86572",
-   "cvss": 7.0,
-   "ref": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
-  },
-  "title_vi": "CVE-2026-86572 — Lỗ hổng giải phóng bộ nhớ hai lần trong Trình điều khiển sao chép khối lượng Hitachi cho Linux",
-  "key": "9ddb1e7aad1029caaebe5920cb2f223be3db24d2"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-97216 — The MStore API WordPress plugin before 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-97216",
-  "published": "2026-12-22T06:19:43.623",
-  "summary": "The MStore API  WordPress plugin before 4.22.1 does not verify that the WooCommerce order targeted by a delivery-assignment request belongs to the requesting vendor, allowing any authenticated marketplace vendor to reassign the delivery driver of, and force the delivery status on, any order in the store, including orders that contain none of their products.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-97216",
-   "cvss": 4.3,
-   "ref": "https://wpscan.com/vulnerability/895d77de-c2df-43c7-92dc-291fdd93449f/"
-  },
-  "title_vi": "CVE-2026-97216 — Plugin WordPress MStore API trước phiên bản 4",
-  "key": "f8a0605fd4f5d26eaa19766cba61101bfad07e7a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-97221 — The MStore API WordPress plugin before 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-97221",
-  "published": "2026-12-22T06:19:43.727",
-  "summary": "The MStore API  WordPress plugin before 4.22.1 does not verify that a WooCommerce order belongs to the requesting vendor before changing its status, allowing any authenticated marketplace vendor (a role the MStore API  WordPress plugin before 4.22.1 lets an unauthenticated visitor self-register into on stores with open registration) to change the status of any order in the store, including orders that contain none of their products.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-97221",
-   "cvss": 6.5,
-   "ref": "https://wpscan.com/vulnerability/bed8ccde-6bc5-49af-b975-cde948d7a9d8/"
-  },
-  "title_vi": "CVE-2026-97221 — Plugin WordPress MStore API trước phiên bản 4",
-  "key": "4925c998604c3918543035759cba9d796f7ab520"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-135115 — An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135115",
-  "published": "2026-12-22T07:18:15.970",
-  "summary": "An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc.c of the local RPC authentication in the **Samba** package. Samba grants NT AUTHORITY\\SYSTEM when the caller’s Unix socket path is /root/ncalrpc_as_system. It records that path for a peer whose user id is the server’s own, and it leaves every other peer’s bind path unchanged. A low-privileged local attacker or user who can create a private mount namespace binds a socket at that path and connects to Samba’s local RPC socket. On an Active Directory domain controller, the direct",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-135115",
-   "cvss": 8.8,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-135115"
-  },
-  "title_vi": "CVE-2026-135115 — Một lỗ hổng **bỏ qua xác thực** đã được phát hiện trong hàm gensec_ncalrpc_update_internal trong auth/gensec/ncalrpc",
-  "key": "ccc10b1e86a5220aab469245fe35fc9c10168edb"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154283 — Authorization Bypass Through User-Controlled Key vulnerability in Hallo Welt! GmbH BlueSpice (Extension:BlueSpiceReminder)",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154283",
-  "published": "2026-12-22T07:18:17.483",
-  "summary": "Authorization Bypass Through User-Controlled Key vulnerability in Hallo Welt! GmbH BlueSpice (Extension:BlueSpiceReminder). The task saveReminder of the API module bs-reminder-tasks updates an existing reminder by its id without checking that it belongs to the user, and the task deleteReminder, when called with a page and a reminder type, deletes the reminders of all users for that page. A logged-in user can take over, change and delete reminders of other users without the right remindereditall. In addition, saveReminder accepts a page id without checking that the user may read the page, so th",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154283",
-   "cvss": 5.4,
-   "ref": "https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12"
-  },
-  "title_vi": "CVE-2026-154283 — Lỗ hổng bỏ qua xác thực thông qua khóa do người dùng kiểm soát trong Hallo Welt! GmbH BlueSpice (Tiện ích mở rộng:BlueSpiceReminder)",
-  "key": "1d52cd0fc93e1f009d94e5c5bf8f2f35394ea606"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155497 — Missing Authorization vulnerability in Hallo Welt! GmbH BlueSpice (Extension:BlueSpiceExpiry)",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155497",
-  "published": "2026-12-22T07:18:18.123",
-  "summary": "Missing Authorization vulnerability in Hallo Welt! GmbH BlueSpice (Extension:BlueSpiceExpiry). The tasks of the API module bs-expiry-tasks identify pages and expiry entries by numeric ids, which the per-page permission check of the task API base class does not resolve, and the tasks do not check the permissions on the target page themselves. A user with read access to the wiki can read the expiry date and comment of any page, including pages in namespaces the user is not allowed to read. A user with the right to set expiry dates can change, overwrite or delete the expiry entry of any page. On ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155497",
-   "cvss": 6.5,
-   "ref": "https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12"
-  },
-  "title_vi": "CVE-2026-155497 — Lỗ hổng thiếu xác thực trong Hallo Welt! GmbH BlueSpice (Tiện ích mở rộng:BlueSpiceExpiry)",
-  "key": "427cc52e261c494309305aec643e95b1d1d56764"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156494 — A flaw was found in bluez",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156494",
-  "published": "2026-12-22T07:18:20.027",
-  "summary": "A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer overflow during Audio/Video Remote Control Profile (AVRCP) browsing response processing due to missing buffer size validation. Successful exploitation can crash the Bluetooth service, leading to a denial of service, or potentially allow arbitrary code execution.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156494",
-   "cvss": 8.1,
-   "ref": "https://access.redhat.com/security/cve/CVE-2026-156494"
-  },
-  "title_vi": "CVE-2026-156494 — Đã phát hiện lỗ hổng trong bluez",
-  "key": "c00e93bbb150f87f6dba8ad9881acd912304cecd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156619 — A weakness has been identified in rembish TextAtAnyCost 1",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156619",
-  "published": "2026-12-22T07:18:20.670",
-  "summary": "A weakness has been identified in rembish TextAtAnyCost 1.0.0. Impacted is the function xmlToText of the file src/Parser/ZippedXmlParser.php. This manipulation causes xml external entity reference. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156619",
-   "cvss": 6.3,
-   "ref": "https://github.com/rembish/TextAtAnyCost/"
-  },
-  "title_vi": "CVE-2026-156619 — Một lỗ hổng đã được phát hiện trong rembish TextAtAnyCost 1",
-  "key": "45c19c94bbc70926ea7f74e3ffeb3ee324277d3d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156620 — A security vulnerability has been detected in Xuxueli xxl-job up to 3",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156620",
-  "published": "2026-12-22T07:18:22.490",
-  "summary": "A security vulnerability has been detected in Xuxueli xxl-job up to 3.5.1-SNAPSHOT. The affected element is the function isValidDomain of the file SampleXxlJob.java of the component xxl-job-executor-samples. Such manipulation of the argument url leads to server-side request forgery. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The pull request to fix this issue awaits acceptance.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156620",
-   "cvss": 6.3,
-   "ref": "https://github.com/xuxueli/xxl-job/"
-  },
-  "title_vi": "CVE-2026-156620 — Đã phát hiện lỗ hổng bảo mật trong Xuxueli xxl-job đến phiên bản 3",
-  "key": "3ae5bccf3d935a7ab0ad71e81e50201fdb385336"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156796 — A vulnerability was found in modified eCommerce Shopsoftware up to 3",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156796",
-  "published": "2026-12-22T07:18:23.480",
-  "summary": "A vulnerability was found in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is an unknown functionality of the file admin/cookie_consent.php of the component Cookie Consent Handler. The manipulation of the argument cookies_name/cookies_description/categories_name/categories_description results in cross site scripting. The attack can be executed remotely. Upgrading to version 3.3.1 addresses this issue. The patch is identified as b31c08720091ebb485302119d89fdd509ce6429a. Upgrading the affected component is recommended.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156796",
-   "cvss": 2.4,
-   "ref": "https://github.com/modified-shop/modified-shop/commit/b31c08720091ebb485302119d89fdd509ce6429a"
-  },
-  "title_vi": "CVE-2026-156796 — Đã phát hiện lỗ hổng trong phần mềm eCommerce Shopsoftware phiên bản lên đến 3",
-  "key": "3203367c9e99434e5e430e64273164ec9f0d3a08"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156797 — A vulnerability was determined in GCPAAS DataRoom 3",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156797",
-  "published": "2026-12-22T07:18:24.080",
-  "summary": "A vulnerability was determined in GCPAAS DataRoom 3.0.0/3.5.0. Affected by this issue is some unknown functionality of the file dataRoomServer/src/main/resources/application-base.yml of the component RSA Key Handler. This manipulation causes use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156797",
-   "cvss": 6.3,
-   "ref": "https://github.com/gcpaas/DataRoom/"
-  },
-  "title_vi": "CVE-2026-156797 — Đã phát hiện lỗ hổng trong GCPAAS DataRoom 3",
-  "key": "22e8aa3760fa8840d152e4e7b813b80f693f408c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157000 — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in plainware Locatoraid Store Locator locatoraid allows Co",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157000",
-  "published": "2026-12-22T07:18:24.653",
-  "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in plainware Locatoraid Store Locator locatoraid allows Code Injection.This issue affects Locatoraid Store Locator: from n/a before 3.9.77.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157000",
-   "cvss": 5.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/locatoraid/vulnerability/wordpress-locatoraid-store-locator-plugin-3-9-77-content-injection-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-157000 — Lỗ hổng Vô hiệu hóa không đúng cách các thẻ HTML liên quan đến tập lệnh trong trang web (XSS cơ bản) trong công cụ định vị cửa hàng Locatoraid của Plainware cho phép Co",
-  "key": "ce3eae31c9db83446b8b275bc4f1e4e9129da7ad"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-141131 — Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney_altsvc in benoitc hackney allows an HTTP/2 server to ex",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141131",
-  "published": "2026-12-22T08:19:01.387",
-  "summary": "Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney_altsvc in benoitc hackney allows an HTTP/2 server to exhaust the memory of the client node via a response with repeated Alt-Svc header fields.\n\nhackney starts the h2 connection without max_header_list_size, so the decoded header list of an HTTP/2 response has no limit. A header block that adds one alt-svc field to the HPACK dynamic table and then references it many times decodes to megabytes of field values from a few kilobytes on the wire. hackney_altsvc:parse_and_cache/3 runs in the connection proc",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-141131",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-141131.html"
-  },
-  "title_vi": "CVE-2026-141131 — Lỗ hổng phân bổ tài nguyên không có giới hạn hoặc không có điều tiết trong hackney_conn và hackney_altsvc trong benoitc hackney cho phép máy chủ HTTP/2",
-  "key": "a7fc410f1e7452cd9311d2ae35df60c055158fad"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-147783 — Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hackney allows a WebSocket server to exhaust the memory of t",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147783",
-  "published": "2026-12-22T08:19:02.867",
-  "summary": "Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hackney allows a WebSocket server to exhaust the memory of the client node via empty non-final fragments. hackney_ws:parse_payload/9 and hackney_ws:parse_active_payload/8 keep each non-final fragment as one element of frag_buffer and count only its payload bytes against max_message_size. A fragment without payload adds an element and adds 0 to the count, so the limit is never reached, whatever its value.\n\nA server that the client connected to with hackney:ws_connect/2 can send two-byte continuation frames",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-147783",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-147783.html"
-  },
-  "title_vi": "CVE-2026-147783 — Lỗ hổng cấp phát bộ nhớ tuần tự được kiểm soát không đúng cách trong hackney_ws của benoitc hackney cho phép máy chủ WebSocket làm cạn kiệt bộ nhớ của",
-  "key": "fef5958e413a0d1af2911f03a582a1b17265dbee"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150083 — Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP server to consume the CPU of the client node via ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150083",
-  "published": "2026-12-22T08:19:03.110",
-  "summary": "Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP server to consume the CPU of the client node via an Alt-Svc response header of malformed entries. hackney_altsvc:parse_entries/2 checks that the parser made progress with Rest =:= Stripped, which compares the whole remaining header by content for each entry that starts with a non-token byte. The cost of a value such as !,!,!, grows with the square of its length.\n\nhackney_altsvc:parse_and_cache/3 runs in the connection process on every response, with default options. HTTP/1.1 limits the header s",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150083",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-150083.html"
-  },
-  "title_vi": "CVE-2026-150083 — Lỗ hổng Độ phức tạp thuật toán không hiệu quả trong hackney_altsvc của benoitc hackney cho phép máy chủ HTTP chiếm dụng CPU của nút máy khách thông qua",
-  "key": "49f9272a8b37df55a9fef9c96ed38dedc14e83ef"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156798 — A vulnerability was identified in GCPAAS DataRoom 3",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156798",
-  "published": "2026-12-22T08:19:03.380",
-  "summary": "A vulnerability was identified in GCPAAS DataRoom 3.0.0/3.5.0. This affects the function TokenService.createToken of the file application-base.yml of the component JWT Signing Key Handler. Such manipulation of the argument dataroom.jwt.secret leads to use of hard-coded cryptographic key\r . The attack may be performed from remote. The name of the patch is 997279df09a7d3e36eab53e5bf7687f48ec305d5. Applying a patch is advised to resolve this issue.",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156798",
-   "cvss": 5.3,
-   "ref": "https://github.com/gcpaas/DataRoom/"
-  },
-  "title_vi": "CVE-2026-156798 — Đã xác định được một lỗ hổng trong GCPAAS DataRoom 3",
-  "key": "9971bfff2d5f1eacc69f4978d1032f033f6a03fa"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156799 — A security flaw has been discovered in Anchor CMS up to 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156799",
-  "published": "2026-12-22T08:19:03.643",
-  "summary": "A security flaw has been discovered in Anchor CMS up to 0.12.7. This vulnerability affects the function __construct of the file anchor/libraries/template.php of the component Admin Extend Metadata. Performing a manipulation of the argument theme results in path traversal. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156799",
-   "cvss": 6.3,
-   "ref": "https://gist.github.com/luckythandel/c32837d9b9028c36180a2b67fb86c4a1"
-  },
-  "title_vi": "CVE-2026-156799 — Một lỗ hổng bảo mật đã được phát hiện trong Anchor CMS phiên bản đến 0",
-  "key": "c6f4f85d82943ea3d328697f94ac4d5aa1b02272"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156800 — A weakness has been identified in aitangbao springboot-manager up to afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156800",
-  "published": "2026-12-22T08:19:03.950",
-  "summary": "A weakness has been identified in aitangbao springboot-manager up to afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59. This issue affects the function updateUserInfoMy of the file UserServiceImpl.java. Executing a manipulation can lead to improper authorization. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156800",
-   "cvss": 6.3,
-   "ref": "https://github.com/aitangbao/springboot-manager/"
-  },
-  "title_vi": "CVE-2026-156800 — Một lỗ hổng đã được phát hiện trong aitangbao springboot-manager đến phiên bản afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59",
-  "key": "2bb22bbc4f13a93dcbf97710b2350c0cde7c4298"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156801 — A security vulnerability has been detected in aitangbao springboot-manager up to afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156801",
-  "published": "2026-12-22T08:19:04.220",
-  "summary": "A security vulnerability has been detected in aitangbao springboot-manager up to afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59. Impacted is the function operationUserRole of the file src/main/java/com/company/project/controller/UserRoleController.java of the component User Role Controller. The manipulation leads to incorrect authorization. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informe",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156801",
-   "cvss": 6.3,
-   "ref": "https://github.com/aitangbao/springboot-manager/"
-  },
-  "title_vi": "CVE-2026-156801 — Đã phát hiện lỗ hổng bảo mật trong aitangbao springboot-manager đến phiên bản afac0f99d9f17f58ae7c2ccafb2fa98fa3302f59",
-  "key": "6038a70cb400139d0bd89fe51891542170c09643"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157002 — Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in xnau webdesign Participants Database participant",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157002",
-  "published": "2026-12-22T08:19:04.480",
-  "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in xnau webdesign Participants Database participants-database allows Blind SQL Injection.This issue affects Participants Database: from n/a before 2.7.9.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157002",
-   "cvss": 7.6,
-   "ref": "https://patchstack.com/database/wordpress/plugin/participants-database/vulnerability/wordpress-participants-database-plugin-2-7-9-sql-injection-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-157002 — Lỗ hổng \"Vô hiệu hóa không đúng cách các phần tử đặc biệt được sử dụng trong lệnh SQL ('SQL Injection')\" trong thành phần Participants Database participant của xnau webdesign",
-  "key": "3ae313db4d2267b46ae7cc6b0fc8d0a90c36cadf"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150856 — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPDeveloper Better Payment – Instant Payments, Donation",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150856",
-  "published": "2026-12-22T09:17:59.353",
-  "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPDeveloper Better Payment – Instant Payments, Donations, Fundraising with Subscriptions &amp; More better-payment allows Code Injection.This issue affects Better Payment – Instant Payments, Donations, Fundraising with Subscriptions &amp; More: from n/a before 2.6.0.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150856",
-   "cvss": 5.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/better-payment/vulnerability/wordpress-better-payment-instant-payments-donations-fundraising-with-subscriptions-more-plugin-2-6-0-content-injection-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-150856 — Lỗ hổng vô hiệu hóa không đúng cách các thẻ HTML liên quan đến tập lệnh trong trang web (XSS cơ bản) trong WPDeveloper Better Payment – Instant Payments, Donation",
-  "key": "703fd0b30a91bb607a1354f98610c3967bb92f76"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150973 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150973",
-  "published": "2026-12-22T09:17:59.540",
-  "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpEvently mage-eventpress allows Stored XSS.This issue affects WpEvently: from n/a before 5.7.20.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150973",
-   "cvss": 6.5,
-   "ref": "https://patchstack.com/database/wordpress/plugin/mage-eventpress/vulnerability/wordpress-wpevently-plugin-5-7-20-cross-site-scripting-xss-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-150973 — Lỗ hổng \"Không vô hiệu hóa đúng cách dữ liệu đầu vào trong quá trình tạo trang web ('Tấn công chèn mã độc trên nhiều trang')\" trong Magepeople inc",
-  "key": "71dfa4750cbb1615d91f125c9994527f21073643"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150975 — Missing Authorization vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150975",
-  "published": "2026-12-22T09:17:59.720",
-  "summary": "Missing Authorization vulnerability in Magepeople inc. WpTravelly tour-booking-manager allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WpTravelly: from n/a before 2.3.21.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150975",
-   "cvss": 5.4,
-   "ref": "https://patchstack.com/database/wordpress/plugin/tour-booking-manager/vulnerability/wordpress-wptravelly-plugin-2-3-21-broken-access-control-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-150975 — Lỗ hổng thiếu xác thực trong Magepeople inc",
-  "key": "a197687a3f5f44d85580d9672d612891dd1de6be"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150976 — Missing Authorization vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150976",
-  "published": "2026-12-22T09:17:59.890",
-  "summary": "Missing Authorization vulnerability in Magepeople inc. Booking and Rental Manager booking-and-rental-manager-for-woocommerce allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Booking and Rental Manager: from n/a before 2.8.12.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150976",
-   "cvss": 5.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/booking-and-rental-manager-for-woocommerce/vulnerability/wordpress-booking-and-rental-manager-plugin-2-8-12-broken-access-control-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-150976 — Lỗ hổng thiếu xác thực trong Magepeople inc",
-  "key": "bcc784d49ce14c8973bc76791a58baf062cdfc13"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-150977 — Missing Authorization vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150977",
-  "published": "2026-12-22T09:18:00.070",
-  "summary": "Missing Authorization vulnerability in Magepeople inc. Booking and Rental Manager booking-and-rental-manager-for-woocommerce allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Booking and Rental Manager: from n/a before 2.8.12.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-150977",
-   "cvss": 4.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/booking-and-rental-manager-for-woocommerce/vulnerability/wordpress-booking-and-rental-manager-plugin-2-8-12-broken-access-control-vulnerability-2?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-150977 — Lỗ hổng thiếu xác thực trong Magepeople inc",
-  "key": "733485047794101ac4e12ed04a1a8d2e5187e99d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152490 — Cross-Site Request Forgery (CSRF) vulnerability in Exactly WWW LLC S3 Image Optimizer s3-image-optimizer allows Cross Site Request Forgery",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152490",
-  "published": "2026-12-22T09:18:00.460",
-  "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Exactly WWW LLC S3 Image Optimizer s3-image-optimizer allows Cross Site Request Forgery.This issue affects S3 Image Optimizer: from n/a before 3.0.2.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152490",
-   "cvss": 4.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/s3-image-optimizer/vulnerability/wordpress-s3-image-optimizer-plugin-3-0-2-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-152490 — Lỗ hổng Giả mạo yêu cầu liên trang (CSRF) trong S3 Image Optimizer s3-image-optimizer của Exactly WWW LLC cho phép Giả mạo yêu cầu liên trang",
-  "key": "9d345a0a35cfb9350e9afbf3b6e24817ee1c6ed6"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152513 — Missing Authorization vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152513",
-  "published": "2026-12-22T09:18:00.650",
-  "summary": "Missing Authorization vulnerability in Magepeople inc. WpTravelly tour-booking-manager allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WpTravelly: from n/a before 2.3.21.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152513",
-   "cvss": 5.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/tour-booking-manager/vulnerability/wordpress-wptravelly-plugin-2-3-21-broken-access-control-vulnerability-2?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-152513 — Lỗ hổng thiếu xác thực trong Magepeople inc",
-  "key": "baab97b07843d04f5657a68fc4a9473447a096ac"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152514 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152514",
-  "published": "2026-12-22T09:18:00.837",
-  "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpTravelly tour-booking-manager allows Stored XSS.This issue affects WpTravelly: from n/a before 2.3.21.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152514",
-   "cvss": 6.5,
-   "ref": "https://patchstack.com/database/wordpress/plugin/tour-booking-manager/vulnerability/wordpress-wptravelly-plugin-2-3-21-cross-site-scripting-xss-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-152514 — Lỗ hổng \"Không vô hiệu hóa đúng cách dữ liệu đầu vào trong quá trình tạo trang web ('Tấn công chèn mã độc trên nhiều trang web')\" trong Magepeople inc",
-  "key": "b015d88065616ffb7136309561fd32d760f9cc3b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152528 — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ThemeGrill BlockArt Blocks blockart-blocks allows Code ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152528",
-  "published": "2026-12-22T09:18:01.013",
-  "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ThemeGrill BlockArt Blocks blockart-blocks allows Code Injection.This issue affects BlockArt Blocks: from n/a before 2.4.8.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152528",
-   "cvss": 5.3,
-   "ref": "https://patchstack.com/database/wordpress/plugin/blockart-blocks/vulnerability/wordpress-blockart-blocks-plugin-2-4-8-content-injection-vulnerability?_s_id=cve"
-  },
-  "title_vi": "CVE-2026-152528 — Lỗ hổng vô hiệu hóa không đúng cách các thẻ HTML liên quan đến tập lệnh trong trang web (XSS cơ bản) trong ThemeGrill BlockArt Blocks blockart-blocks cho phép thực thi",
-  "key": "32af62d27fd79cf48203c73a9d36ca3d66c423a7"
  }
 ]
