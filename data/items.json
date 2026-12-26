@@ -1,5 +1,1084 @@
 [
  {
+  "source": "VietnamPlus Kinh tế số",
+  "title": "Iraq đặt an ninh và quân đội trong tình trạng sẵn sàng chiến đấu cao nhất",
+  "link": "https://www.vietnamplus.vn/iraq-dat-an-ninh-va-quan-doi-trong-tinh-trang-san-sang-chien-dau-cao-nhat-post1156943.vnp",
+  "published": "2026-12-26T23:04:17+00:00",
+  "summary": "Chính phủ Iraq yêu cầu quân đội và lực lượng an ninh sẵn sàng chiến đấu cao nhất sau khi nhóm vũ trang Kataib Hezbollah đe dọa cư dân gần Đại sứ quán Mỹ ở Baghdad. Iraq: Tàu chở dầu nước ngoài bị tấn công tại cảng Basra Iraq đạt thỏa thuận với Kataib Hezbollah, giảm nguy cơ đối đầu quân sự Mỹ đề nghị Iraq làm trung gian hòa giải với Iran",
+  "categories": [
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "35dc4ffcaaa3042db331e23a9c6ddb7eea8b2738"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160384 — Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/unoserver_launcher",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160384",
+  "published": "2026-12-26T20:18:31.780",
+  "summary": "Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/unoserver_launcher.py). Before this change, the launcher only removed LibreOffice's database drivers (com.sun.star.sdbc.Driver) prior to opening a document. The network-capable content providers (com.sun.star.ucb.WebDAVContentProvider, com.sun.star.ucb.CmisContentProvider, com.sun.star.ucb.GIOContentProvider, which handle http(s), WebDAV, CMIS and GIO resources) remained enabled, and untrusted referer links embedded in documents were not blocked. As a result, a crafted documen",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160384",
+   "cvss": null,
+   "ref": "https://github.com/pandora-analysis/pandora/commit/3d1ca6e1c3d79d28c5e26c371d4e0459a139ea79"
+  },
+  "title_vi": "CVE-2026-160384 — Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/unoserver_launcher",
+  "key": "aa5392713bac8a7346a8c90313ec9e66bd0ebed9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160385 — Pandora's 7z archive extractor (pandora/workers/extractor",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160385",
+  "published": "2026-12-26T21:18:30.573",
+  "summary": "Pandora's 7z archive extractor (pandora/workers/extractor.py, _extract_7z method) did not validate whether archive members were symlinks or junctions before extraction. A maliciously crafted 7z archive containing symlink or junction members could cause the extraction process to follow those links, potentially writing files to arbitrary locations on the filesystem outside the intended extraction directory. This is a link-following/path-traversal issue in the archive handling pipeline. The vulnerability is triggered when a user submits a crafted 7z archive for analysis; the extractor would call ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160385",
+   "cvss": null,
+   "ref": "https://github.com/pandora-analysis/pandora/commit/f3099a0f0973b3967a19a83c002b9bfab92882e9"
+  },
+  "title_vi": "CVE-2026-160385 — Pandora's 7z archive extractor (pandora/workers/extractor",
+  "key": "c7ef44d9937bff5e93bcf3e105c898e455f3876a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160386 — Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160386",
+  "published": "2026-12-26T21:18:31.247",
+  "summary": "Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance. Prior to this change, the deployment installed the full LibreOffice component set (libreoffice-nogui) and left the LibreOffice SDBC (database connectivity) drivers enabled. When Pandora opens an untrusted document for preview, the enabled SDBC drivers expand the functionality available to the document-processing engine, so a crafted document could potentially cause LibreOffice to enumerate or invoke database driver components that are not required for preview g",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160386",
+   "cvss": null,
+   "ref": "https://github.com/pandora-analysis/pandora/commit/69b3c3d6341195995df321d0ecde97a87410b1df"
+  },
+  "title_vi": "CVE-2026-160386 — Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance",
+  "key": "035c14713173d56126a1eaee506b7532bae4ad29"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160387 — The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-s",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160387",
+  "published": "2026-12-26T21:18:31.453",
+  "summary": "The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-side format validation. The seed is expected to originate from Python's secrets.token_urlsafe, producing only base64url characters ([A-Za-z0-9_-]), but the application did not enforce this constraint on the seed value received in request view arguments. Additionally, the client-side JavaScript in analysis.js built URLs (for previews, observables, extracted data, and worker results) by directly concatenating this.seed without percent-encoding. An a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160387",
+   "cvss": null,
+   "ref": "https://github.com/pandora-analysis/pandora/commit/07b8b5f95239bbaaa35dad2b9e115e6ff0bed27f"
+  },
+  "title_vi": "CVE-2026-160387 — The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-s",
+  "key": "3d46f6fdebaf113e330fd85704226fe1228e4a14"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160389 — The Lookyloo web application's generic API endpoints for querying capture occurrences (body hash, favicon, IP, URL, and hostname lookups) did not enfo",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160389",
+  "published": "2026-12-26T21:18:31.650",
+  "summary": "The Lookyloo web application's generic API endpoints for querying capture occurrences (body hash, favicon, IP, URL, and hostname lookups) did not enforce limits on the size or cost of queries submitted by unauthenticated (anonymous) users. The 'limit' parameter was not validated or bounded for anonymous requests, allowing an attacker to supply arbitrarily large values. Additionally, anonymous users could trigger expensive searches over all captures (including non-cached ones) rather than being restricted to the cached capture set, and could submit search requests with an unbounded number of in",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160389",
+   "cvss": null,
+   "ref": "https://github.com/Lookyloo/lookyloo/commit/142e492d7dca568db5025d832bf28ddc2e4a6267"
+  },
+  "title_vi": "CVE-2026-160389 — The Lookyloo web application's generic API endpoints for querying capture occurrences (body hash, favicon, IP, URL, and hostname lookups) did not enfo",
+  "key": "bdb995029545ae3dddca26b08483996712942765"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160349 — MooX::Cmd versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160349",
+  "published": "2026-12-26T22:18:35.183",
+  "summary": "MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces and splits the result on white space before the command classes parse their options. An empty string leaves only an extra space, so it disappears and the arguments after it move up one place. With `report --owner '' --dry_run`, the owner option is set to \"--dry_run\" and the dry_run flag is not set.\n\nAn attacker who can supply an empty value to a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160349",
+   "cvss": null,
+   "ref": "https://github.com/Getty/p5-moox-cmd/commit/b58702dbaa08f06d9694a8517031de42b8861ec1.patch"
+  },
+  "title_vi": "CVE-2026-160349 — MooX::Cmd versions before 1",
+  "key": "d6605963e78f0314a01c8c93bc35f6ff7bdf5efb"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160350 — MooX::Cmd versions before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160350",
+  "published": "2026-12-26T22:18:35.320",
+  "summary": "MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces, without quoting, and splits the result on white space before it looks for a subcommand and the command classes parse their options. A single argument that contains white space becomes several. With `report --owner 'bob --admin'`, the owner option is set to \"bob\" and the admin flag is set.\n\nAn attacker who can supply an argument value to an application that runs such a command can a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160350",
+   "cvss": null,
+   "ref": "https://github.com/Getty/p5-moox-cmd/commit/0abd26c7a29d6b2d9b225af320891f224194996a.patch"
+  },
+  "title_vi": "CVE-2026-160350 — MooX::Cmd versions before 0",
+  "key": "dad520ff20f0f79c1a9467c7a47ac807a60defb6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160390 — APITable before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160390",
+  "published": "2026-12-26T22:18:35.457",
+  "summary": "APITable before 1.14.0-beta.1 contains a server-side request forgery vulnerability in the automation 'Send web request' action that passes user-supplied URLs to fetch() without host validation. Authenticated users, including self-registered ones, can configure robots targeting internal hosts or cloud metadata endpoints and read full responses from robot run history.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160390",
+   "cvss": 7.7,
+   "ref": "https://github.com/apitable/apitable/blob/v1.14.0-beta/packages/room-server/src/automation/actions/webhook/index.ts#L94-L106"
+  },
+  "title_vi": "CVE-2026-160390 — APITable before 1",
+  "key": "8bdacacb9807e97f292f7b3465c0a2232180f9f9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160391 — asdf before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160391",
+  "published": "2026-12-26T22:18:35.660",
+  "summary": "asdf before 0.20.3 contains a path traversal vulnerability in toolversions.FormatForFS() that allows attackers to escape the plugin install directory by supplying traversal sequences in version strings. Attackers can commit a malicious .tool-versions file so a failed asdf install triggers os.RemoveAll() and recursively deletes directories outside the asdf data directory.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160391",
+   "cvss": 7.1,
+   "ref": "https://github.com/asdf-vm/asdf/blob/v0.20.2/internal/installs/installs.go#L61-L66"
+  },
+  "title_vi": "CVE-2026-160391 — asdf before 0",
+  "key": "5dc5628ec20648667c61561cb892cd15ba1135ab"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160392 — Sdcb Chats before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160392",
+  "published": "2026-12-26T22:18:35.857",
+  "summary": "Sdcb Chats before 1.17.1.811 contains a default cryptographic key vulnerability that allows unauthenticated attackers to forge signed file links because appsettings.json ships a public placeholder ENCRYPTION_PASSWORD. Attackers can forge valid encrypted file ids for sequential files and request them via the anonymous DownloadPublic endpoint to download every uploaded or generated file.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160392",
+   "cvss": 7.5,
+   "ref": "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Controllers/Chats/Files/FileController.cs#L156-L157"
+  },
+  "title_vi": "CVE-2026-160392 — Sdcb Chats before 1",
+  "key": "97dcac6b593ea7efc5d752576b6cc40fc7422416"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160393 — Sdcb Chats before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160393",
+  "published": "2026-12-26T22:18:36.070",
+  "summary": "Sdcb Chats before 1.17.1.811 contains a stored cross-site scripting vulnerability in FileController.cs that allows authenticated basic-role users to serve malicious HTML via client-supplied Content-Type. Attackers can upload an HTML file served inline without nosniff or CSP, stealing localStorage session tokens to call the API as victims including administrators.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160393",
+   "cvss": 7.3,
+   "ref": "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Controllers/Chats/Files/FileController.cs#L118"
+  },
+  "title_vi": "CVE-2026-160393 — Sdcb Chats before 1",
+  "key": "01699194dfc0408a6cfa4f0c52d999bc63eb1ce8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160394 — smtp4dev before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160394",
+  "published": "2026-12-26T22:18:36.270",
+  "summary": "smtp4dev before 3.17.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to run script by mailing SVG parts previewed in an unsandboxed iframe. Attackers can embed script in an image/svg+xml part served by GetPartContent() to read and delete captured messages and change server settings via /api.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160394",
+   "cvss": 6.1,
+   "ref": "https://github.com/smtp4dev/smtp4dev/blob/3.16.1/Rnwood.Smtp4dev/ApiModel/Message.cs#L170-L188"
+  },
+  "title_vi": "CVE-2026-160394 — smtp4dev before 3",
+  "key": "52cb672610d7c06344edf16287cb3579491f0073"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160395 — Cronicle through 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160395",
+  "published": "2026-12-26T22:18:36.457",
+  "summary": "Cronicle through 0.9.150 contains an improper link resolution vulnerability in job log handling in lib/engine.js and lib/job.js that allows users running Run as User plugins to escalate privileges via symlinks. Attackers can replace the world-writable JOB_LOG file with a symlink so the root daemon chmods any file to 777 or returns its contents through get_job_log.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160395",
+   "cvss": 7.2,
+   "ref": "https://github.com/jhuckaby/Cronicle/blob/v0.9.150/lib/engine.js#L61-L62"
+  },
+  "title_vi": "CVE-2026-160395 — Cronicle through 0",
+  "key": "3f3294982105bd3eeadd20636a939e32dde301ec"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160396 — Charmbracelet Crush before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160396",
+  "published": "2026-12-26T22:18:36.677",
+  "summary": "Charmbracelet Crush before 1.2.0 contains an argument injection vulnerability in the bash tool auto-approval logic in internal/agent/tools/safe.go that checks git grep flags before shell glob expansion. Attackers controlling a repository can commit a file whose name expands to a -O<command> option, executing commands when the agent runs auto-approved git grep without a permission prompt.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160396",
+   "cvss": 7.0,
+   "ref": "https://github.com/charmbracelet/crush/blob/v1.1.0/internal/agent/tools/safe.go#L142"
+  },
+  "title_vi": "CVE-2026-160396 — Charmbracelet Crush before 1",
+  "key": "19823d19eb9023f3d3dadcab80a3f7169db6510a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160397 — Expr before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160397",
+  "published": "2026-12-26T22:18:36.880",
+  "summary": "Expr before 1.18.2 contains an allocation of resources without limits vulnerability in the toJSON, string and flatten builtins that allows attackers to bypass the VM memory budget. Attackers can submit sub-kilobyte expressions that repeatedly nest the same array, forcing exponentially large serialization or flattening that exhausts memory and crashes the embedding Go process.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160397",
+   "cvss": 7.5,
+   "ref": "https://github.com/expr-lang/expr/blob/v1.18.1/builtin/builtin.go#L1065-L1082"
+  },
+  "title_vi": "CVE-2026-160397 — Expr before 1",
+  "key": "3c84a7cdfceaa4bdce72ede5c7b089f8500eaff7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160398 — Gumroad before 2026",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160398",
+  "published": "2026-12-26T22:18:37.073",
+  "summary": "Gumroad before 2026.12.25.5 contains an open redirect vulnerability in SafeRedirectPathService that validates a percent-decoded, #-truncated host but returns the original undecoded path. Attackers can craft login links with an encoded # or ? in the next parameter to redirect victims to attacker-controlled sites after sign-in.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160398",
+   "cvss": 6.1,
+   "ref": "https://github.com/antiwork/gumroad/blob/v2026.12.25.4/app/controllers/application_controller.rb#L55-L68"
+  },
+  "title_vi": "CVE-2026-160398 — Gumroad before 2026",
+  "key": "3f47afdef4d485a411061f87e26a7873301cb5ec"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160399 — KnpLabs php-github-api before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160399",
+  "published": "2026-12-26T22:18:37.277",
+  "summary": "KnpLabs php-github-api before 3.17.0 contains a path traversal vulnerability that allows attackers to redirect authenticated requests by supplying unencoded owner, repository, organization or user names. Attackers can inject ../, ? or # sequences into names passed to methods like Repo::transfer() to read, modify or delete other GitHub resources using the application's credential.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160399",
+   "cvss": 6.3,
+   "ref": "https://github.com/KnpLabs/php-github-api/blob/v3.16.1/lib/Github/Api/Repository/Actions/SelfHostedRunners.php#L20-L51"
+  },
+  "title_vi": "CVE-2026-160399 — KnpLabs php-github-api before 3",
+  "key": "772abcb59e0959feddddcb14853d522803dec9ab"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160400 — m3u-editor before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160400",
+  "published": "2026-12-26T22:18:37.500",
+  "summary": "m3u-editor before 0.14.13 contains a cross-site scripting vulnerability in LogoProxyController that skips sanitizeSvg() when the upstream Content-Type includes parameters like charset=utf-8. Attackers can host a crafted SVG with script and send an unauthenticated /logo-proxy link that executes in the application origin with a signed-in user's session.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160400",
+   "cvss": 6.1,
+   "ref": "https://github.com/m3ue/m3u-editor/blob/v0.14.12/app/Http/Controllers/LogoProxyController.php#L148-L165"
+  },
+  "title_vi": "CVE-2026-160400 — m3u-editor before 0",
+  "key": "a5bc4f9172a4a68c1aaed6a625972d0a24bff683"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160401 — m3u-editor before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160401",
+  "published": "2026-12-26T22:18:37.710",
+  "summary": "m3u-editor before 0.14.13 contains an authorization bypass vulnerability in M3uProxyService::resolveMediaServerUpstreamUrl() that rewrites /webdav-media/<id>/stream/ channel URLs using any WebDAV integration's stored credentials. Authenticated users with use_proxy permission can create custom channels pointing at such paths to read files from other users' WebDAV shares.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160401",
+   "cvss": 6.3,
+   "ref": "https://github.com/m3ue/m3u-editor/blob/v0.14.12/app/Services/M3uProxyService.php#L3158-L3185"
+  },
+  "title_vi": "CVE-2026-160401 — m3u-editor before 0",
+  "key": "dca0908076058145fb82acba17a9636c26d3a2f1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160402 — m3u-editor before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160402",
+  "published": "2026-12-26T22:18:37.900",
+  "summary": "m3u-editor before 0.14.13 contains a server-side request forgery vulnerability in MediaServerProxyController::proxyResolvedUrl() that fetches stored AIOStreams resolved URLs without applying PrivateNetworkGuard. Authenticated users with the use_integrations permission who control an AIOStreams addon or stream host can force fetches of loopback or internal addresses, directly or via redirects, and read responses through the signed /aiostreams-media/ stream URL.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160402",
+   "cvss": 5.0,
+   "ref": "https://github.com/m3ue/m3u-editor/blob/v0.14.12/app/Http/Controllers/MediaServerProxyController.php#L1072-L1120"
+  },
+  "title_vi": "CVE-2026-160402 — m3u-editor before 0",
+  "key": "6e37a02201ddd613eae949e4184782b1a37a87f0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160403 — m3u-editor before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160403",
+  "published": "2026-12-26T22:18:38.120",
+  "summary": "m3u-editor before 0.14.11 contains a missing authentication vulnerability in NetworkPlaylistController routes that allows unauthenticated attackers to access network playlists and EPG data by supplying integer ids. Attackers can iterate user and integration ids against the playlist.m3u and epg.xml routes to enumerate every user's networks and obtain their network UUID stream URLs.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160403",
+   "cvss": 5.3,
+   "ref": "https://github.com/m3ue/m3u-editor/blob/v0.14.10/app/Http/Controllers/NetworkPlaylistController.php#L26-L35"
+  },
+  "title_vi": "CVE-2026-160403 — m3u-editor before 0",
+  "key": "451bad26801689bcd9b33e3c41b236659e6f38d9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160404 — Ne-Lexa php-zip before 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160404",
+  "published": "2026-12-26T22:18:38.340",
+  "summary": "Ne-Lexa php-zip before 4.1.1 contains an interpretation conflict in ZipReader::readCentralDirectory() that keys entries by the Info-ZIP Unicode Path extra field while getName() returns the raw name. Attackers can supply a crafted ZIP archive so ZipFile::extractTo() writes files like shell.php after validation saw readme.txt, bypassing extension checks.",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160404",
+   "cvss": 5.3,
+   "ref": "https://github.com/Ne-Lexa/php-zip/blob/4.1.0/src/IO/ZipReader.php#L365-L382"
+  },
+  "title_vi": "CVE-2026-160404 — Ne-Lexa php-zip before 4",
+  "key": "115c4ad0365ad3725697b58dd926d6b1000abee2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160405 — OpenSpout 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160405",
+  "published": "2026-12-26T22:18:38.557",
+  "summary": "OpenSpout 3.4.0 before 4.33.1 and 5.0.0 before 5.16.1 contains a memory exhaustion vulnerability in the XLSX reader's RowIterator due to unbounded row spans values. Attackers can supply a crafted XLSX file lacking a dimension element whose spans attribute drives array_fill() to exhaust PHP process memory, causing a fatal error.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160405",
+   "cvss": 5.5,
+   "ref": "https://github.com/openspout/openspout/blob/v5.16.0/src/Reader/XLSX/RowIterator.php#L312-L320"
+  },
+  "title_vi": "CVE-2026-160405 — OpenSpout 3",
+  "key": "32588c33267bcb92f9b2b050ce813664f5c02c73"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160406 — pikepdf 10",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160406",
+  "published": "2026-12-26T22:18:38.760",
+  "summary": "pikepdf 10.10.0 before 10.19.0 contains an uncontrolled resource consumption vulnerability in _transcoded_jpeg() that lets attackers bypass the MAX_IMAGE_PIXELS limit in as_pil_image(). Attackers can supply a crafted PDF declaring small /Width and /Height but embedding a much larger DCTDecode JPEG to exhaust memory in applications extracting images.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160406",
+   "cvss": 5.5,
+   "ref": "https://github.com/pikepdf/pikepdf/blob/v10.18.4/src/pikepdf/models/image/_extract.py#L293-L310"
+  },
+  "title_vi": "CVE-2026-160406 — pikepdf 10",
+  "key": "5940fd6d2c3905ee2b2bfc9b8a54345c49adb248"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160407 — EMCP Tools before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160407",
+  "published": "2026-12-26T22:18:38.963",
+  "summary": "EMCP Tools before 3.23.5 and EMCP Lite before 1.0.20 contain an incorrect authorization vulnerability in the create-post and update-post MCP tools that lets Contributors write protected post meta. Attackers can send meta keys with a leading space that bypass reject_protected_meta() but are saved via sanitize_key(), storing script in Elementor data that runs when editors preview drafts.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160407",
+   "cvss": 5.4,
+   "ref": "https://github.com/msrbuilds/elementor-mcp/blob/v3.23.4/includes/abilities/class-content-abilities.php#L340-L352"
+  },
+  "title_vi": "CVE-2026-160407 — EMCP Tools before 3",
+  "key": "571b2f5ea52d91dd5385ef2c552de0de50dcf183"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160408 — Maloja 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160408",
+  "published": "2026-12-26T22:18:39.177",
+  "summary": "Maloja 3.2.5 before 3.2.13 contains a denial of service vulnerability in check_token() in maloja/apis/audioscrobbler_legacy.py that records replay tokens before validating them. Unauthenticated attackers can send handshake requests with garbage tokens for every timestamp in the 180-second window, blocking legitimate Audioscrobbler 1.2 clients with BADAUTH and growing memory.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160408",
+   "cvss": 5.3,
+   "ref": "https://github.com/krateng/maloja/blob/v3.2.12/maloja/apis/audioscrobbler_legacy.py#L105-L121"
+  },
+  "title_vi": "CVE-2026-160408 — Maloja 3",
+  "key": "278b50628b9434e3712b1d5dc5e67099e4e4c0f2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160409 — railroad-diagrams 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160409",
+  "published": "2026-12-26T22:18:39.420",
+  "summary": "railroad-diagrams 4.0.0 before 4.0.1 contains a cross-site scripting vulnerability in SvgElement.toString() that writes Style text into a CDATA-wrapped style element without escaping ]]> or </. Attackers controlling diagram source passed to parseDsl() or parseKdl() can close the style element and inject script into the generated SVG, executing in viewers' browsers.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160409",
+   "cvss": 6.1,
+   "ref": "https://github.com/tabatkins/railroad-diagrams/blob/v4.0.0/js/railroad.js#L242-L245"
+  },
+  "title_vi": "CVE-2026-160409 — railroad-diagrams 4",
+  "key": "5b04d05813704b1a7aac4c61dc15dc3067845312"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160410 — ReportGenerator before 5",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160410",
+  "published": "2026-12-26T22:18:39.643",
+  "summary": "ReportGenerator before 5.6.4 contains a cross-site scripting vulnerability in HtmlRenderer.SummaryClass() and HtmlRenderer.RiskHotspots() that writes class names without HTML encoding. Attackers who supply a coverage file with a crafted class name can inject script that runs when a user opens the generated HtmlSummary report.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160410",
+   "cvss": 6.1,
+   "ref": "https://github.com/danielpalme/ReportGenerator/blob/v5.6.3/src/ReportGenerator.Core/Reporting/Builders/Rendering/HtmlRenderer.cs#L1475"
+  },
+  "title_vi": "CVE-2026-160410 — ReportGenerator before 5",
+  "key": "195b9555670c95a8e57b1b0c928e719d691c1597"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160411 — rumenx/php-sitemap before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160411",
+  "published": "2026-12-26T22:18:39.870",
+  "summary": "rumenx/php-sitemap before 1.2.0 contains an XML injection vulnerability in src/views/sitemapindex.php that outputs sitemap index loc values without escaping. Attackers who influence a URL passed to Sitemap::addSitemap() can inject elements, including XHTML script elements that run in users' browsers, and forge crawler index entries.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160411",
+   "cvss": 5.4,
+   "ref": "https://github.com/RumenDamyanov/php-sitemap/blob/v1.1.1/src/views/sitemapindex.php#L9"
+  },
+  "title_vi": "CVE-2026-160411 — rumenx/php-sitemap before 1",
+  "key": "247c17e96ed5fc1245bcafa54ebb017a8786e51c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160412 — Kan before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160412",
+  "published": "2026-12-26T22:18:40.093",
+  "summary": "Kan before 0.9.0 contains an authorization bypass vulnerability that allows workspace members to hijack other memberships by supplying a memberPublicId in an invite magic-link callbackURL. Attackers can request a magic link for a second controlled account naming the owner's admin membership, which acceptInvite() rebinds without validation, gaining admin rights to remove members and delete the workspace.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160412",
+   "cvss": 8.3,
+   "ref": "https://github.com/kanbn/kan/blob/v0.8.0/packages/auth/src/hooks.ts#L147-L165"
+  },
+  "title_vi": "CVE-2026-160412 — Kan before 0",
+  "key": "39fa634bf2b479b5aae1e53e2c4db9acc5ecb481"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160413 — Spug 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160413",
+  "published": "2026-12-26T22:18:40.313",
+  "summary": "Spug 4.0.0 through 4.1.2 contains a path traversal vulnerability in handle_data_upload() that allows authenticated users to write files outside TRANSFER_DIR. Attackers holding only the pipeline.pipeline.do permission can supply traversal sequences in the token and id fields of POST /api/pipeline/upload/ to create or overwrite files as root.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160413",
+   "cvss": 8.1,
+   "ref": "https://github.com/openspug/spug/blob/v4.1.2/spug_api/apps/pipeline/views.py#L226-L239"
+  },
+  "title_vi": "CVE-2026-160413 — Spug 4",
+  "key": "54ac3fddbd7bff99b87487f2827cb145a3ff2d5a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160414 — OpenSign through 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+  "published": "2026-12-26T22:18:40.553",
+  "summary": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160414",
+   "cvss": 9.1,
+   "ref": "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/ContactBookAftersave.js#L28-L33"
+  },
+  "title_vi": "CVE-2026-160414 — OpenSign through 3",
+  "key": "c970455d0b78153edb130952a8f48e4ab49069d6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160415 — Volumio before 4",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+  "published": "2026-12-26T22:18:40.837",
+  "summary": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.",
+  "categories": [
+   "ai",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160415",
+   "cvss": 9.8,
+   "ref": "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/index.js#L1090-L1102"
+  },
+  "title_vi": "CVE-2026-160415 — Volumio before 4",
+  "key": "d3e3d69be0c2efd859c5105d30d96adb5db63744"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160416 — Bazarr 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160416",
+  "published": "2026-12-26T22:18:41.133",
+  "summary": "Bazarr 1.3.1 before 1.6.3-beta.11 contains a path traversal vulnerability in backup_download() that allows unauthenticated attackers to read files outside the backup folder. Attackers can request /system/backup/download/ with traversal sequences into a sibling directory sharing the backup folder name prefix, bypassing the startswith check to read process-readable files.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160416",
+   "cvss": 3.7,
+   "ref": "https://github.com/morpheus65535/bazarr/blob/v1.6.3-beta.10/bazarr/app/ui.py#L211-L218"
+  },
+  "title_vi": "CVE-2026-160416 — Bazarr 1",
+  "key": "2087b70a20fa9e2de369a8d2d9336aef4b12c69a"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160417 — xmlseclibs before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160417",
+  "published": "2026-12-26T22:18:41.457",
+  "summary": "xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160417",
+   "cvss": 7.4,
+   "ref": "https://github.com/robrichards/xmlseclibs/blob/3.2.0/src/XMLSecurityKey.php#L447-L475"
+  },
+  "title_vi": "CVE-2026-160417 — xmlseclibs before 3",
+  "key": "8865c364d9ad601c9d2e6a0bb1928fb710c44485"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160418 — AIOStreams 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160418",
+  "published": "2026-12-26T22:18:41.853",
+  "summary": "AIOStreams 2.37.0 before 2.38.0 contains an incorrect authorization vulnerability in join() in packages/server/src/party/relay.ts that skips the watch party join lock without verifying resume ticket signatures. Attackers holding a party invite can send a resume message with a forged ticket to enter locked parties, read chat, post messages, and send playback commands.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160418",
+   "cvss": 5.4,
+   "ref": "https://github.com/Viren070/AIOStreams/blob/v2.37.0/packages/server/src/party/relay.ts#L680-L687"
+  },
+  "title_vi": "CVE-2026-160418 — AIOStreams 2",
+  "key": "764d28afac1282fadd4e43ce276b5ad5bb6c43d9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160419 — AIOStreams 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160419",
+  "published": "2026-12-26T22:18:42.083",
+  "summary": "AIOStreams 2.34.0 before 2.39.0 contains an improper authentication vulnerability in the DELETE /api/v1/user/sessions route that accepts any non-empty Basic password. Unauthenticated attackers knowing a configuration UUID or alias from its install URL can repeatedly delete all remembered sessions, signing the owner out everywhere.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160419",
+   "cvss": 5.3,
+   "ref": "https://github.com/Viren070/AIOStreams/blob/v2.38.1/packages/server/src/routes/api/user.ts#L429-L460"
+  },
+  "title_vi": "CVE-2026-160419 — AIOStreams 2",
+  "key": "bb8e9a9d4f74530d93a33a481a5df312aa9d95ea"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160420 — SoapyRemote before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160420",
+  "published": "2026-12-26T22:18:42.317",
+  "summary": "SoapyRemote before 0.5.5 contains an integer underflow vulnerability in the SoapyStreamEndpoint constructor that allows unauthenticated remote attackers to corrupt memory by supplying an unchecked remote:mtu value. Attackers can send a setupStream request with a small MTU so buffer size calculations wrap, causing heap-based buffer overflows or out-of-bounds reads that crash SoapySDRServer.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160420",
+   "cvss": 7.5,
+   "ref": "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/common/SoapyStreamEndpoint.cpp#L33-L46"
+  },
+  "title_vi": "CVE-2026-160420 — SoapyRemote before 0",
+  "key": "6ef13da64be7894f7c7d4754139bff975dc6a2db"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160421 — SoapyRemote before 0",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160421",
+  "published": "2026-12-26T22:18:42.570",
+  "summary": "SoapyRemote before 0.5.5 contains a divide by zero vulnerability in the SoapyStreamEndpoint constructor that allows unauthenticated remote attackers to crash the server via empty channel lists. Attackers can send a setupStream request with an empty channel list to SoapySDRServer, causing division by numChans to raise SIGFPE and terminate the server.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160421",
+   "cvss": 7.5,
+   "ref": "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/common/SoapyStreamEndpoint.cpp#L33-L46"
+  },
+  "title_vi": "CVE-2026-160421 — SoapyRemote before 0",
+  "key": "82d090623bb37ad403fd03c9d58ed351c2ef8d39"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120363 — Email::MIME versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120363",
+  "published": "2026-12-26T23:17:58.073",
+  "summary": "Email::MIME versions from 1.943 before 1.955 for Perl return extra addresses from header_str for an encoded display name that contains \"=?\".\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nFor an address header, header_str decodes the display names and formats the addresses again with Email::Address::XS. Versions of that module before 1.06 do not quote a name that contains \"=?\", so a decoded name such as \"=? <admin@example.com>, x\" becomes part of the address list.\n\nAn attacker who sends a message can add a recipient to a reply or forwarded message that an application addresses with t",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120363",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/2de785d615ecefdeacd4f98eafddc2f8b59d6b30.patch"
+  },
+  "title_vi": "CVE-2026-120363 — Email::MIME versions from 1",
+  "key": "a7a9cf52753b5de4c238d06d9f68717c5f632386"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120603 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120603",
+  "published": "2026-12-26T23:17:59.200",
+  "summary": "Email::MIME versions before 1.955 for Perl collapse whitespace in folded Content-Type and Content-Disposition headers, hiding message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nWhen a header value continues on a new line, the line break and the whitespace after it are replaced with one space. Only the line break should be removed, so a quoted boundary folded at several spaces is read differently by other mail software.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see an attachment that the recipient's mail software shows.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120603",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/4d10b2a805ea238c1a01b7008de3230cb0294299.patch"
+  },
+  "title_vi": "CVE-2026-120603 — Email::MIME versions before 1",
+  "key": "3a126558d046441705a72f934c030071e99e2cb8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120604 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120604",
+  "published": "2026-12-26T23:17:59.310",
+  "summary": "Email::MIME versions before 1.955 for Perl do not return the content of message parts without headers, hiding it from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nA part that has no headers begins with a blank line. That line is removed before the part is parsed, so its content is taken for a header and the body is empty. as_string still returns the original text of the message.\n\nAn attacker can send a message with text that a filter using walk_parts does not see and that is still passed on to the recipient.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120604",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/d9908a71c142779d2f616e830f42b485579c31ba.patch"
+  },
+  "title_vi": "CVE-2026-120604 — Email::MIME versions before 1",
+  "key": "23ac9bbc703976a4a9128d21b1543b6e8b467284"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120605 — Email::MIME versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120605",
+  "published": "2026-12-26T23:17:59.413",
+  "summary": "Email::MIME versions from 1.943 before 1.955 for Perl report malformed addresses as valid when the display name is encoded.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nEmail::Address::XS marks an address that it could not parse cleanly as invalid. When Email::MIME decodes the display name or comment of the address and stores the result, the mark is cleared.\n\nAn attacker can encode the display name in a malformed From header, such as one with two addresses, to pass an application's is_valid check.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120605",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/5afbff303230909351fab13de02867d2c6f27f97.patch"
+  },
+  "title_vi": "CVE-2026-120605 — Email::MIME versions from 1",
+  "key": "94f11039479673ed1c819c558646faa646e72ef5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120606 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120606",
+  "published": "2026-12-26T23:17:59.527",
+  "summary": "Email::MIME versions before 1.955 for Perl allow CPU exhaustion via long runs of whitespace in header values.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nValues passed to header_str_set, or to create as header_str, are checked for trailing whitespace with a pattern that is tried again from every position in a run of whitespace, in time quadratic in the length of the run.\n\nAn attacker who controls a header value, such as the subject of a message an application sends or forwards, can keep the process busy for seconds with tens of kilobytes of spaces.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120606",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/ea943fb1e8308a0e8945a115afd6d0b207526bea.patch"
+  },
+  "title_vi": "CVE-2026-120606 — Email::MIME versions before 1",
+  "key": "e012f8f3ed9da771a1ed08681ff230344bd6035d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120607 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120607",
+  "published": "2026-12-26T23:17:59.670",
+  "summary": "Email::MIME versions before 1.955 for Perl return a file name invented for an earlier message part from the filename method.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nNames invented by filename(1) are cached under the memory address of the part and never removed. A later part allocated at the same address gets the cached name, even if its own headers give a different one.\n\nAn attacker can send messages to a long-running filter so that an attachment is reported with a harmless name instead of its own, for example with the extension .txt instead of .exe.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120607",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/ff1b4c25e3fbb9f2c264e24123879c76d17e00f5.patch"
+  },
+  "title_vi": "CVE-2026-120607 — Email::MIME versions before 1",
+  "key": "51262cafe75e05d9258889bc396465cfba9f7c85"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120608 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120608",
+  "published": "2026-12-26T23:17:59.803",
+  "summary": "Email::MIME versions before 1.955 for Perl decode RFC 2047 encoded words in Content-Type and Content-Transfer-Encoding headers, allowing hidden content to pass filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nEncoded words are not allowed in these headers. A message is split with the boundary as written, but when a part is modified the message is rebuilt with the decoded boundary, and text that was not a delimiter before can become one. An encoded transfer encoding is also applied to the body, which other mail software does not do.\n\nAn attacker can send a message that contains",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120608",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/df47f063297ca2def15a3a8bc38abe8d3696cbc1.patch"
+  },
+  "title_vi": "CVE-2026-120608 — Email::MIME versions before 1",
+  "key": "ba43941f97060665ff94ba27e8623a982c524693"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120609 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120609",
+  "published": "2026-12-26T23:17:59.910",
+  "summary": "Email::MIME versions before 1.955 for Perl accept any whitespace after a multipart boundary, hiding the content of message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nOnly spaces and tabs may follow the boundary on a delimiter line. Email::MIME also accepts characters such as form feed and vertical tab, and splits a part at a line that other mail software treats as content.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see the content of an attachment that the recipient's mail software shows.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120609",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/d9908a71c142779d2f616e830f42b485579c31ba.patch"
+  },
+  "title_vi": "CVE-2026-120609 — Email::MIME versions before 1",
+  "key": "ac40b844fbabb8c5edad3154ef22addf52d3b665"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120610 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120610",
+  "published": "2026-12-26T23:18:00.020",
+  "summary": "Email::MIME versions before 1.955 for Perl allow memory exhaustion via large message parts in nested multipart messages.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nWhile a multipart message is parsed, several copies of the text of each part are kept at every level of nesting. The memory used grows with the size of the message multiplied by the nesting depth.\n\nAn attacker can make an application that parses a message use more than 50 times the size of the message in memory.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120610",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/23ee06f640b0bf99a40805d56e57ed24451ad646.patch"
+  },
+  "title_vi": "CVE-2026-120610 — Email::MIME versions before 1",
+  "key": "8e24cab95c3b1be7a01bb8d6ab745a29dbf19277"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120614 — Email::MIME::ContentType versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120614",
+  "published": "2026-12-26T23:18:00.133",
+  "summary": "Email::MIME::ContentType versions from 1.023 before 1.029 for Perl allow CPU exhaustion via long parameter values when building headers.\n\nEmail::MIME::ContentType parses and builds MIME Content-Type and Content-Disposition headers.\n\nValues are checked for characters that need quoting with a pattern that has nested repetition. For a long value with such a character at the end, the check takes time quadratic in its length.\n\nAn attacker who controls the name of a file that an application attaches to a message can keep the process busy for seconds with a name of tens of kilobytes.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120614",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME-ContentType/commit/268db68186840f9407677e2e50e0a41aed1a57c8.patch"
+  },
+  "title_vi": "CVE-2026-120614 — Email::MIME::ContentType versions from 1",
+  "key": "dfba33318f8b2ad2ab9df60fde658770d0679ac0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120615 — Email::MIME versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120615",
+  "published": "2026-12-26T23:18:00.247",
+  "summary": "Email::MIME versions before 1.955 for Perl do not recognise multipart delimiters after a bare carriage return, hiding message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nA bare carriage return is accepted as a line ending in headers, but a multipart delimiter is only found after a line feed. Other mail software may split a message at a delimiter that follows a bare carriage return.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see an attachment that the recipient's mail software may show.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120615",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/d9908a71c142779d2f616e830f42b485579c31ba.patch"
+  },
+  "title_vi": "CVE-2026-120615 — Email::MIME versions before 1",
+  "key": "7af82fe71ebcae65e225b94aa6d8ee49eeff47ec"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120616 — Email::MIME versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120616",
+  "published": "2026-12-26T23:18:00.353",
+  "summary": "Email::MIME versions from 1.954 before 1.955 for Perl do not apply the MAX_PARTS limit to the whole message, allowing memory exhaustion via nested multipart messages.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nThe number of parts is counted separately for each branch of nested parts, so a message with several parts at every level can have far more parts in total than the limit allows. This is an incomplete fix for CVE-2024-4140.\n\nAn attacker can exhaust the memory and CPU time of an application with a message of about 1 MB.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120616",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME/commit/b001a7a50fd73f692f572c93449a5f5dfa49f642.patch"
+  },
+  "title_vi": "CVE-2026-120616 — Email::MIME versions from 1",
+  "key": "540bb6746be483e8013c68e6a49b4d573e139abd"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-120617 — Email::MIME::ContentType versions before 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120617",
+  "published": "2026-12-26T23:18:00.470",
+  "summary": "Email::MIME::ContentType versions before 1.029 for Perl allow CPU exhaustion via headers with many parameters.\n\nEmail::MIME::ContentType parses and builds MIME Content-Type and Content-Disposition headers. Email::MIME uses it to parse every part of a message.\n\nEach parameter is removed from the front of the header value after it has been parsed, and the rest of the value is copied. The time taken is quadratic in the number of parameters.\n\nAn attacker can keep an application that parses a message busy for seconds with a message of less than 1 MB.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-120617",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/Email-MIME-ContentType/commit/eb1b132cf2663f5648866cad9c82c816ece1bef5.patch"
+  },
+  "title_vi": "CVE-2026-120617 — Email::MIME::ContentType versions before 1",
+  "key": "670ed396d52f1ecafb3e2feabca3281db1abe525"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-133554 — Incorrect Authorization vulnerability in Ash",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133554",
+  "published": "2026-12-26T23:18:00.593",
+  "summary": "Incorrect Authorization vulnerability in Ash.Policy.FilterCheck in ash-project ash allows an attacker who reaches an action without an actor to read, update and destroy records that a forbid_if or authorize_unless policy forbids.\n\nAsh.Policy.FilterCheck.__using__/1 (lib/ash/policy/filter_check.ex) generates a strict_check/3 clause for a nil actor that returns {:ok, false} whenever the check's expression references ^actor. Under authorize_if that result refuses, as intended. Under forbid_if a false check does not forbid, and under authorize_unless it authorizes. A policy such as forbid_if expr(",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-133554",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-133554.html"
+  },
+  "title_vi": "CVE-2026-133554 — Incorrect Authorization vulnerability in Ash",
+  "key": "4d9785286c0b4c11a87f2e1f761dae0bf402fa79"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-140865 — Incorrect Authorization vulnerability in the bulk create, update and destroy actions in ash-project ash allows an actor who receives the records a bul",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140865",
+  "published": "2026-12-26T23:18:00.950",
+  "summary": "Incorrect Authorization vulnerability in the bulk create, update and destroy actions in ash-project ash allows an actor who receives the records a bulk action wrote to read public?: false attributes that field policies hide from them.\n\nAfter a bulk write, Ash loaded the returned records with the select, or the public attributes, plus the attributes selected by default, and field policies only checked those. A data layer can return other attributes, such as a private attribute with select_by_default?: false: data layers without the :action_select capability return every attribute, and others re",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-140865",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-140865.html"
+  },
+  "title_vi": "CVE-2026-140865 — Incorrect Authorization vulnerability in the bulk create, update and destroy actions in ash-project ash allows an actor who receives the records a bul",
+  "key": "32f24ae56c1ae207e0292db0fefd0362749d9517"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-147603 — Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Ash",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147603",
+  "published": "2026-12-26T23:18:01.167",
+  "summary": "Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Ash.Actions.Read in ash-project ash allows an actor who may read records, but not a field that a field policy protects, to read the values of that field via keyset pagination cursors.\n\nWhen a keyset-paginated read sorts by a protected attribute, Ash.Actions.Read builds each record's keyset with Ash.Page.Keyset.data_with_keyset/3 before it applies field policies. The cursor in __metadata__.keyset holds the real value, while the record shows %Ash.ForbiddenField{}. Sorts set by the action, a preparation or Ash.Q",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-147603",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-147603.html"
+  },
+  "title_vi": "CVE-2026-147603 — Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Ash",
+  "key": "2a00f345df0da3c64955facaf63e4144304e3ca5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-147785 — Incorrect Authorization vulnerability in Ash",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147785",
+  "published": "2026-12-26T23:18:01.453",
+  "summary": "Incorrect Authorization vulnerability in Ash.Filter in ash-project ash allows an attacker who can pass a filter to Ash.Query.filter_input/2 to read attributes declared with public?: false inside an embedded resource via the at_path option of a filter predicate.\n\nAsh.Filter.parse_input/2 accepts only public attributes, and it checks the attribute that a predicate names. parse_predicates/3 in lib/ash/filter/filter.ex takes the at_path list from the input and wraps that attribute in a get_path call. It does not check that the keys in the path are public attributes of the embedded resource. A pred",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-147785",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-147785.html"
+  },
+  "title_vi": "CVE-2026-147785 — Incorrect Authorization vulnerability in Ash",
+  "key": "d230d8e6fc59fa5a7b45e9bdb669cfcf76c57836"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-154051 — Incorrect Authorization vulnerability in ash-project ash_json_api lets an API client filter the records of related and relationship routes on data hid",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154051",
+  "published": "2026-12-26T23:18:01.737",
+  "summary": "Incorrect Authorization vulnerability in ash-project ash_json_api lets an API client filter the records of related and relationship routes on data hidden from them, and learn its value from which records come back.\n\nAshJsonApi.Controllers.Helpers.fetch_related/2 applied the request's filter parameter with Ash.Query.filter/2, which treats a filter as trusted code, instead of Ash.Query.filter_input/3. The filter could therefore reference attributes with public?: false, attributes forbidden by field policies (which input filters replace with nil), and relationships to records hidden by read polic",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-154051",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-154051.html"
+  },
+  "title_vi": "CVE-2026-154051 — Incorrect Authorization vulnerability in ash-project ash_json_api lets an API client filter the records of related and relationship routes on data hid",
+  "key": "6c7563b90e494e1bf66b927f506d6ea5659093dc"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-154312 — Incorrect Authorization vulnerability in Ash",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154312",
+  "published": "2026-12-26T23:18:01.930",
+  "summary": "Incorrect Authorization vulnerability in Ash.Type.Struct in ash-project ash allows an actor who runs a generic action, calculation or load that returns resource records to read private fields of those records that field policies hide from them.\n\nWhen records are returned through the :struct type with instance_of, Ash.Type.Struct.load/4 applies field policies to the fields already populated on them. It limited those fields to public ones, so on resources whose field policies cover private fields with private_fields :hide or :include, populated private fields came back to the actor in plaintext,",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-154312",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-154312.html"
+  },
+  "title_vi": "CVE-2026-154312 — Incorrect Authorization vulnerability in Ash",
+  "key": "ab5abc1c98d6efbb778481e1e732f7f57d037ed1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-155842 — Incorrect Authorization vulnerability in Ash",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155842",
+  "published": "2026-12-26T23:18:02.113",
+  "summary": "Incorrect Authorization vulnerability in Ash.Actions.Update.UpdateMany in ash-project ash allows an actor who may update records to read fields of those records that field policies hide from them.\n\nThe atomic strategies of Ash.update_many/4 and Ash.update_many!/4 (:atomic and the default :atomic_batches) returned the rows the data layer wrote without loading them through Ash. Loading is the step where field policies replace hidden fields with %Ash.ForbiddenField{}, so with return_records?: true every protected field came back in plaintext. Policies that decide which rows may be updated still a",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-155842",
+   "cvss": null,
+   "ref": "https://cna.erlef.org/cves/CVE-2026-155842.html"
+  },
+  "title_vi": "CVE-2026-155842 — Incorrect Authorization vulnerability in Ash",
+  "key": "a3b9dcb27afd9dcdedbb774e636392928c88aa7b"
+ },
+ {
   "source": "Tuổi Trẻ Công nghệ",
   "title": "Nghịch lý ngành chip Mỹ: Nvidia gặp khó, Intel nhiều khả năng hưởng lợi chục tỉ USD ở Trung Quốc",
   "link": "https://tuoitre.vn/nghich-ly-nganh-chip-my-nvidia-gap-kho-intel-nhieu-kha-nang-huong-loi-chuc-ti-usd-o-trung-quoc-100261222204723004.htm",
@@ -4334,7 +5413,7 @@
    "cvss": 7.2,
    "ref": "https://cwasecurity.com/research/rustguac-ghsa-w68p-gcpw-5hmm/"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160240 — Rustguac 1",
   "key": "3f1595e636c05cf5512a4980de2c1fcb0465f3ec"
  },
  {
@@ -73383,1086 +74462,5 @@
   },
   "title_vi": "CVE-2026-123636 — Lỗ hổng giải tuần tự hóa dữ liệu không đáng tin cậy trong trình xử lý dữ liệu chuyển giao của OpenRiak riak_kv cho phép kẻ tấn công từ xa làm hỏng một nút thông qua",
   "key": "58f1a5bdfb7b3593d1054cf043e47e478c091f83"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-125713 — Deserialization of Untrusted Data vulnerability in the vector clock handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted ",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125713",
-  "published": "2026-12-22T17:18:40.097",
-  "summary": "Deserialization of Untrusted Data vulnerability in the vector clock handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted encoded vector clock. Riak returns each object's vector clock to the client in encoded form and expects it back unchanged on a later write. riak_object:decode_vclock/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to a vector clock the cluster issued. The PB get, put and delete requests and the HTTP object resource all reach it.\n\nA vector clock that names enough previously unseen atoms fills the atom table",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-125713",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-125713.html"
-  },
-  "title_vi": "CVE-2026-125713 — Lỗ hổng giải tuần tự hóa dữ liệu không đáng tin cậy trong quá trình xử lý đồng hồ vectơ của OpenRiak riak_kv cho phép máy khách từ xa làm hỏng một nút thông qua",
-  "key": "8553e764cee36e6062eb8ccf58e1f0da60c5b6de"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-126704 — Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126704",
-  "published": "2026-12-22T17:18:40.270",
-  "summary": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-126702. Reason: This candidate is a reservation duplicate of CVE-2026-126702. Notes: All CVE users should reference CVE-2026-126702 instead of this candidate. All references and descriptions in this candidate have been removed to prevent accidental usage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-126704",
-   "cvss": null,
-   "ref": ""
-  },
-  "title_vi": "CVE-2026-126704 — Lý do bị từ chối: ** TỪ CHỐI ** KHÔNG SỬ DỤNG MÃ SỐ ỨNG VIÊN NÀY",
-  "key": "1686ebc3bc78b9894ce7c9ec62c427f31a88700d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-127291 — Deserialization of Untrusted Data vulnerability in the secondary index query handling of OpenRiak riak_kv allows a remote client to crash a node via a",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127291",
-  "published": "2026-12-22T17:18:40.487",
-  "summary": "Deserialization of Untrusted Data vulnerability in the secondary index query handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted continuation. A paginated 2i query returns an opaque continuation, which the client sends back to fetch the next page. riak_index:decode_continuation/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to the continuation the node issued. The HTTP index resource, RpbIndexReq and RpbCSBucketReq all reach it.\n\nA continuation that names enough previously unseen atoms fills the atom table and aborts the v",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-127291",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-127291.html"
-  },
-  "title_vi": "CVE-2026-127291 — Lỗ hổng giải tuần tự hóa dữ liệu không đáng tin cậy trong quá trình xử lý truy vấn chỉ mục phụ của OpenRiak riak_kv cho phép máy khách từ xa làm hỏng một nút thông qua",
-  "key": "cbc6b509e5ef330d482707b0e7de35ab385dc770"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-131799 — Tanium addressed an improper input validation vulnerability in Threat Response",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131799",
-  "published": "2026-12-22T17:18:40.900",
-  "summary": "Tanium addressed an improper input validation vulnerability in Threat Response.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-131799",
-   "cvss": 7.7,
-   "ref": "https://security.tanium.com/TAN-2026-200"
-  },
-  "title_vi": "CVE-2026-131799 — Tanium đã khắc phục một lỗ hổng xác thực đầu vào không chính xác trong Threat Response",
-  "key": "a514d524c5a4ff826ee2136013fc3fced1f0a264"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-132202 — Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132202",
-  "published": "2026-12-22T17:18:41.083",
-  "summary": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. This candidate is a reservation duplicate of an unpublished CVE. All references and descriptions in this candidate have been removed to prevent accidental usage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-132202",
-   "cvss": null,
-   "ref": ""
-  },
-  "title_vi": "CVE-2026-132202 — Lý do bị từ chối: ** TỪ CHỐI ** KHÔNG SỬ DỤNG MÃ SỐ ỨNG VIÊN NÀY",
-  "key": "33f9b9f1318c5e9df9383db9f94be24cbbc6d20e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138766 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138766",
-  "published": "2026-12-22T17:18:42.523",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Improper Certificate Validation vulnerability in the iDRAC Service Module. An unauthenticated attacker with adjacent network access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138766",
-   "cvss": 6.8,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138766 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "9127558b11972cb38591b55cd966d3bf452172bd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138767 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138767",
-  "published": "2026-12-22T17:18:42.690",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Out-of-bounds Write vulnerability in the iDRAC Service Module. An unauthenticated attacker with adjacent network access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138767",
-   "cvss": 6.8,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138767 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "a8d8879b41b9a5422f0622213988e611923f49b5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138768 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138768",
-  "published": "2026-12-22T17:18:42.870",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Unchecked Return Value to NULL Pointer Dereference vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138768",
-   "cvss": 5.9,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138768 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "65e0364a3eaa9b3af4a4842e6f178c16580729e1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138769 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138769",
-  "published": "2026-12-22T17:18:43.043",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Out-of-bounds Read vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138769",
-   "cvss": 5.9,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138769 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "ffb5f6c0e64a0b024bdb219669b0983eef84c13e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138770 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138770",
-  "published": "2026-12-22T17:18:43.220",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Improper Input Validation vulnerability in the iDRAC Service Module. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138770",
-   "cvss": 5.9,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138770 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "070e208a8013cac347d26c69e1a98e5604f84622"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138771 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138771",
-  "published": "2026-12-22T17:18:43.393",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains a NULL Pointer Dereference vulnerability in the iDRAC Service Module. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138771",
-   "cvss": 5.9,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138771 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "4605718ec6f360fe7b7cf332c321f7fd90b43aac"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-138772 — Dell iDRAC Service Module (iSM), versions prior to 6",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138772",
-  "published": "2026-12-22T17:18:43.577",
-  "summary": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Uncontrolled Recursion vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-138772",
-   "cvss": 5.9,
-   "ref": "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-  },
-  "title_vi": "CVE-2026-138772 — Dell iDRAC Service Module (iSM), các phiên bản trước phiên bản 6",
-  "key": "4614d3ef9f816efcaebe8efdc8e6089bb847392e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140064 — Tanium addressed an improper input validation vulnerability in Engage",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140064",
-  "published": "2026-12-22T17:18:44.730",
-  "summary": "Tanium addressed an improper input validation vulnerability in Engage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140064",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-198"
-  },
-  "title_vi": "CVE-2026-140064 — Tanium đã khắc phục một lỗ hổng xác thực đầu vào không chính xác trong Engage",
-  "key": "5934f8ee1eaa2eea0c14b30cee68cb60be11c41c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140082 — Tanium addressed an incorrect default permissions vulnerability in Engage",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140082",
-  "published": "2026-12-22T17:18:44.910",
-  "summary": "Tanium addressed an incorrect default permissions vulnerability in Engage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140082",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-159"
-  },
-  "title_vi": "CVE-2026-140082 — Tanium đã khắc phục lỗ hổng quyền mặc định không chính xác trong Engage",
-  "key": "6799677c9d8a6af140153f37dd35d928a73683e5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140087 — Tanium addressed an improper input validation vulnerability in multiple client extensions",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140087",
-  "published": "2026-12-22T17:18:45.110",
-  "summary": "Tanium addressed an improper input validation vulnerability in multiple client extensions.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140087",
-   "cvss": 3.4,
-   "ref": "https://security.tanium.com/TAN-2026-173"
-  },
-  "title_vi": "CVE-2026-140087 — Tanium đã khắc phục lỗ hổng xác thực đầu vào không chính xác trong nhiều tiện ích mở rộng của máy khách",
-  "key": "5307fea1f33a4d16af75382e09842f10d19c0c60"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140259 — Tanium addressed an improper input validation vulnerability in Automate",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140259",
-  "published": "2026-12-22T17:18:45.297",
-  "summary": "Tanium addressed an improper input validation vulnerability in Automate.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140259",
-   "cvss": 8.8,
-   "ref": "https://security.tanium.com/TAN-2026-228"
-  },
-  "title_vi": "CVE-2026-140259 — Tanium đã khắc phục một lỗ hổng xác thực đầu vào không chính xác trong Automate",
-  "key": "9c62a8678a036a3a2358565e495205b581e62f54"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140276 — Tanium addressed a denial of service vulnerability in Provision",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140276",
-  "published": "2026-12-22T17:18:45.473",
-  "summary": "Tanium addressed a denial of service vulnerability in Provision.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140276",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-202"
-  },
-  "title_vi": "CVE-2026-140276 — Tanium đã khắc phục một lỗ hổng từ chối dịch vụ trong Provision",
-  "key": "5a31b155ccfede94c92f71b3ff2ec371247a065b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140284 — Tanium addressed a path traversal vulnerability in Provision",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140284",
-  "published": "2026-12-22T17:18:45.643",
-  "summary": "Tanium addressed a path traversal vulnerability in Provision.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140284",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-181"
-  },
-  "title_vi": "",
-  "key": "3d517860e0c04f0e20175f29f08d1aea9ccf70a1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-140307 — Tanium addressed an improper access controls vulnerability in Patch",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140307",
-  "published": "2026-12-22T17:18:45.820",
-  "summary": "Tanium addressed an improper access controls vulnerability in Patch.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-140307",
-   "cvss": 8.1,
-   "ref": "https://security.tanium.com/TAN-2026-197"
-  },
-  "title_vi": "",
-  "key": "4ff841c724f2d19d305d447954ae0e7db42c58d4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143893 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143893",
-  "published": "2026-12-22T17:18:46.150",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains a Missing Authentication for Critical Functionality vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143893",
-   "cvss": 5.3,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "d1ffa70f1486572348acac56b934ab16b3b6b0ec"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143894 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143894",
-  "published": "2026-12-22T17:18:46.313",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Exposure of Sensitive Information to an Unauthorized Actor vulnerability. A low privileged attacker with remote access could potentially exploit this vulnerability, leading to Information exposure.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143894",
-   "cvss": 6.5,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "fef349b96f17d48ba96f31b097c4a8933229d231"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143895 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143895",
-  "published": "2026-12-22T17:18:46.490",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143895",
-   "cvss": 4.8,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "c336c7364e6180599d3812a9575799986646b98a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143896 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143896",
-  "published": "2026-12-22T17:18:46.663",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Elevation of privileges.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143896",
-   "cvss": 7.4,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "c7cba2f5d1f64e3ce75e917599fee45cbdfd63b6"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143897 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143897",
-  "published": "2026-12-22T17:18:46.833",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information exposure.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143897",
-   "cvss": 7.4,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "10bd4b172db2b8346c38de1bf34f94f2d2956d35"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-143898 — Dell Secure Connect Gateway (SCG) 5",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143898",
-  "published": "2026-12-22T17:18:47.010",
-  "summary": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-143898",
-   "cvss": 4.8,
-   "ref": "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
-  },
-  "title_vi": "",
-  "key": "364cc9882fb65f499361c77deab99f2f0ba34bd8"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-144197 — Deserialization of Untrusted Data vulnerability in the HTTP object resource of OpenRiak riak_kv allows a remote client to crash a node via a crafted o",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144197",
-  "published": "2026-12-22T17:18:47.473",
-  "summary": "Deserialization of Untrusted Data vulnerability in the HTTP object resource of OpenRiak riak_kv allows a remote client to crash a node via a crafted object value. A PUT or POST to the object API stores the request body unchanged for every content type except application/x-erlang-binary. For that content type, riak_kv_wm_utils:accept_value/2 decodes the body with binary_to_term/1 without the safe option.\n\nA body that names enough previously unseen atoms fills the atom table and aborts the virtual machine. riak_kv_wm_object:accept_doc_body/2 reaches the decode after is_authorized/2 and forbidden",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-144197",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-144197.html"
-  },
-  "title_vi": "",
-  "key": "8866c12df7f5f61b24b491a55a4733a0b03bbffe"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-144297 — CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') in Progress Sitefinity versions 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144297",
-  "published": "2026-12-22T17:18:47.650",
-  "summary": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') in Progress Sitefinity versions 4.0 and later prior to 14.4, 14.4.x through 14.4.8154, 15.0.x through 15.0.8236, 15.1.x through 15.1.8337, 15.2.x through 15.2.8444, 15.3.x through 15.3.8533, and 15.4.x through 15.4.8643 allows a remote authenticated attacker with low privileges to execute arbitrary code on the server, resulting in full compromise of confidentiality, integrity, and availability of affected installations.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-144297",
-   "cvss": 8.8,
-   "ref": "https://community.progress.com/s/article/Sitefinity-Critical-Security-Advisory-for-Addressing-Security-Vulnerabilities-December-2026"
-  },
-  "title_vi": "",
-  "key": "0a12ee92a9b22590ee0dc074de7b569776fa09ba"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-144298 — CWE-749: Exposed Dangerous Method or Function in Progress Sitefinity versions 4",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144298",
-  "published": "2026-12-22T17:18:47.820",
-  "summary": "CWE-749: Exposed Dangerous Method or Function in Progress Sitefinity versions 4.0 and later prior to 14.4, 14.4.x through 14.4.8154, 15.0.x through 15.0.8236, 15.1.x through 15.1.8337, 15.2.x through 15.2.8444, 15.3.x through 15.3.8533, and 15.4.x through 15.4.8643 allows a remote unauthenticated attacker to invoke functionality that is not intended to be exposed, resulting in a limited impact on availability.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-144298",
-   "cvss": 5.3,
-   "ref": "https://community.progress.com/s/article/Sitefinity-Critical-Security-Advisory-for-Addressing-Security-Vulnerabilities-December-2026"
-  },
-  "title_vi": "",
-  "key": "88aa024362713d91489652997f994efd7616094b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152221 — Incorrect Authorization vulnerability in sevenseacat cinder allows a user of a Cinder collection to learn the values of fields hidden from them by Ash",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152221",
-  "published": "2026-12-22T17:18:49.170",
-  "summary": "Incorrect Authorization vulnerability in sevenseacat cinder allows a user of a Cinder collection to learn the values of fields hidden from them by Ash field policies, and of related records hidden by read policies, via filter, search and sort input.\n\nCinder.QueryBuilder and Cinder.Filter.Helpers build the filter, search and sort of a collection with Ash.Query.filter/2 and Ash.Query.sort/2 from plain field references that are not marked as user input. Ash applies field policies and the read policies of related resources to a filter or sort only for input references, as Ash.Query.filter_input/2 ",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152221",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-152221.html"
-  },
-  "title_vi": "",
-  "key": "a63ee25b10acb966be3a92f6a7c9c9174f7a33c4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-152827 — Sonatype Nexus Repository 3 contains a missing authorization vulnerability in its content selector feature",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152827",
-  "published": "2026-12-22T17:18:49.923",
-  "summary": "Sonatype Nexus Repository 3 contains a missing authorization vulnerability in its content selector feature. An authenticated user (an account that has supplied valid credentials) with content selector permissions could view limited information about content in repositories they are not permitted to access. File contents are not exposed. The anonymous user is only affected if an administrator has granted it these permissions.",
-  "categories": [
-   "breach",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-152827",
-   "cvss": null,
-   "ref": "https://help.sonatype.com/en/sonatype-nexus-repository-3-95-0-release-notes.html"
-  },
-  "title_vi": "",
-  "key": "b700dd64cf24460f847641d94ce99cda3e878434"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154204 — Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154204",
-  "published": "2026-12-22T17:18:50.190",
-  "summary": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-154204). Reason: This candidate is a reservation duplicate of CVE-2026-154204) Notes: All CVE users should reference CVE-2026-154204 instead of this candidate. All references and descriptions in this candidate have been removed to prevent accidental usage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154204",
-   "cvss": null,
-   "ref": ""
-  },
-  "title_vi": "",
-  "key": "11f4af7ebeb29469e9fd3e304b7a4cb438df9896"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154327 — Out-of-bounds read vulnerability caused by improper handling of the field length of MQTT packets exists in Cente MQTTc, which may lead to processing a",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154327",
-  "published": "2026-12-22T17:18:50.253",
-  "summary": "Out-of-bounds read vulnerability caused by improper handling of the field length of MQTT packets exists in Cente MQTTc, which may lead to processing a specially crafted packet to cause the affected product crashed.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154327",
-   "cvss": 5.3,
-   "ref": "https://jvn.jp/en/vu/JVNVU99894117/"
-  },
-  "title_vi": "",
-  "key": "dabfa1e75aa247d9559dbdab28dc6323f797b6dd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154481 — Tanium addressed an improper access controls vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154481",
-  "published": "2026-12-22T17:18:50.450",
-  "summary": "Tanium addressed an improper access controls vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154481",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-196"
-  },
-  "title_vi": "",
-  "key": "363d0721d7e957b754d097d9fe133ffd65a966b8"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154487 — Tanium addressed an improper access controls vulnerability in Deploy",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154487",
-  "published": "2026-12-22T17:18:50.627",
-  "summary": "Tanium addressed an improper access controls vulnerability in Deploy.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154487",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-189"
-  },
-  "title_vi": "",
-  "key": "681d9efd61b7f3f093d472b0460a34a8d0635abe"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154613 — Tanium addressed an improper link resolution before file access vulnerability in the Tanium Default Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154613",
-  "published": "2026-12-22T17:18:50.803",
-  "summary": "Tanium addressed an improper link resolution before file access vulnerability in the Tanium Default Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154613",
-   "cvss": 5.0,
-   "ref": "https://security.tanium.com/TAN-2026-209"
-  },
-  "title_vi": "",
-  "key": "dcfd0b37b5a0bd3ffeb79d90692574dcec8d259a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154628 — Tanium addressed an improper input validation vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154628",
-  "published": "2026-12-22T17:18:50.980",
-  "summary": "Tanium addressed an improper input validation vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154628",
-   "cvss": 2.8,
-   "ref": "https://security.tanium.com/TAN-2026-220"
-  },
-  "title_vi": "",
-  "key": "fe6347543a9abaa573188d47c86d87e2546928bc"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154631 — Tanium addressed an information disclosure vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154631",
-  "published": "2026-12-22T17:18:51.163",
-  "summary": "Tanium addressed an information disclosure vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154631",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-174"
-  },
-  "title_vi": "",
-  "key": "4647d580991c17b4137e075b548145ee3fb22720"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154638 — Tanium addressed an improper input validation vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154638",
-  "published": "2026-12-22T17:18:51.347",
-  "summary": "Tanium addressed an improper input validation vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154638",
-   "cvss": 2.8,
-   "ref": "https://security.tanium.com/TAN-2026-166"
-  },
-  "title_vi": "",
-  "key": "98af29c6e1d772cab9ced62db2badc8715b101fb"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154640 — Tanium addressed an improper input validation vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154640",
-  "published": "2026-12-22T17:18:51.517",
-  "summary": "Tanium addressed an improper input validation vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154640",
-   "cvss": 2.8,
-   "ref": "https://security.tanium.com/TAN-2026-176"
-  },
-  "title_vi": "",
-  "key": "6d946d9b82826c89e83ed2a76ac6d75bf53413c4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154677 — Tanium addressed an improper link resolution before file access vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154677",
-  "published": "2026-12-22T17:18:51.703",
-  "summary": "Tanium addressed an improper link resolution before file access vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154677",
-   "cvss": 5.6,
-   "ref": "https://security.tanium.com/TAN-2026-156"
-  },
-  "title_vi": "",
-  "key": "7bcc317fdc64cb3529e1f18c86a63dc8f440a6d5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154679 — Tanium addressed an information disclosure vulnerability in Emerging Issues Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154679",
-  "published": "2026-12-22T17:18:51.887",
-  "summary": "Tanium addressed an information disclosure vulnerability in Emerging Issues Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154679",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-203"
-  },
-  "title_vi": "",
-  "key": "0c5cdccc12365dba8a35d3435c81e31839ea3a10"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154681 — Tanium addressed a denial of service vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154681",
-  "published": "2026-12-22T17:18:52.057",
-  "summary": "Tanium addressed a denial of service vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154681",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-177"
-  },
-  "title_vi": "",
-  "key": "3cab05086c1757fe2b6ccb1c08f74454eb90e93e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154688 — Tanium addressed an improper input validation vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154688",
-  "published": "2026-12-22T17:18:52.237",
-  "summary": "Tanium addressed an improper input validation vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154688",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-190"
-  },
-  "title_vi": "",
-  "key": "efca5c99a76b31bcaf3bfa8dad760ec814b83d54"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154689 — Tanium addressed a denial of service vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154689",
-  "published": "2026-12-22T17:18:52.410",
-  "summary": "Tanium addressed a denial of service vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154689",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-207"
-  },
-  "title_vi": "",
-  "key": "10956ddd0d2889d3b13ff2f06f1bc070ba4cbf41"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154718 — Tanium addressed an information disclosure vulnerability in Driver",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154718",
-  "published": "2026-12-22T17:18:52.583",
-  "summary": "Tanium addressed an information disclosure vulnerability in Driver.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154718",
-   "cvss": 5.5,
-   "ref": "https://security.tanium.com/TAN-2026-193"
-  },
-  "title_vi": "",
-  "key": "d788a7b2b6133ad0d6c5c39fdf31182cc5321802"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154771 — Tanium addressed an improper input validation vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154771",
-  "published": "2026-12-22T17:18:52.773",
-  "summary": "Tanium addressed an improper input validation vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154771",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-164"
-  },
-  "title_vi": "",
-  "key": "a1e31f5fe46136a8d1abc2be9d03b7e33510023f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154772 — Tanium addressed an improper input validation vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154772",
-  "published": "2026-12-22T17:18:52.947",
-  "summary": "Tanium addressed an improper input validation vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154772",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-191"
-  },
-  "title_vi": "",
-  "key": "7e0269542951c9526f20ccce4b2b1ab8b41e0fa0"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154773 — Tanium addressed an improper link resolution before file access vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154773",
-  "published": "2026-12-22T17:18:53.123",
-  "summary": "Tanium addressed an improper link resolution before file access vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154773",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-171"
-  },
-  "title_vi": "",
-  "key": "008084f196fee9555193aaa60615101867deeb40"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-154774 — Tanium addressed an improper input validation vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154774",
-  "published": "2026-12-22T17:18:53.307",
-  "summary": "Tanium addressed an improper input validation vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-154774",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-153"
-  },
-  "title_vi": "",
-  "key": "b71e6a1ce7564d35a6911824208c14ccb7799380"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155231 — Tanium addressed an information disclosure vulnerability in Tanium Client and Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155231",
-  "published": "2026-12-22T17:18:53.660",
-  "summary": "Tanium addressed an information disclosure vulnerability in Tanium Client and Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155231",
-   "cvss": 4.7,
-   "ref": "https://security.tanium.com/TAN-2026-172"
-  },
-  "title_vi": "",
-  "key": "88809c1bd8d04b1f644d76185552bdc13f91375d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155241 — Tanium addressed an arbitrary file deletion vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155241",
-  "published": "2026-12-22T17:18:53.850",
-  "summary": "Tanium addressed an arbitrary file deletion vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155241",
-   "cvss": 8.1,
-   "ref": "https://security.tanium.com/TAN-2026-154"
-  },
-  "title_vi": "",
-  "key": "e5a3528a41754fda3086e6c96772580a9f4377bd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155264 — Tanium addressed an unauthorized code execution vulnerability in Reveal",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155264",
-  "published": "2026-12-22T17:18:54.040",
-  "summary": "Tanium addressed an unauthorized code execution vulnerability in Reveal.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155264",
-   "cvss": 8.8,
-   "ref": "https://security.tanium.com/TAN-2026-211"
-  },
-  "title_vi": "",
-  "key": "f9f6c842f4156ee56dd558f6146ff7d4b97a3705"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155265 — Tanium addressed a denial of service vulnerability in Tanium Server and Tanium Client",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155265",
-  "published": "2026-12-22T17:18:54.217",
-  "summary": "Tanium addressed a denial of service vulnerability in Tanium Server and Tanium Client.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155265",
-   "cvss": 5.5,
-   "ref": "https://security.tanium.com/TAN-2026-167"
-  },
-  "title_vi": "",
-  "key": "320a90e70c5ca7396661705bd6109b06807aad66"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155267 — Tanium addressed a denial of service vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155267",
-  "published": "2026-12-22T17:18:54.397",
-  "summary": "Tanium addressed a denial of service vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155267",
-   "cvss": 5.3,
-   "ref": "https://security.tanium.com/TAN-2026-188"
-  },
-  "title_vi": "",
-  "key": "26ba4231da1fbe4274bd68d7ed19804479ef736a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155270 — Tanium addressed an improper access controls vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155270",
-  "published": "2026-12-22T17:18:54.620",
-  "summary": "Tanium addressed an improper access controls vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155270",
-   "cvss": 7.1,
-   "ref": "https://security.tanium.com/TAN-2026-187"
-  },
-  "title_vi": "",
-  "key": "1a255abb1c9d37e6ad27150442d3511f8be19a42"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155271 — Tanium addressed an improper input validation vulnerability in Performance",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155271",
-  "published": "2026-12-22T17:18:54.803",
-  "summary": "Tanium addressed an improper input validation vulnerability in Performance.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155271",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-163"
-  },
-  "title_vi": "",
-  "key": "e1bf54074f6fafc321757586b94cf8f2a5d308e9"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155283 — Tanium addressed an improper input validation vulnerability in Findings",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155283",
-  "published": "2026-12-22T17:18:54.980",
-  "summary": "Tanium addressed an improper input validation vulnerability in Findings.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155283",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-157"
-  },
-  "title_vi": "",
-  "key": "9c8762713a9e474a24d90dc3073b467a2c37c9ec"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155289 — Tanium addressed an improper input validation vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155289",
-  "published": "2026-12-22T17:18:55.160",
-  "summary": "Tanium addressed an improper input validation vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155289",
-   "cvss": 3.7,
-   "ref": "https://security.tanium.com/TAN-2026-165"
-  },
-  "title_vi": "",
-  "key": "e8ec31b89ab33b204f2ea9dc3344bd5a8b3e5c8e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155313 — Tanium addressed an improper access controls vulnerability in Investigate",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155313",
-  "published": "2026-12-22T17:18:55.353",
-  "summary": "Tanium addressed an improper access controls vulnerability in Investigate.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155313",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-212"
-  },
-  "title_vi": "",
-  "key": "9b295f69d26d038098e914e3434cac752e7369ea"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155319 — Tanium addressed a denial of service vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155319",
-  "published": "2026-12-22T17:18:55.537",
-  "summary": "Tanium addressed a denial of service vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155319",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-219"
-  },
-  "title_vi": "",
-  "key": "90812a101223a172672f035eafdb03b4579e31a3"
  }
 ]
