@@ -1,5 +1,883 @@
 [
  {
+  "source": "Tuổi Trẻ Công nghệ",
+  "title": "Nghịch lý ngành chip Mỹ: Nvidia gặp khó, Intel nhiều khả năng hưởng lợi chục tỉ USD ở Trung Quốc",
+  "link": "https://tuoitre.vn/nghich-ly-nganh-chip-my-nvidia-gap-kho-intel-nhieu-kha-nang-huong-loi-chuc-ti-usd-o-trung-quoc-100261222204723004.htm",
+  "published": "2026-12-26T19:55:07.487632+00:00",
+  "summary": "Trong khi Nvidia gặp khó tại Trung Quốc vì các quy định kiểm soát xuất khẩu của Mỹ, Intel lại nhận cam kết mua hơn 2 triệu chip AI từ các tập đoàn công nghệ Trung Quốc, với giá trị lên tới 22 tỉ USD.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "a77c8fb2c60a67849b244b1f59120a64e8100e1c"
+ },
+ {
+  "source": "Tuổi Trẻ Công nghệ",
+  "title": "Trung Quốc gỡ hơn 300.000 video ngắn giả nghèo khổ, giả người thật bằng AI",
+  "link": "https://tuoitre.vn/trung-quoc-go-hon-300000-video-ngan-gia-ngheo-kho-gia-nguoi-that-bang-ai-100261222143634146.htm",
+  "published": "2026-12-26T19:55:07.487671+00:00",
+  "summary": "Trung Quốc gỡ hơn 300.000 video ngắn giả mạo bằng AI, xử phạt hơn 64.000 tài khoản vi phạm.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "3097f277ad1497cc2dd94fc12bf56392db809671"
+ },
+ {
+  "source": "Tuổi Trẻ Công nghệ",
+  "title": "Gặp 10 tỉ phú tuổi đôi mươi nắm tài sản tỉ USD nhờ cơn sốt AI",
+  "link": "https://tuoitre.vn/gap-10-ti-phu-tuoi-doi-muoi-nam-tai-san-ti-usd-nho-con-sot-ai-100261222124255692.htm",
+  "published": "2026-12-26T19:55:07.487699+00:00",
+  "summary": "Làn sóng AI đang tạo ra thế hệ tỉ phú tự thân công nghệ mới, trong đó nhiều nhà sáng lập sở hữu tài sản hàng tỉ USD khi chỉ mới ngoài 20 tuổi.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "d24e47086cc37c3cba6cdf6589a616630a08b182"
+ },
+ {
+  "source": "VnExpress Số hóa",
+  "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
+  "link": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html",
+  "published": "2026-12-26T17:00:00+00:00",
+  "summary": "Cơn \"đại hồng thủy\" lỗ hổng do AI tạo ra đang đẩy cả thợ săn tiền thưởng lẫn đội ngũ bảo trì phần mềm vào vòng xoáy áp lực mới.",
+  "categories": [
+   "ai",
+   "vietnamese"
+  ],
+  "lang": "vi",
+  "extra": {},
+  "title_vi": "",
+  "key": "7fddb985eeb0b1402015f9f0cc4f250dd6660321"
+ },
+ {
+  "source": "Cloud Security Alliance",
+  "title": "Post-Quantum Migration Needs Confidential Computing: Protecting Keys and Code in Use",
+  "link": "https://cloudsecurityalliance.org/articles/post-quantum-migration-needs-confidential-computing-protecting-keys-and-code-in-use",
+  "published": "2026-12-17T18:30:50+00:00",
+  "summary": "While post-quantum cryptography (PQC) changes the math an attacker must break, it does not change where a private key material or sensitive cryptographic is used while it is being used. In plaintext, in the memory of the server that signs or decrypts with it. An attacker who reads that memory, or alters the code running there, owns a newly migrated system on its first day, and every signature it produces still validates. Similarly, code integrity is critical for cryptographic operations - ...",
+  "categories": [
+   "cloud"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Di chuyển sau lượng tử cần tính toán bí mật: Bảo vệ khóa và mã đang sử dụng",
+  "key": "92bdad5e471a0d80ba3bf4544c036041531e02b9"
+ },
+ {
+  "source": "OpenAI News",
+  "title": "Opening an OpenAI Office in Canada",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "published": "2026-12-22T00:00:00+00:00",
+  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "categories": [
+   "ai"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Khai trương văn phòng OpenAI ở Canada",
+  "key": "743621935feaca311db80cb3b30ada1706c54ea3"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+  "link": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+  "published": "2026-12-26T17:13:17+00:00",
+  "summary": "Ariana King reports: Personal information from approximately 300,000 people might have been leaked in a cyberattack on Mynaportal, Japan’s official online portal for personal administrative services authenticated with My Number personal identification cards, the Digital Agency announced Friday. The data is mainly related to electronic application systems used by local governments and the one-stop service...",
+  "categories": [
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "JPN: Dữ liệu My Number từ 300.000 tài khoản có thể bị rò rỉ trong cuộc tấn công mạng",
+  "key": "3dbc699c82c663d0bb651d60fd90ca4e330ee6e5"
+ },
+ {
+  "source": "DataBreaches.net",
+  "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+  "link": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+  "published": "2026-12-26T17:08:16+00:00",
+  "summary": "David M. Higgins II reports: Families and others who used certain contact or enrollment forms on Charles County Public Schools websites are learning that an outside party got into the forms section of the school system’s website platform. The school system reviewed 16 submissions and found that none contained personally identifiable information, according to a...",
+  "categories": [
+   "ai",
+   "breach"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Trường học Quận Charles: Apptegy Hack Các biểu mẫu web được chạm vào được trường học sử dụng",
+  "key": "58f4fae5b6bd9a0668699df3b8894078ddb892f4"
+ },
+ {
+  "source": "DarkReading",
+  "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+  "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+  "published": "2026-12-21T23:18:38+00:00",
+  "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
+  "categories": [
+   "ai"
+  ],
+  "lang": "en",
+  "extra": {},
+  "title_vi": "Kiểm toán viên AI đang đào tạo để tìm ra bằng chứng về quản trị trong thực tế",
+  "key": "4ed10c71a1dc808d419b805ae881ca4c82277b70"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2020-11978 — Apache Airflow Command Injection",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-11978",
+  "published": "2022-01-18",
+  "summary": "A remote code/command injection vulnerability was discovered in one of the example DAGs shipped with Airflow.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2020-11978",
+   "vendor": "Apache",
+   "product": "Airflow",
+   "due_date": "2022-07-18",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "CVE-2020-11978 — Phun Lệnh Luồng Khí Apache",
+  "key": "7c1b601a4f84d8b6d6b21fa4f46254cf5c178eef"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2020-13927 — Apache Airflow's Experimental API Authentication Bypass",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-13927",
+  "published": "2022-01-18",
+  "summary": "The previous default setting for Airflow's Experimental API was to allow all API requests without authentication.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2020-13927",
+   "vendor": "Apache",
+   "product": "Airflow's Experimental API",
+   "due_date": "2022-07-18",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "CVE-2020-13927 — Bỏ qua xác thực API thử nghiệm của Apache Airflow",
+  "key": "b5f6883ac57b7ea45ed06c6e50adce660464ba47"
+ },
+ {
+  "source": "CISA KEV",
+  "title": "CVE-2021-22017 — VMware vCenter Server Improper Access Control",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2021-22017",
+  "published": "2022-01-10",
+  "summary": "Rhttproxy as used in vCenter Server contains a vulnerability due to improper implementation of URI normalization.",
+  "categories": [
+   "kev"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2021-22017",
+   "vendor": "VMware",
+   "product": "vCenter Server",
+   "due_date": "2022-01-24",
+   "required_action": "Apply updates per vendor instructions."
+  },
+  "title_vi": "CVE-2021-22017 — VMware vCenter Server Kiểm soát truy cập không đúng cách",
+  "key": "430d835736539e61107c0836438296907e187ce4"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-118506 — MIME::Lite versions before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118506",
+  "published": "2026-12-26T16:19:26.013",
+  "summary": "MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary.\n\nMIME::Lite is a low-calorie MIME generator.\n\ngen_boundary builds the boundary from the time in seconds, the process id and a counter, so each message from a process that sends several reveals the boundaries of the next ones. A text/plain part with no Encoding is written unencoded, and nothing checks its content for the boundary.\n\nAn attacker who supplies the text of a part, such as through a contact form, and has seen an earlier message from the application can end th",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-118506",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/MIME-Lite/commit/5c23371b29ce20e33f0d7abd3711ed5dcc7da352.patch"
+  },
+  "title_vi": "CVE-2026-118506 — Phiên bản MIME::Lite trước 3",
+  "key": "7a7ebc529e651473886ef5447f60bfa0c4ba6ef9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-118507 — MIME::Lite versions before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118507",
+  "published": "2026-12-26T16:19:26.140",
+  "summary": "MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type.\n\nMIME::Lite is a low-calorie MIME generator.\n\nThe CR and LF strip in fields is `tr/\\r\\n//` without the d modifier, which counts the characters and removes none. A line break in the Filename, Type, Id or Disposition of a message or part starts a new header line, and a blank line ends the header.\n\nAn attacker who chooses one of these values, such as the name of an uploaded file, can add headers to the message. With sendmail -t, the default on Unix, an injected Bcc header",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-118507",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/MIME-Lite/commit/d5de92413cccf03acc2937c8d8e9dccc76b16a07.patch"
+  },
+  "title_vi": "CVE-2026-118507 — Phiên bản MIME::Lite trước 3",
+  "key": "0823ecfcbcda74791536f60d38c2118b81fcef2c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-118508 — MIME::Lite versions before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118508",
+  "published": "2026-12-26T16:19:26.257",
+  "summary": "MIME::Lite versions before 3.039 for Perl allow CPU exhaustion via a Type without a slash matched as a regular expression.\n\nMIME::Lite is a low-calorie MIME generator.\n\nWhen MIME::Types is installed and a message or part has no Encoding, suggest_encoding passes its Type to MIME::Types::by_mediatype, which matches a value without \"/\" as a regular expression against every known type. A 15-byte Type such as `(.*.*.*.*)\\d{9}` backtracks for seconds, and an invalid one such as `x(` fails to compile.\n\nA remote attacker can exhaust CPU, or make new and attach die, in any application that passes an un",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-118508",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/MIME-Lite/commit/0c051a2d423f78a24cf19e2fa4cc7eafc6193bc3.patch"
+  },
+  "title_vi": "CVE-2026-118508 — Phiên bản MIME::Lite trước 3",
+  "key": "64eeb68fea5b196e5a6ff6f3fd405836f62ff5b6"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-118509 — MIME::Lite versions before 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118509",
+  "published": "2026-12-26T16:19:26.370",
+  "summary": "MIME::Lite versions before 3.039 for Perl send mail to an address hidden in a quoted display name when Mail::Address is not used.\n\nMIME::Lite is a low-calorie MIME generator.\n\nWhen Mail::Address is not installed or $MIME::Lite::PARANOID is set, a built-in parser extracts the envelope addresses for send_by_smtp and send_by_smtp_simple, and the sender for sendmail -f. It takes the first <...> in each address, including one inside a quoted display name. A header such as \"<attacker@example.com>\" <alice@example.org> names alice@example.org, but the message is sent to attacker@example.com.\n\nAn attac",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-118509",
+   "cvss": null,
+   "ref": "https://github.com/rjbs/MIME-Lite/commit/e1b68b1b096b1a87120630025dc855f89bbd737b.patch"
+  },
+  "title_vi": "CVE-2026-118509 — Phiên bản MIME::Lite trước 3",
+  "key": "70cb4aa0ca7e03839208a196c05d33d22073c776"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156693 — Joomla Extension - hunyadi",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156693",
+  "published": "2026-12-26T16:19:26.520",
+  "summary": "Joomla Extension - hunyadi.info.hu - Path traversal in gallery folder handling in sigplus extension 1.0.0-1.5.0.309 - The gallery folder of a gallery tag was only checked for absolute paths and was not restricted to the configured base folder. Users who can author content can display images and captions from directories outside the base folder, including directories above the web root via the generated previews. The issue is fixed in version 1.5.0.310.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156693",
+   "cvss": null,
+   "ref": "https://hunyadi.info.hu/projects/sigplus/"
+  },
+  "title_vi": "CVE-2026-156693 — Phần mở rộng Joomla - hunyadi",
+  "key": "fdd965a0aa82304220a2a9eddacb13dd1fd81f2d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160078 — A vulnerability was found in Lautaro Angelico WebEngine CMS up to 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160078",
+  "published": "2026-12-26T16:19:26.850",
+  "summary": "A vulnerability was found in Lautaro Angelico WebEngine CMS up to 1.2.7. This vulnerability affects the function changeEmailVerificationProcess/generateAccountRecoveryCode/passwordRecoveryVerificationProcess of the file includes/classes/class.account.php of the component User Account Change Handler. The manipulation of the argument key results in improper authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160078",
+   "cvss": 7.3,
+   "ref": "https://github.com/solo506/WebEngine-1.2.7-Critical-ATO-Report"
+  },
+  "title_vi": "CVE-2026-160078 — Đã tìm thấy lỗ hổng trong Lautaro Angelico WebEngine CMS lên tới 1",
+  "key": "005191ecd7ef0347b5674dfbc1c20817186f211f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160301 — Catalyst::Plugin::CSRFToken versions from 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160301",
+  "published": "2026-12-26T16:19:27.297",
+  "summary": "Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle.\n\nCatalyst::Plugin::CSRFToken provides CSRF protection for Catalyst applications.\n\ncsrf_token generates one token per session and form ID and returns the same value on every call for that token's lifetime. When a response carrying the token also echoes attacker-controlled input and is compressed, the chosen values and the resulting compressed lengths form a BREACH oracle.\n\nAn attacker able to query it can recover the token and pass the CSRF check.",
+  "categories": [
+   "breach",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160301",
+   "cvss": null,
+   "ref": "https://metacpan.org/release/JJNAPIORK/Catalyst-Plugin-CSRFToken-1.100/changes"
+  },
+  "title_vi": "CVE-2026-160301 — Phiên bản Catalyst::Plugin::CSRFToken từ 1",
+  "key": "210ecc33be1206d06eb9a1728ecdc8984deb9c26"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-155584 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155584",
+  "published": "2026-12-26T17:17:21.540",
+  "summary": "Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers through the AJAX endpoint in EasyDiscuss extension 1.0.0-5.0.20 - The AJAX endpoint of the site accepted calls to administrator controllers without authentication, token or permission check. Unauthenticated users can change component settings, including code that is output on public pages, and overwrite the custom CSS file of the template. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-155584",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-155584 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "e320cda63c9b7c9dd77261378867a75643f9e5f2"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-155701 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155701",
+  "published": "2026-12-26T17:17:22.543",
+  "summary": "Joomla Extension - stackideas.com - Unauthenticated stored XSS in the BBCode parser and attachment names in EasyDiscuss extension 1.0.0-5.0.20 - The BBCode parser accepted look-alike hosts and gist tags that result in external script includes, and attachment file names were output without escaping. Unauthenticated users can inject scripts through the ask form that run in the browser of users viewing the post. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-155701",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-155701 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "1c20351651446eca2697b7dd177170f6d948bfa1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-155702 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155702",
+  "published": "2026-12-26T17:17:22.670",
+  "summary": "Joomla Extension - stackideas.com - Arbitrary file deletion through the profile avatar in EasyDiscuss extension 1.0.0-5.0.20 - The profile form stored a submitted avatar path, and removing the profile picture deleted the referenced file without restricting the path. Registered users can delete arbitrary files of the site. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-155702",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-155702 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "ba84cdbb13fa44194742e7b8b6e93e7017234537"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156679 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156679",
+  "published": "2026-12-26T17:17:22.797",
+  "summary": "Joomla Extension - stackideas.com - Missing authorization for editing replies and approving pending posts in EasyDiscuss extension 1.0.0-5.0.20 - The reply update request had no token or ownership check, and the approval task published a pending post before checking the permission. Unauthenticated users can edit and move replies of other users and approve pending posts. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156679",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156679 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "e610aa983d311afea1ef07db269ff8b9d2772761"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156680 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156680",
+  "published": "2026-12-26T17:17:22.917",
+  "summary": "Joomla Extension - stackideas.com - Disclosure of private and password-protected posts in EasyDiscuss extension 1.0.0-5.0.20 - Feeds, the reply edit layout, the comment loading request, structured data and the attachment download did not check the access restrictions of posts. Unauthenticated users can read private, restricted and password-protected posts, replies, comments and their attachments. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156680",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156680 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "22e042f7620a991f59237b634d0e3b74f42de7e7"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156681 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156681",
+  "published": "2026-12-26T17:17:23.033",
+  "summary": "Joomla Extension - stackideas.com - Disclosure of attachment thumbnails of restricted posts in EasyDiscuss extension 1.0.0-5.0.20 - The thumbnail task of the attachment controller did not check the access restrictions of the post. Unauthenticated users can retrieve thumbnails of attachments of private, restricted, password-protected and unpublished posts. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156681",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156681 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "210de11b772202b274ec0dfb8a20b29552288630"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156682 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156682",
+  "published": "2026-12-26T17:17:23.153",
+  "summary": "Joomla Extension - stackideas.com - Disclosure of attachments of restricted posts stored on Amazon S3 in EasyDiscuss extension 1.0.0-5.0.20 - The Amazon S3 download task of the attachment controller did not check the access restrictions of the post or the download permission. On sites that use Amazon S3 storage, unauthenticated users can download attachments of private, restricted, password-protected and unpublished posts. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156682",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156682 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "a0636523823ab87f0c0a0bc3982c673ccbacc6ac"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156683 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156683",
+  "published": "2026-12-26T17:17:23.277",
+  "summary": "Joomla Extension - stackideas.com - Missing ownership check in the profile form in EasyDiscuss extension 1.0.0-5.0.20 - The profile form saved the profile of the user id submitted with the request. Registered users can overwrite the forum profile of other users, including points and signature. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156683",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156683 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "d13f4b9a17aac6ef4d7a911c290df300f7ef36df"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156684 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156684",
+  "published": "2026-12-26T17:17:23.403",
+  "summary": "Joomla Extension - stackideas.com - Plaintext storage of passwords changed through the profile form in EasyDiscuss extension 1.0.0-5.0.20 - A password changed through the profile form was stored unhashed in the Joomla users table. Anyone with read access to the database or its backups obtains the passwords of the affected users. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156684",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156684 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "8d1556441f0555d7cffa8f6aac047efd08b0b906"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156686 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156686",
+  "published": "2026-12-26T17:17:23.553",
+  "summary": "Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9 - The resume save task accepted a submitted user id for an existing resume. Registered users can make themselves the owner of the resume of another user and read its personal data. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156686",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156686 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "8fd9dcf3232b09a26470625858a5bf666eda0492"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156688 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156688",
+  "published": "2026-12-26T17:17:23.687",
+  "summary": "Joomla Extension - joomsky.com - Reflected XSS in the job list in JS Jobs extension 1.4.8-1.5.9 - The cat and cd request parameters were output inside a script block of the job list without escaping. Unauthenticated attackers can run scripts in the browser of a user who opens a crafted link. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156688",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156688 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "bcf7adec437ec2380998cb854b911b533a942e53"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156689 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156689",
+  "published": "2026-12-26T17:17:23.813",
+  "summary": "Joomla Extension - joomsky.com - Data erasure request in the name of another user in JS Jobs extension 1.0.0-1.5.9 - An existing data erasure request could be re-submitted with the user id of another user. Registered users can file an erasure request in the name of another user, which an administrator may then execute. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156689",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156689 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "28168433eed0fa982ffa9201d577c95ecd3be78f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156690 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156690",
+  "published": "2026-12-26T17:17:23.943",
+  "summary": "Joomla Extension - joomsky.com - User enumeration through the user detail check in JS Jobs extension 1.5.9-1.5.9 - The user detail check task tells unauthenticated users whether a user name or e-mail address exists. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156690",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156690 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "7cb062f436b857ae86812963b603e56f774183fb"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156692 — Joomla Extension - stackideas",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156692",
+  "published": "2026-12-26T17:17:24.077",
+  "summary": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database query without sanitization. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 5.0.21.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156692",
+   "cvss": null,
+   "ref": "https://stackideas.com/blog/easydiscuss-5-0-21-released"
+  },
+  "title_vi": "CVE-2026-156692 — Tiện ích mở rộng Joomla - stackideas",
+  "key": "5f6c63af474c599dc2d14fbd380cbb99433fc5db"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156694 — Joomla Extension - vcmb",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156694",
+  "published": "2026-12-26T17:17:24.197",
+  "summary": "Joomla Extension - vcmb.fr - PHP code injection through element values in the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 - The save task of the QuickMode form editor stored PHP code in element values, choice lists and their translations without checking the Manage Code permission, and the code is executed when the form is displayed. Backend users who can edit forms but do not have the Manage Code permission can execute PHP code on the server. The issue is fixed in version 6.1.5.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156694",
+   "cvss": null,
+   "ref": "https://breezingforms-ng.vcmb.fr"
+  },
+  "title_vi": "CVE-2026-156694 — Tiện ích mở rộng Joomla - vcmb",
+  "key": "58908e489f963cfcc481b7bd8ff1186a3f8a433b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156695 — Joomla Extension - vcmb",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156695",
+  "published": "2026-12-26T17:17:24.323",
+  "summary": "Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG extension 1.0.0-6.1.4 - Files submitted through a file element with the HTML5 uploader were stored in the upload folder without the access protection that the classic upload writes. Unauthenticated users who know or guess the file name can download files submitted by other visitors. The issue is fixed in version 6.1.5.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156695",
+   "cvss": null,
+   "ref": "https://breezingforms-ng.vcmb.fr"
+  },
+  "title_vi": "CVE-2026-156695 — Tiện ích mở rộng Joomla - vcmb",
+  "key": "e226207c9607e8a7c61c2b8d7e513760fe8d2b4f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156696 — Joomla Extension - vcmb",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156696",
+  "published": "2026-12-26T17:17:24.450",
+  "summary": "Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in BreezingForms NG extension 1.0.0-6.1.4 - The mailback file property of an element was stored without checking the Manage Code permission, and the referenced file was attached to the mailback e-mail without restricting its path. Backend users who can edit forms but do not have the Manage Code permission can have arbitrary files readable by the web server sent to an e-mail address of their choice. The issue is fixed in version 6.1.5.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156696",
+   "cvss": null,
+   "ref": "https://breezingforms-ng.vcmb.fr"
+  },
+  "title_vi": "CVE-2026-156696 — Tiện ích mở rộng Joomla - vcmb",
+  "key": "cc87ae7b305119a79ec59006392b1ca69c505fd9"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156699 — Joomla Extension - boldt-webservice",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156699",
+  "published": "2026-12-26T17:17:24.570",
+  "summary": "Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman extension 2.0.0-4.3.5 - The save and unsubscribe tasks of the frontend edit controller took the subscriber id from the request without checking that the record belongs to the requesting user. Unauthenticated users can change or delete arbitrary subscriber records. The issue is fixed in version 4.4.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156699",
+   "cvss": null,
+   "ref": "https://github.com/RomanaBW/BwPostman/security/advisories/GHSA-g5c4-7w2v-x7h5"
+  },
+  "title_vi": "CVE-2026-156699 — Tiện ích mở rộng Joomla - dịch vụ web đậm",
+  "key": "1a8590f9de4ce526288a74b8d56d86c24cf57c07"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160079 — A vulnerability was determined in langgenius dify 1",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079",
+  "published": "2026-12-26T17:17:24.700",
+  "summary": "A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path of the file dify-agent/src/dify_agent/server/binding_files.py of the component Execution Bindings. This manipulation of the argument path causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160079",
+   "cvss": 5.3,
+   "ref": "https://vuldb.com/cve/CVE-2026-160079"
+  },
+  "title_vi": "CVE-2026-160079 — Một lỗ hổng được xác định trong langgenius dify 1",
+  "key": "e64eebebaeaafac90f25056bd726748e26f227ed"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156685 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156685",
+  "published": "2026-12-26T18:18:58.910",
+  "summary": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156685",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156685 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "35b42a1bf69819ed7616c94b1a29d4603a87064f"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156687 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156687",
+  "published": "2026-12-26T18:18:59.027",
+  "summary": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156687",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156687 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "b9c20e0721bdcd37114142e771f1fb25825d33c8"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156691 — Joomla Extension - joomsky",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691",
+  "published": "2026-12-26T18:18:59.147",
+  "summary": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156691",
+   "cvss": null,
+   "ref": "https://www.joomsky.com/products/js-jobs.html"
+  },
+  "title_vi": "CVE-2026-156691 — Tiện ích mở rộng Joomla - joomsky",
+  "key": "d0a8e3d8a911d9a742bed002bb54c692b8f1f52b"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156700 — Joomla Extension - hikashop",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156700",
+  "published": "2026-12-26T18:18:59.383",
+  "summary": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express button enabled, unauthenticated users who pay with a PayPal account carrying the e-mail address of a registered customer are treated as that customer for the rest of the session and can access the orders ",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156700",
+   "cvss": null,
+   "ref": "https://www.hikashop.com/"
+  },
+  "title_vi": "CVE-2026-156700 — Tiện ích mở rộng Joomla - hikashop",
+  "key": "d7cef75c22ff66ccb7604d118e56b6154e49da64"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-156701 — Joomla Extension - hikashop",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156701",
+  "published": "2026-12-26T18:18:59.503",
+  "summary": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After payment, the PayPal Express payment plugin attached an order placed by a visitor without account to the shop customer that has the e-mail address of the PayPal account, including registered customers. Unauthenticated users can place orders into the account of a registered customer. The issue is fixed in version 6.8.6.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-156701",
+   "cvss": null,
+   "ref": "https://www.hikashop.com/"
+  },
+  "title_vi": "CVE-2026-156701 — Tiện ích mở rộng Joomla - hikashop",
+  "key": "b943197f832fa5d7fd5a0b7ead3821840186c334"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-157922 — Joomla Extension - hikashop",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157922",
+  "published": "2026-12-26T18:18:59.620",
+  "summary": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super User group or replace the groups of a Super User. The issue is fixed in version 6.8.6.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-157922",
+   "cvss": null,
+   "ref": "https://www.hikashop.com/"
+  },
+  "title_vi": "CVE-2026-157922 — Tiện ích mở rộng Joomla - hikashop",
+  "key": "aca72859c168d1cbdc28680e04feffa9fc29135c"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160329 — Django-CRM through 3",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160329",
+  "published": "2026-12-26T18:19:00.053",
+  "summary": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160329",
+   "cvss": 6.5,
+   "ref": "https://github.com/DjangoCRM/django-crm"
+  },
+  "title_vi": "CVE-2026-160329 — Django-CRM đến 3",
+  "key": "c696c83f2758c0176126ce59393899d393bcead0"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160330 — Halo before 2",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160330",
+  "published": "2026-12-26T18:19:00.237",
+  "summary": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160330",
+   "cvss": 7.1,
+   "ref": "https://github.com/halo-dev/halo/blob/v2.27.1/application/src/main/java/run/halo/app/theme/DefaultViewNameResolver.java#L37-L39"
+  },
+  "title_vi": "CVE-2026-160330 — Hào quang trước 2",
+  "key": "9aea9b6d52c4f4fac5bec4d87e26404641bfcfb1"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160331 — Shelf",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160331",
+  "published": "2026-12-26T18:19:00.440",
+  "summary": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators to link tags from other organizations. Attackers can submit a foreign tag id through the asset create or edit forms to read that tag's name and color on the asset page.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160331",
+   "cvss": 4.2,
+   "ref": "https://github.com/Shelf-nu/shelf.nu/blob/shelf%402.5.0/apps/webapp/app/modules/asset/service.server.ts#L1216-L1221"
+  },
+  "title_vi": "CVE-2026-160331 — Kệ",
+  "key": "68d0528d69f48d6e694f5dda547ad52e9fcf293d"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160332 — Dozzle before 11",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160332",
+  "published": "2026-12-26T18:19:00.657",
+  "summary": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec.",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160332",
+   "cvss": 7.5,
+   "ref": "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/terminal.go#L22-L31"
+  },
+  "title_vi": "CVE-2026-160332 — Mưa xối xả trước 11 giờ",
+  "key": "668ec841871152c0b9c3fe72065e31111f4a9f98"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-160333 — Dozzle before 11",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160333",
+  "published": "2026-12-26T18:19:00.853",
+  "summary": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled.",
+  "categories": [
+   "cloud",
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-160333",
+   "cvss": 8.3,
+   "ref": "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/notifications.go#L283-L285"
+  },
+  "title_vi": "CVE-2026-160333 — Ngủ trưa trước 11 giờ",
+  "key": "33b585447aae01bd9fb86d151dd44102b415f0a5"
+ },
+ {
+  "source": "NVD",
+  "title": "CVE-2026-158706 — Joomla Extension - extensionsforjoomla",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158706",
+  "published": "2026-12-26T19:17:59.940",
+  "summary": "Joomla Extension - extensionsforjoomla.com - Unauthenticated creation and overwriting of text files in E4J - Monetico Checkout extension 1.0-1.0 - The notification script of the payment plugin can be called directly without authentication and used the reference request value in the path of the transaction file without filtering. Unauthenticated users can create or overwrite arbitrary .txt files that the web server may write. No fixed version is available.",
+  "categories": [
+   "cve"
+  ],
+  "lang": "en",
+  "extra": {
+   "cve": "CVE-2026-158706",
+   "cvss": null,
+   "ref": "https://extensionsforjoomla.com/"
+  },
+  "title_vi": "CVE-2026-158706 — Tiện ích mở rộng Joomla - phần mở rộng chojoomla",
+  "key": "5213b1ba8ed3eda7a58fb94768e0f02e1e88bb6b"
+ },
+ {
   "source": "VietnamPlus Kinh tế số",
   "title": "Nam Sudan: Rơi trực thăng quân sự khiến 15 người thiệt mạng",
   "link": "https://www.vietnamplus.vn/nam-sudan-roi-truc-thang-quan-su-khien-15-nguoi-thiet-mang-post1156936.vnp",
@@ -3023,7 +3901,7 @@
    "cvss": 4.3,
    "ref": "https://github.com/Admidio/admidio/blob/v5.0.18/modules/changelog/changelog.php#L117-L136"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160216 — Admidio 5",
   "key": "bf53a6e194d5f40c857f0b04d2ab3245ba10af46"
  },
  {
@@ -3059,7 +3937,7 @@
    "cvss": 4.3,
    "ref": "https://github.com/django-helpdesk/django-helpdesk/blob/v2.4.1/src/helpdesk/serializers.py#L152-L164"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160218 — bộ phận trợ giúp django 0",
   "key": "24d5e4a6dddf912a3485950247a85418006df2da"
  },
  {
@@ -3077,7 +3955,7 @@
    "cvss": 7.7,
    "ref": "https://github.com/ScadaBR/ScadaBR/blob/v1.2/WebContent/WEB-INF/dwr.xml#L49-L52"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160219 — ScadaBR đến 1",
   "key": "9b1f0dc0f7f49abfc09360ed83452661e2702851"
  },
  {
@@ -3095,7 +3973,7 @@
    "cvss": 7.5,
    "ref": "https://github.com/imohitmayank/jaal/blob/v0.1.9/jaal/jaal.py#L318-L341"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160220 — Jaal trước 0",
   "key": "8f600376859b9b19c6cb723da3e6c2e691be7c45"
  },
  {
@@ -3113,7 +3991,7 @@
    "cvss": 7.8,
    "ref": "https://github.com/ratal/mdfreader/blob/v4.8.1/mdfreader/mdf3reader.py#L182-L216"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160221 — mdfreader đến 4",
   "key": "190b8415367a3f94bbfbec34c0228e5a3db4aaad"
  },
  {
@@ -3131,7 +4009,7 @@
    "cvss": 9.8,
    "ref": "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/export/plot.py#L228"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160222 — Kotori đến 0",
   "key": "37168a076f91b8027391e820f4f62ccf399ec5bb"
  },
  {
@@ -3167,7 +4045,7 @@
    "cvss": 7.8,
    "ref": "https://github.com/peterdsharpe/AeroSandbox/blob/v4.2.12/aerosandbox/common.py#L281-L314"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160224 — AeroSandbox trước 4",
   "key": "1f285fdd24efe83f1aa0f6bdef0929b7885f023c"
  },
  {
@@ -3203,7 +4081,7 @@
    "cvss": 7.8,
    "ref": "https://github.com/localdevices/pyorc/blob/v0.9.10/pyorc/api/orcbase.py#L53"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160226 — pyOpenRiverCam đến 0",
   "key": "c3bffbd809facef8bfd97031b2e7a6b9e3eedddc"
  },
  {
@@ -3221,7 +4099,7 @@
    "cvss": 9.8,
    "ref": "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160227 — PGYER CodeFever trước cam kết 21078db chứa hạn chế không phù hợp đối với lỗ hổng bảo mật cố gắng xác thực quá mức trong hành động resetPassword()",
   "key": "3450507e08f0c3af46d1b2fa5f96a2b4e6c65b68"
  },
  {
@@ -3239,7 +4117,7 @@
    "cvss": 5.3,
    "ref": "https://github.com/TeamMsgExtractor/msg-extractor/blob/v0.59.0/extract_msg/utils.py#L835-L847"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160228 — trích xuất-tin nhắn 0",
   "key": "d89b41b4b718ba53f3fa8dccfdf592089e46cc65"
  },
  {
@@ -3312,7 +4190,7 @@
    "cvss": 3.1,
    "ref": "https://github.com/Kovah/LinkAce/blob/v2.6.0/app/Http/Controllers/App/ExportController.php#L33-L38"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160232 — LinkAce trước 2",
   "key": "a37933ebda54f7c36142d534ef748164f8e34b11"
  },
  {
@@ -3330,7 +4208,7 @@
    "cvss": 5.4,
    "ref": "https://github.com/PebbleTemplates/pebble/blob/v4.1.2/pebble/src/main/java/io/pebbletemplates/pebble/attributes/DefaultAttributeResolver.java#L31-L71"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160233 — Mẫu sỏi 3",
   "key": "c715389eb892eed1211e0f32e27a24ad28dd26b8"
  },
  {
@@ -3402,7 +4280,7 @@
    "cvss": 8.2,
    "ref": "https://github.com/kgretzky/pwndrop/blob/1.0.1/core/server.go#L130-L182"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160237 — PwnThả qua 1",
   "key": "51dc0530873b77d6009e55937e23966deee4890f"
  },
  {
@@ -3420,7 +4298,7 @@
    "cvss": 7.5,
    "ref": "https://github.com/fusedio/fused-render/blob/v0.9.61/fused_render/server/common.py#L225-L239"
   },
-  "title_vi": "",
+  "title_vi": "CVE-2026-160238 — kết xuất hợp nhất trước 0",
   "key": "330f4b0567c1aa96a5e8cb054f370e8de4f51995"
  },
  {
@@ -73586,907 +74464,5 @@
   },
   "title_vi": "",
   "key": "90812a101223a172672f035eafdb03b4579e31a3"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155325 — Tanium addressed an improper authentication vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155325",
-  "published": "2026-12-22T17:18:55.710",
-  "summary": "Tanium addressed an improper authentication vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155325",
-   "cvss": 6.6,
-   "ref": "https://security.tanium.com/TAN-2026-210"
-  },
-  "title_vi": "",
-  "key": "1347807eacc267276566ca26bea4f4569faa8af5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155326 — Tanium addressed an information disclosure vulnerability in Connect",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155326",
-  "published": "2026-12-22T17:18:55.897",
-  "summary": "Tanium addressed an information disclosure vulnerability in Connect.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155326",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-178"
-  },
-  "title_vi": "",
-  "key": "85fef4c1bf00b0508a54701f7d11007453fe4340"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155332 — Tanium addressed an improper access controls vulnerability in Investigate",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155332",
-  "published": "2026-12-22T17:18:56.080",
-  "summary": "Tanium addressed an improper access controls vulnerability in Investigate.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155332",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-204"
-  },
-  "title_vi": "",
-  "key": "51ed1a1eaf6a90a26e3a31c58b324c564d032b08"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155338 — Tanium addressed an improper access controls vulnerability in Investigate",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155338",
-  "published": "2026-12-22T17:18:56.257",
-  "summary": "Tanium addressed an improper access controls vulnerability in Investigate.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155338",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-182"
-  },
-  "title_vi": "",
-  "key": "69f00f8a27bda10ae38027bf2855f5d2c7de1830"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155341 — Tanium addressed an improper access controls vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155341",
-  "published": "2026-12-22T17:18:56.430",
-  "summary": "Tanium addressed an improper access controls vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155341",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-179"
-  },
-  "title_vi": "",
-  "key": "e078fddebd96cd0677a4befd68757d2f746e5cdb"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155342 — Tanium addressed an improper access controls vulnerability in Performance",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155342",
-  "published": "2026-12-22T17:18:56.610",
-  "summary": "Tanium addressed an improper access controls vulnerability in Performance.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155342",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-161"
-  },
-  "title_vi": "",
-  "key": "7bd5c81ac64266aae706b5c13aaeaea621ee19e3"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155348 — Tanium addressed an improper access controls vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155348",
-  "published": "2026-12-22T17:18:56.790",
-  "summary": "Tanium addressed an improper access controls vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155348",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-185"
-  },
-  "title_vi": "",
-  "key": "5d34822dbb2d6e7b76ea3e729dc58c1711e615a3"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155350 — Tanium addressed a path traversal vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155350",
-  "published": "2026-12-22T17:18:56.967",
-  "summary": "Tanium addressed a path traversal vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155350",
-   "cvss": 6.8,
-   "ref": "https://security.tanium.com/TAN-2026-218"
-  },
-  "title_vi": "",
-  "key": "bfb0aefa5c47210689847d9dd510a621f90f87d1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155351 — Tanium addressed a path traversal vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155351",
-  "published": "2026-12-22T17:18:57.147",
-  "summary": "Tanium addressed a path traversal vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155351",
-   "cvss": 5.3,
-   "ref": "https://security.tanium.com/TAN-2026-216"
-  },
-  "title_vi": "",
-  "key": "2d1f48c149f0c6cc5c55358c8a2a94ffc8cb2e93"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155376 — Tanium addressed a path traversal vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155376",
-  "published": "2026-12-22T17:18:57.327",
-  "summary": "Tanium addressed a path traversal vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155376",
-   "cvss": 6.8,
-   "ref": "https://security.tanium.com/TAN-2026-225"
-  },
-  "title_vi": "",
-  "key": "3fb27fb1ee541e71a07b3261b2e091f0fc886fd1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155378 — Tanium addressed an improper access controls vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155378",
-  "published": "2026-12-22T17:18:57.513",
-  "summary": "Tanium addressed an improper access controls vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155378",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-201"
-  },
-  "title_vi": "",
-  "key": "4fd413b2348920d193cb6cb59c253fe95a990b23"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155379 — Tanium addressed an improper access controls vulnerability in Comply",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155379",
-  "published": "2026-12-22T17:18:57.703",
-  "summary": "Tanium addressed an improper access controls vulnerability in Comply.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155379",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-192"
-  },
-  "title_vi": "",
-  "key": "8c42d95220b65a5a0c983bb80456bf7d0e50862a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155385 — Tanium addressed an information disclosure vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155385",
-  "published": "2026-12-22T17:18:57.887",
-  "summary": "Tanium addressed an information disclosure vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155385",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-226"
-  },
-  "title_vi": "",
-  "key": "b0a31b4ca11c3404c6d12f2dc1c5891da8a066f5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155391 — Tanium addressed a denial of service vulnerability in Threat Response Client Extension",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155391",
-  "published": "2026-12-22T17:18:58.073",
-  "summary": "Tanium addressed a denial of service vulnerability in Threat Response Client Extension.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155391",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-221"
-  },
-  "title_vi": "",
-  "key": "3edafd2000eb7e3334fe5b18b9a83a234dc5f25f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155392 — Tanium addressed an improper access controls vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155392",
-  "published": "2026-12-22T17:18:58.263",
-  "summary": "Tanium addressed an improper access controls vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155392",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-208"
-  },
-  "title_vi": "",
-  "key": "fe244798d92e97b4bb4468d7e360e41eb5426388"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155394 — Tanium addressed an improper access controls vulnerability in Driver",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155394",
-  "published": "2026-12-22T17:18:58.450",
-  "summary": "Tanium addressed an improper access controls vulnerability in Driver.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155394",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-214"
-  },
-  "title_vi": "",
-  "key": "1ab7742406636cab952e6a320596b7f0c4938b4a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155398 — Tanium addressed a heap-based buffer overflow vulnerability in Performance Client Extension",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155398",
-  "published": "2026-12-22T17:18:58.630",
-  "summary": "Tanium addressed a heap-based buffer overflow vulnerability in Performance Client Extension.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155398",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-199"
-  },
-  "title_vi": "",
-  "key": "69b3b8fdeed0658de4f45e9ce7415e2cc65dff56"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155399 — Tanium addressed a path traversal vulnerability in Default Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155399",
-  "published": "2026-12-22T17:18:58.823",
-  "summary": "Tanium addressed a path traversal vulnerability in Default Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155399",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-217"
-  },
-  "title_vi": "",
-  "key": "d1d035f455e11db3c81320f8ca397691672e6da8"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155400 — Tanium addressed an improper input validation vulnerability in Default Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155400",
-  "published": "2026-12-22T17:18:59.030",
-  "summary": "Tanium addressed an improper input validation vulnerability in Default Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155400",
-   "cvss": 5.5,
-   "ref": "https://security.tanium.com/TAN-2026-194"
-  },
-  "title_vi": "",
-  "key": "af53b34efda74ae9839e58b0faabdfca2930b342"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155401 — Tanium addressed an incorrect default permissions vulnerability in Default Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155401",
-  "published": "2026-12-22T17:18:59.240",
-  "summary": "Tanium addressed an incorrect default permissions vulnerability in Default Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155401",
-   "cvss": 2.8,
-   "ref": "https://security.tanium.com/TAN-2026-155"
-  },
-  "title_vi": "",
-  "key": "01f4365af299fca2a2982dd3261e089bcf0bc45b"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155402 — Tanium addressed an improper access controls vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155402",
-  "published": "2026-12-22T17:18:59.440",
-  "summary": "Tanium addressed an improper access controls vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155402",
-   "cvss": 7.6,
-   "ref": "https://security.tanium.com/TAN-2026-215"
-  },
-  "title_vi": "",
-  "key": "f31aa208dab085a654961b10569d70ad6574b86d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155415 — Tanium addressed a path traversal vulnerability in Default Content",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155415",
-  "published": "2026-12-22T17:18:59.620",
-  "summary": "Tanium addressed a path traversal vulnerability in Default Content.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155415",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-158"
-  },
-  "title_vi": "",
-  "key": "a55e32bf08758b669bf2c1e6e2d0474b4e5f1e4e"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155419 — Tanium addressed an improper input validation vulnerability in Performance",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155419",
-  "published": "2026-12-22T17:18:59.830",
-  "summary": "Tanium addressed an improper input validation vulnerability in Performance.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155419",
-   "cvss": 5.4,
-   "ref": "https://security.tanium.com/TAN-2026-222"
-  },
-  "title_vi": "",
-  "key": "68bdec0bf189974726adc4718638e1bd187cf7d1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155423 — Tanium addressed an improper input validation vulnerability in Reveal",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155423",
-  "published": "2026-12-22T17:19:00.010",
-  "summary": "Tanium addressed an improper input validation vulnerability in Reveal.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155423",
-   "cvss": 6.3,
-   "ref": "https://security.tanium.com/TAN-2026-152"
-  },
-  "title_vi": "",
-  "key": "f564704f5af442527fa628a0c10921796ad3dc0d"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155434 — Tanium addressed a denial of service vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155434",
-  "published": "2026-12-22T17:19:00.190",
-  "summary": "Tanium addressed a denial of service vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155434",
-   "cvss": 5.9,
-   "ref": "https://security.tanium.com/TAN-2026-170"
-  },
-  "title_vi": "",
-  "key": "ff0f8c8252f62835d11726bd181f3210e7e5f88c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155700 — Tanium addressed a denial of service vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155700",
-  "published": "2026-12-22T17:19:00.673",
-  "summary": "Tanium addressed a denial of service vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155700",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-162"
-  },
-  "title_vi": "",
-  "key": "4de887e9f9baed6202f5f5d065dfa346a1afaa88"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155705 — Tanium addressed an improper input validation vulnerability in Client Management",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155705",
-  "published": "2026-12-22T17:19:00.843",
-  "summary": "Tanium addressed an improper input validation vulnerability in Client Management.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155705",
-   "cvss": 6.8,
-   "ref": "https://security.tanium.com/TAN-2026-227"
-  },
-  "title_vi": "",
-  "key": "1f23390590cfcbf662188517e357e64370b71a64"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155720 — Tanium addressed a denial of service vulnerability in Recorder",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155720",
-  "published": "2026-12-22T17:19:01.013",
-  "summary": "Tanium addressed a denial of service vulnerability in Recorder.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155720",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-169"
-  },
-  "title_vi": "",
-  "key": "149462baab4c62cfd89a0dd41dc3898341f560f4"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155739 — Tanium addressed an improper input validation vulnerability in Enforce",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155739",
-  "published": "2026-12-22T17:19:01.200",
-  "summary": "Tanium addressed an improper input validation vulnerability in Enforce.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155739",
-   "cvss": 6.7,
-   "ref": "https://security.tanium.com/TAN-2026-223"
-  },
-  "title_vi": "",
-  "key": "2f456cd371f43f609cba43cfef4d2b36cdf546e5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155761 — Tanium addressed a denial of service vulnerability in Tanium Server",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155761",
-  "published": "2026-12-22T17:19:01.370",
-  "summary": "Tanium addressed a denial of service vulnerability in Tanium Server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155761",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-168"
-  },
-  "title_vi": "",
-  "key": "e24a8a79ac7570d08c42f53aff48bddd3b0cabd2"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155766 — Tanium addressed an improper access controls vulnerability in Performance",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155766",
-  "published": "2026-12-22T17:19:01.540",
-  "summary": "Tanium addressed an improper access controls vulnerability in Performance.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155766",
-   "cvss": 4.3,
-   "ref": "https://security.tanium.com/TAN-2026-205"
-  },
-  "title_vi": "",
-  "key": "1ac3513c4fc20d814abf552285d4d0e763523075"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155777 — Tanium addressed a heap-based buffer overflow vulnerability in Driver",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155777",
-  "published": "2026-12-22T17:19:01.713",
-  "summary": "Tanium addressed a heap-based buffer overflow vulnerability in Driver.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155777",
-   "cvss": 6.3,
-   "ref": "https://security.tanium.com/TAN-2026-206"
-  },
-  "title_vi": "",
-  "key": "bcca61b9b8de440ae4da665387c7f015742f6055"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155778 — Tanium addressed an improper input validation vulnerability in Driver",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155778",
-  "published": "2026-12-22T17:19:01.893",
-  "summary": "Tanium addressed an improper input validation vulnerability in Driver.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155778",
-   "cvss": 3.6,
-   "ref": "https://security.tanium.com/TAN-2026-175"
-  },
-  "title_vi": "",
-  "key": "6e09753177c343244c64b6dda4f8a5ff722c9ddd"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155780 — Tanium addressed an improper input validation vulnerability in Driver",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155780",
-  "published": "2026-12-22T17:19:02.070",
-  "summary": "Tanium addressed an improper input validation vulnerability in Driver.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155780",
-   "cvss": 5.3,
-   "ref": "https://security.tanium.com/TAN-2026-183"
-  },
-  "title_vi": "",
-  "key": "493d3ddf94269eb6120f0a27de9cb6ffbf2b7629"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155820 — StudERP 17",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155820",
-  "published": "2026-12-22T17:19:02.250",
-  "summary": "StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of the guru/profile/update teacher profile endpoint, which does not validate the extension or content of uploaded files and stores them in a web-accessible location where the web server executes them. Authenticated attackers with a teacher account can upload a PHP file as their profile photo and request its stored path to execute arbitrary code on the server.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155820",
-   "cvss": 8.8,
-   "ref": "https://olografix.org/acme/_poc/StudERP-POC_upload.pdf"
-  },
-  "title_vi": "",
-  "key": "ba3c8ab82cb547f6cf86e265fc63594b6c0ae918"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155821 — StudERP 17",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155821",
-  "published": "2026-12-22T17:19:02.480",
-  "summary": "StudERP 17.1.1 contains stored cross-site scripting vulnerabilities in the first_name and second_name fields of the sisya/profile/update student profile endpoint and the guru/profile/update teacher profile endpoint, which are saved without sanitization and rendered without output encoding. Authenticated student or teacher attackers can store JavaScript payloads in their profile names that execute in the browser of other users, including administrators and teachers, who view the affected profile.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155821",
-   "cvss": 5.4,
-   "ref": "https://olografix.org/acme/_poc/StudERP-POC_xss.pdf"
-  },
-  "title_vi": "",
-  "key": "a8cfa0801aa4753cf43c7ac46e6987eb17cf8eca"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155822 — open62541 1",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155822",
-  "published": "2026-12-22T17:19:02.930",
-  "summary": "open62541 1.5.0 through 1.5.11 contains a stack-based buffer overflow vulnerability in setHistoricalEvent() in src/server/ua_subscription_event.c, which passes the EventFilter stored in a node's HistoricalEventFilter property to evaluateWhereClause() without the validation applied to monitored item filters. A WhereClause with more than 64 elements writes past the fixed-size operatorResults array on the stack, and out-of-range ElementOperand indices or operand counts read out of bounds. Authenticated attackers with write access to the HistoricalEventFilter property of an event source on a serve",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155822",
-   "cvss": 5.9,
-   "ref": "https://github.com/open62541/open62541/commit/0139b283c8d237c072a7b47686f4f03b4dec8c20"
-  },
-  "title_vi": "",
-  "key": "bdbaaee35fc92edbea731975cb8251fc382f03f1"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155863 — Tanium addressed a path traversal vulnerability in TanOS",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155863",
-  "published": "2026-12-22T17:19:06.437",
-  "summary": "Tanium addressed a path traversal vulnerability in TanOS.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155863",
-   "cvss": 2.7,
-   "ref": "https://security.tanium.com/TAN-2026-186"
-  },
-  "title_vi": "",
-  "key": "c10239b40b0d6e6906bc906c15d68ebeba5579f7"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-155877 — Tanium addressed an improper input validation vulnerability and a time-of-check time-of-use race condition vulnerability in TanOS",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155877",
-  "published": "2026-12-22T17:19:06.663",
-  "summary": "Tanium addressed an improper input validation vulnerability and a time-of-check time-of-use race condition vulnerability in TanOS.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-155877",
-   "cvss": 7.8,
-   "ref": "https://security.tanium.com/TAN-2026-213"
-  },
-  "title_vi": "",
-  "key": "edfb726fd60b703930458b90f4cc387666953763"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156290 — Tanium addressed a path traversal vulnerability in TanOS",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156290",
-  "published": "2026-12-22T17:19:07.110",
-  "summary": "Tanium addressed a path traversal vulnerability in TanOS.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156290",
-   "cvss": 5.5,
-   "ref": "https://security.tanium.com/TAN-2026-180"
-  },
-  "title_vi": "",
-  "key": "befe19087e7807c4780cb55d18994ac2b5effe2c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156444 — Tanium addressed an arbitrary file deletion vulnerability in Engage",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156444",
-  "published": "2026-12-22T17:19:11.640",
-  "summary": "Tanium addressed an arbitrary file deletion vulnerability in Engage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156444",
-   "cvss": 3.3,
-   "ref": "https://security.tanium.com/TAN-2026-224"
-  },
-  "title_vi": "",
-  "key": "41acfe65e8cba1d8d8c4ea26628b46c19a916bc9"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156445 — Tanium addressed an arbitrary file deletion vulnerability in Engage",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156445",
-  "published": "2026-12-22T17:19:11.820",
-  "summary": "Tanium addressed an arbitrary file deletion vulnerability in Engage.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156445",
-   "cvss": 6.5,
-   "ref": "https://security.tanium.com/TAN-2026-160"
-  },
-  "title_vi": "",
-  "key": "8c5d2101aa30fd5b71f3573ca4adf8e00816774f"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156913 — A vulnerability was identified in Edimax BR-6428nS 1",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156913",
-  "published": "2026-12-22T17:19:12.000",
-  "summary": "A vulnerability was identified in Edimax BR-6428nS 1.16. Affected by this vulnerability is the function setWAN of the file /bin/webs of the component goform. Such manipulation of the argument pppUserName leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156913",
-   "cvss": 7.5,
-   "ref": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F3"
-  },
-  "title_vi": "",
-  "key": "e2d0688f57b3c44a2aa8b5559bb9fa1d5be2579c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-156914 — A weakness has been identified in Edimax BR-6428nS 1",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156914",
-  "published": "2026-12-22T17:19:12.260",
-  "summary": "A weakness has been identified in Edimax BR-6428nS 1.16. This affects the function formUploadConfig of the file /goform/formUploadConfig of the component goform. Executing a manipulation can lead to out-of-bounds read. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-156914",
-   "cvss": 7.5,
-   "ref": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F4"
-  },
-  "title_vi": "",
-  "key": "1c2eef1336b606cd45798bdf2420e62e24186b9c"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157061 — A vulnerability was identified in Domoticz up to 2026",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157061",
-  "published": "2026-12-22T17:19:13.550",
-  "summary": "A vulnerability was identified in Domoticz up to 2026.3. This affects the function GetJSonPage of the file main/WebServer.cpp of the component Web JSON API. Such manipulation of the argument param leads to improper authentication. The attack may be performed from remote. The exploit is publicly available and might be used. Upgrading to version 2026.4 mitigates this issue. It is suggested to upgrade the affected component.",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157061",
-   "cvss": 7.3,
-   "ref": "https://github.com/QiLiLab/domoticz-2026.3-auth-bypass-rce"
-  },
-  "title_vi": "",
-  "key": "5e333cc449babf83aaebd6e6b326e3bbdbc206c5"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157062 — A weakness has been identified in claude-did-this MCPControl 0",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157062",
-  "published": "2026-12-22T17:19:13.807",
-  "summary": "A weakness has been identified in claude-did-this MCPControl 0.2.0. Affected is the function createHttpServer of the file src/server.ts of the component SSE Transport Server. Executing a manipulation can lead to missing authentication. It is possible to launch the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-  "categories": [
-   "ai",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157062",
-   "cvss": 7.3,
-   "ref": "https://vuldb.com/cve/CVE-2026-157062"
-  },
-  "title_vi": "",
-  "key": "c92c680fd005915342b8301e5543d42cc4c77fd0"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157961 — MSI Center 2",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157961",
-  "published": "2026-12-22T17:19:14.363",
-  "summary": "MSI Center 2.0.74.0 contains a local privilege escalation vulnerability through the MSI.CentralServer.exe system service which listens on a TCP port bound to 127.0.0.1 and performs no authentication, enabling a local attacker to provide a command with  ..\\ escape the intended directory and resolves to any path on the volume.",
-  "categories": [
-   "cloud",
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157961",
-   "cvss": 8.4,
-   "ref": "https://cbev0x.github.io/personal/research/2026/12/21/MSI_Center_EoP.html"
-  },
-  "title_vi": "",
-  "key": "685a90168f71c1ac35b980c2b519ec7d7553048a"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-157999 — AMHandlers provides resource handlers for the FABRIC testbed",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157999",
-  "published": "2026-12-22T17:19:14.487",
-  "summary": "AMHandlers provides resource handlers for the FABRIC testbed. From version 1.5.0 through 2.0.2, its CPU pinning and NUMA tuning operational actions pass caller-supplied values to an Ansible shell task without adequate validation. An authenticated user authorized to perform one of these actions on a provisioned resource can cause commands to run on the worker node under the account used by the Aggregate Manager. Version 2.1.0 fixes the issue",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-157999",
-   "cvss": null,
-   "ref": "https://github.com/fabric-testbed/AMHandlers/pull/171"
-  },
-  "title_vi": "",
-  "key": "4d503d3e60f65f094231993183a051c9a5735f80"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-49758 — Missing Authorization vulnerability in malach-it boruta allows OAuth clients to revoke tokens belonging to other clients",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-49758",
-  "published": "2026-12-22T17:19:15.863",
-  "summary": "Missing Authorization vulnerability in malach-it boruta allows OAuth clients to revoke tokens belonging to other clients.\n\nBoruta's OAuth token revocation endpoint authenticates the requesting client and verifies that it holds the revoke grant, but does not check that the submitted access token or refresh token was originally issued to that client. Any authenticated client with the revoke grant can therefore revoke any other client's token by submitting its value to the revocation endpoint.\n\nThe attacker must already possess the victim's token value (obtained through a separate channel such as",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-49758",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-49758.html"
-  },
-  "title_vi": "",
-  "key": "748f27ee27879fae00ef8493489a64235d1bf3e9"
- },
- {
-  "source": "NVD",
-  "title": "CVE-2026-77861 — Deserialization of Untrusted Data vulnerability in the partition handoff receiver of riak_core, as shipped in riak_core_lite, OpenRiak riak_core, riak",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-77861",
-  "published": "2026-12-22T17:19:16.340",
-  "summary": "Deserialization of Untrusted Data vulnerability in the partition handoff receiver of riak_core, as shipped in riak_core_lite, OpenRiak riak_core, riak_core_ng and riak_core_ng_up, allows an unauthenticated remote attacker to crash a node via a crafted handoff frame. The handoff listener accepts TCP connections on the configured handoff port and hands each socket to riak_core_handoff_receiver, which decodes the payload of PT_MSG_BATCH, PT_MSG_VERIFY_NODE and PT_MSG_CONFIGURE frames with binary_to_term/1 and the PT_MSG_OLDSYNC payload with binary_to_atom/2 before any authentication takes place.\n",
-  "categories": [
-   "cve"
-  ],
-  "lang": "en",
-  "extra": {
-   "cve": "CVE-2026-77861",
-   "cvss": null,
-   "ref": "https://cna.erlef.org/cves/CVE-2026-77861.html"
-  },
-  "title_vi": "",
-  "key": "a52a2dc3b2487c6837fddb42c3614ea7f758b758"
  }
 ]
