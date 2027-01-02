@@ -31944,5 +31944,19 @@
  "65dc7813c0eac260fddc809399ae01bafde914f9": "CVE-2026-163923 — jmal-cloud-server trước 2",
  "4f1cacc7016120962e752a5c5b513a8155c36eba": "CVE-2026-163924 — jmal-cloud-server trước 2",
  "e89dcfdf594d949e8d3edc8322ffbf97e72de4b5": "CVE-2026-163925 — Jamebal jmal-cloud-server trước 2",
- "3809dac5c4d0b0bd9c8130f70ef9eaa3bc04912d": "CVE-2026-163926 — jmal-cloud-server trước 2"
+ "3809dac5c4d0b0bd9c8130f70ef9eaa3bc04912d": "CVE-2026-163926 — jmal-cloud-server trước 2",
+ "aa7b9c4b8cf63c1feb8612ae573577cafc7bc500": "CVE-2026-152070 — Lỗ hổng ủy quyền không đúng cách sao lưu Acronis",
+ "f1d1f4d93583ed34234a4a5d82d8d0c2b8f65fc5": "CVE-2026-152079 — Lỗ hổng chèn lệnh vào hệ điều hành sao lưu Acronis",
+ "e098a9ea30dc5c73720fc467eb209f9607b48954": "CVE-2026-146888 — Lỗ hổng chèn lệnh hệ điều hành Mitel MiCollab",
+ "61cb1eb75d523ae2e58827d6206afab98ee1fd8d": "CVE-2026-146879 — Mitel MiCollab Sử dụng lỗ hổng thông tin xác thực được mã hóa cứng",
+ "904b772cb2e6733f8fe4bfb3aea67aecac73c337": "CVE-2026-146868 — Tải lên tệp không hạn chế của Mitel MiCollab và MiVoice có lỗ hổng loại nguy hiểm",
+ "dc05439a3320135f5da0409ec2e845c0c4aaae3f": "CVE-2026-146859 — Lỗ hổng chèn lệnh hệ điều hành Mitel MiCollab",
+ "eb29cc3f4b447b8dbd6e3fcc2d7a7be43a599d27": "CVE-2026-146857 — Lỗ hổng chèn SQL của Mitel MiCollab",
+ "8e755ba75cbdf1773d05750164b40432728eb5a1": "CVE-2026-155117 — Lỗ hổng đường dẫn tìm kiếm không đáng tin cậy của Mitel MiCollab",
+ "a4b1e05d07e0cca5a6117750b45b8d0d1b3a0fb7": "CVE-2026-155111 — Mitel MiCollab Khởi tạo tài nguyên có lỗ hổng mặc định không an toàn",
+ "9f0c6666a12f018dbe24a678d3c42e03dd5abb66": "CVE-2026-155112 — Lỗ hổng chèn lệnh hệ điều hành Mitel MiCollab",
+ "f86e25a80b251214c85dd8d484e5fe865911845b": "CVE-2026-142119 — Không gian làm việc CHỈ CÓ VĂN PHÒNG Không đủ xác minh về lỗ hổng xác thực dữ liệu",
+ "84f9a56d888787a9a4e40836fead51238575cb4c": "CVE-2026-123903 — Lỗ hổng xác thực không đúng cách của Broadcom VMware vCenter Server",
+ "e472dfe88799d5a2f494530a5d4ffe239a21d8da": "CVE-2026-125160 — Lỗ hổng tiết lộ thông tin CMS TYPO3",
+ "dd0c431416b4635b83fcc6bb697351f201432358": "CVE-2026-61500 — Máy chủ tệp Rejetto HTTP (HFS) Sử dụng lỗ hổng trong Trình tạo số giả ngẫu nhiên (PRNG) yếu về mặt mật mã"
 }
